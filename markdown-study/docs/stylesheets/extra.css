@@ -623,3 +623,28 @@ body {
     width: 55%;
   }
 }
+
+/* ------------------------------------------------------------------
+ * 15. 章でいちばん伝えたいこと
+ * ---------------------------------------------------------------- */
+.md-typeset .key-message {
+  padding: 1.1rem 1.4rem;
+  margin: 1em 0 1.6em;
+  font-size: 1.25em;
+  font-weight: 700;
+  line-height: 1.6;
+  background: var(--doc-surface);
+  border-left: .3rem solid var(--md-accent-fg-color);
+  border-radius: 0 var(--doc-radius) var(--doc-radius) 0;
+}
+.md-typeset .key-message p {
+  margin: 0;
+}
+.md-typeset .key-message strong {
+  color: var(--md-accent-fg-color);
+}
+
+/* 題のない囲み */
+.md-typeset .admonition > p:first-child:not(.admonition-title) {
+  margin-top: .6rem;
+}
