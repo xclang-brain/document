@@ -1,19 +1,30 @@
 # 8. MkDocs と HTML 化
 
-- MkDocs は、Markdown のファイルから Web サイト（HTML）を生成するツール。設定は `mkdocs.yml` の1ファイルにまとめる[^1]
-- HTML に変換しておけば、Markdown を知らない人でもブラウザだけで読める
+## 8.1 Markdown と HTML の使い分け
+
+原稿は Markdown で書き、AI には Markdown のまま渡し、人は HTML に変換したものを読む、という使い分けが広がっている。
 
 ```mermaid
 flowchart LR
-    A["Markdown<br/>docs/*.md"] --> C["mkdocs build"]
-    B["設定<br/>mkdocs.yml"] --> C
-    C --> D["HTML<br/>site/*.html"]
-    D --> E["Web サーバーに置いて<br/>ブラウザで閲覧"]
+    M["Markdown<br/>（原稿）"] -->|"そのまま渡す"| AI(["AI"])
+    M -->|"HTML に変換"| H["HTML"]
+    H -->|"ブラウザで読む"| P(["人"])
 ```
 
-## 8.1 フォルダ構成
+- 開発ツールの公式ドキュメントには、人向けの HTML のページとは別に、同じ内容の Markdown を提供しているものがある。VS Code や Claude Code のドキュメントは、URL の末尾に `.md` を付けると Markdown で取得できる[^1]
+- Cloudflare は、同じ Web ページを、人には HTML で、AI には Markdown で返す機能を2026年2月に公開した[^2]
 
-フォルダ構成の例です。
+## 8.2 MkDocs
+
+この使い分けを実現する手段の1つが MkDocs である。
+
+- MkDocs は、Markdown のファイルから Web サイト（HTML）を生成するツール[^3]
+- 設定は `mkdocs.yml` の1ファイルにまとめる
+- 生成した Web サイトは、Markdown を知らない人でもブラウザだけで読める
+
+## 8.3 フォルダ構成
+
+フォルダ構成の例を示す。
 
 ```text
 markdown-study/
@@ -26,9 +37,9 @@ markdown-study/
         └── uart-frame.png
 ```
 
-## 8.2 mkdocs.yml
+## 8.4 mkdocs.yml
 
-`mkdocs.yml` の例です（主な設定のみ）。
+`mkdocs.yml` の例を示す（主な設定のみ）。
 
 ```yaml
 site_name: Markdown 勉強会     # サイト名
@@ -47,9 +58,9 @@ nav:                           # 左側に出る目次
   - 1. 最新の AI 動向: 01-ai-trends.md
 ```
 
-## 8.3 コマンド
+## 8.5 コマンド
 
-Python がインストールされた PC で、次のコマンドを実行します。
+Python がインストールされた PC で、次のコマンドを実行する。
 
 | コマンド | 動作 |
 | --- | --- |
@@ -57,16 +68,22 @@ Python がインストールされた PC で、次のコマンドを実行しま
 | `mkdocs serve` | 手元の PC でサイトをプレビューする。Markdown のファイルを保存すると表示が自動で更新される |
 | `mkdocs build` | `site/` フォルダに HTML を出力する |
 
-## 8.4 公開
+## 8.6 公開
 
-`site/` フォルダの中身を Web サーバーに置けば、サイトとして公開できます[^2]。
+`site/` フォルダの中身を Web サーバーに置けば、サイトとして公開できる[^4]。
+
+公開先としてよく使われるのが、GitHub Pages（GitHub のリポジトリから Web サイトを公開する機能）である。GitHub Actions（GitHub 上で処理を自動実行する機能）と組み合わせると、ビルドから公開までを自動化できる[^5]。
+
+1. Markdown のファイルを編集し、プルリクエスト（変更のレビュー依頼）を出す
+2. レビューを受けて、マージ（変更の取り込み）する
+3. GitHub Actions が自動でビルドし、GitHub Pages に公開する
 
 ## おわりに
 
-実は、この資料も Markdown で書き、MkDocs で HTML に変換したものです。
+この資料も Markdown で書き、MkDocs で HTML に変換したものである。
 
-- 8.1 のフォルダ構成と 8.2 の `mkdocs.yml` は、この資料で実際に使っているもの
-- 公開には GitHub Actions を使っている。GitHub に push すると `mkdocs build` が自動で実行され、GitHub Pages に公開される
-
-[^1]: [MkDocs](https://www.mkdocs.org/)
-[^2]: [Deploying your docs（MkDocs）](https://www.mkdocs.org/user-guide/deploying-your-docs/)
+[^1]: [Markdown and Visual Studio Code（Markdown 版）](https://code.visualstudio.com/docs/languages/markdown.md) ／ [概要（Claude Code Docs、Markdown 版）](https://code.claude.com/docs/ja/overview.md)
+[^2]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
+[^3]: [MkDocs](https://www.mkdocs.org/)
+[^4]: [Deploying your docs（MkDocs）](https://www.mkdocs.org/user-guide/deploying-your-docs/)
+[^5]: [Publishing your site（Material for MkDocs）](https://squidfunk.github.io/mkdocs-material/publishing-your-site/)
