@@ -6,6 +6,7 @@ on:
     paths:
       - "copilot-plugin-marketplace/**"
       - "svn-to-github-migration/**"
+      - "markdown-study/**"
       - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
 
@@ -30,6 +31,7 @@ jobs:
       # 既存の URL を変えないよう、情報共有会の資料はサイトのトップに置く
       - run: mkdocs build --strict -f copilot-plugin-marketplace/mkdocs.yml -d "$GITHUB_WORKSPACE/_site"
       - run: mkdocs build --strict -f svn-to-github-migration/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/svn-to-github-migration"
+      - run: mkdocs build --strict -f markdown-study/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/markdown-study"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v5
         with:
