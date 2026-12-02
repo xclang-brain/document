@@ -13,12 +13,13 @@ flowchart LR
 
 - 開発ツールの公式ドキュメントには、人向けの HTML のページとは別に、同じ内容の Markdown を提供しているものがある。VS Code や Claude Code のドキュメントは、URL の末尾に `.md` を付けると Markdown で取得できる[^1]
 - Cloudflare は、同じ Web ページを、人には HTML で、AI には Markdown で返す機能を2026年2月に公開した[^2]
+- Claude Code の開発チームは、人が読む出力には、Markdown より読みやすい HTML を使うことが増えていると紹介している（2026年5月）[^3]
 
 ## 8.2 MkDocs
 
 この使い分けを実現する手段の1つが MkDocs である。
 
-- MkDocs は、Markdown のファイルから Web サイト（HTML）を生成するツール[^3]
+- MkDocs は、Markdown のファイルから Web サイト（HTML）を生成するツール[^4]
 - 設定は `mkdocs.yml` の1ファイルにまとめる
 - 生成した Web サイトは、Markdown を知らない人でもブラウザだけで読める
 
@@ -70,9 +71,9 @@ Python がインストールされた PC で、次のコマンドを実行する
 
 ## 8.6 公開
 
-`site/` フォルダの中身を Web サーバーに置けば、サイトとして公開できる[^4]。
+`site/` フォルダの中身を Web サーバーに置けば、サイトとして公開できる[^5]。
 
-公開先としてよく使われるのが、GitHub Pages（GitHub のリポジトリから Web サイトを公開する機能）である。GitHub Actions（GitHub 上で処理を自動実行する機能）と組み合わせると、ビルドから公開までを自動化できる[^5]。
+公開先としてよく使われるのが、GitHub Pages（GitHub のリポジトリから Web サイトを公開する機能）である。GitHub Actions（GitHub 上で処理を自動実行する機能）と組み合わせると、ビルドから公開までを自動化できる[^6]。
 
 1. Markdown のファイルを編集し、プルリクエスト（変更のレビュー依頼）を出す
 2. レビューを受けて、マージ（変更の取り込み）する
@@ -84,6 +85,7 @@ Python がインストールされた PC で、次のコマンドを実行する
 
 [^1]: [Markdown and Visual Studio Code（Markdown 版）](https://code.visualstudio.com/docs/languages/markdown.md) ／ [概要（Claude Code Docs、Markdown 版）](https://code.claude.com/docs/ja/overview.md)
 [^2]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
-[^3]: [MkDocs](https://www.mkdocs.org/)
-[^4]: [Deploying your docs（MkDocs）](https://www.mkdocs.org/user-guide/deploying-your-docs/)
-[^5]: [Publishing your site（Material for MkDocs）](https://squidfunk.github.io/mkdocs-material/publishing-your-site/)
+[^3]: [Using Claude Code: The unreasonable effectiveness of HTML（claude.dev Blog）](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/)
+[^4]: [MkDocs](https://www.mkdocs.org/)
+[^5]: [Deploying your docs（MkDocs）](https://www.mkdocs.org/user-guide/deploying-your-docs/)
+[^6]: [Publishing your site（Material for MkDocs）](https://squidfunk.github.io/mkdocs-material/publishing-your-site/)

@@ -92,8 +92,6 @@ config:
     actorTextColor: "#ffffff"
     signalColor: "#37474f"
     signalTextColor: "#263238"
-    noteBkgColor: "#fff8e1"
-    noteBorderColor: "#f9a825"
     activationBkgColor: "#b3d4f5"
     activationBorderColor: "#14304d"
 ---
@@ -108,14 +106,8 @@ sequenceDiagram
     end
     App->>+Drv: 送信要求
     Drv->>HW: 送信データを書き込む
-    Note right of HW: 送信中
     HW-->>Drv: 送信完了割り込み
     Drv-->>-App: 送信完了を通知
-    rect rgb(253, 236, 234)
-        Note over Drv,HW: 異常時
-        HW-->>Drv: エラー割り込み
-        Drv-->>App: エラーを通知
-    end
 ```
 
 </div>
@@ -131,8 +123,6 @@ config:
     actorTextColor: "#ffffff"
     signalColor: "#37474f"
     signalTextColor: "#263238"
-    noteBkgColor: "#fff8e1"
-    noteBorderColor: "#f9a825"
     activationBkgColor: "#b3d4f5"
     activationBorderColor: "#14304d"
 ---
@@ -147,16 +137,10 @@ sequenceDiagram
     end
     App->>+Drv: 送信要求
     Drv->>HW: 送信データを書き込む
-    Note right of HW: 送信中
     HW-->>Drv: 送信完了割り込み
     Drv-->>-App: 送信完了を通知
-    rect rgb(253, 236, 234)
-        Note over Drv,HW: 異常時
-        HW-->>Drv: エラー割り込み
-        Drv-->>App: エラーを通知
-    end
 ```
 ````
 
 [^1]: [About Mermaid（Mermaid）](https://mermaid.js.org/intro/)
-[^2]: [Theme Configuration](https://mermaid.js.org/config/theming.html) ／ [Sequence diagrams（Mermaid）](https://mermaid.js.org/syntax/sequenceDiagram.html)
+[^2]: [Theme Configuration（Mermaid）](https://mermaid.js.org/config/theming.html) ／ [Sequence diagrams（Mermaid）](https://mermaid.js.org/syntax/sequenceDiagram.html)
