@@ -1,6 +1,6 @@
 # 5. 閲覧方法
 
-- Markdown のファイルは、記号の入ったテキスト。読むときは、整形して表示するツールを使う
+- Markdown のファイルは、テキストのままでも読めるが、整形して表示するツールを使うと読みやすい
 - どのツールで読むかは、ファイルの置き場所で決まる
 
 | ファイルの置き場所 | 読む方法 |
@@ -16,7 +16,7 @@
 - プレビューをダブルクリックすると、その場所の編集画面に移る[^1]
 - 読むことが多いなら、Markdown のファイルを最初からプレビューで開く設定にできる[^1]
 
-設定するには、コマンドパレット（++ctrl+shift+p++）で「Preferences: Open User Settings (JSON)」を選び、開いたファイルに次を追加します。
+設定するには、コマンドパレット（++ctrl+shift+p++）で「Preferences: Open User Settings (JSON)」を選び、開いた設定ファイルの `{ }` の中に、次を追加します。
 
 ```json
 "workbench.editorAssociations": {
@@ -26,15 +26,13 @@
 
 ## 5.2 GitHub
 
-GitHub は、ソースコードやファイルを置いて共有する、Web のサービスです。
-
-- GitHub に置いた Markdown のファイルを開くと、整形して表示される。元のテキストに切り替えることもできる[^2]
+- GitHub（1.2）に置いた Markdown のファイルを開くと、整形して表示される。元のテキストに切り替えることもできる[^2]
 - 見出しから、目次が自動で作られる[^3]
-- ファイルを変更したときは、どこが変わったかを、整形した表示のまま確認できる[^2]
+- ファイルを変更したときは、変更の前と後を、整形した表示で見比べられる[^2]
 
 ## 5.3 SharePoint、OneDrive
 
-- SharePoint や OneDrive に置いた Markdown のファイルを開くと、ブラウザで整形して表示される。2026年4月に公開された機能[^4]
+- Microsoft 365 の SharePoint や OneDrive に置いた Markdown のファイルを開くと、ブラウザで整形して表示される。2026年4月に公開された機能[^4]
 - 表、リンク、コードも整形して表示される[^4]
 - 同じ画面で編集もできる[^4]
 
@@ -43,8 +41,9 @@ GitHub は、ソースコードやファイルを置いて共有する、Web の
 同じファイルでも、読む方法によって、表示が変わることがあります。
 
 - 基本の記法（2.1）で書いた部分は、どの方法でも同じように表示される
-- Mermaid の図（6章）は、VS Code と GitHub では図として表示される。対応していない方法で開くと、図にならず、書いたコードがそのまま表示される
-- Mermaid の図を入れた文書は、読む人が使う方法で、図が表示されるかを確かめる
+- 図（6章で説明する Mermaid）は、VS Code と GitHub では図として表示される。SharePoint と OneDrive については、公開時の説明に、図の表示は書かれていない[^4]
+- 図を表示できない方法で開くと、図にならず、図のもとになるテキストがそのまま表示される
+- 図を入れた文書は、読む人が使う方法で、図が表示されるかを確かめる
 
 [^1]: [Markdown and Visual Studio Code](https://code.visualstudio.com/docs/languages/markdown)
 [^2]: [非コード ファイルの操作（GitHub Docs）](https://docs.github.com/ja/repositories/working-with-files/using-files/working-with-non-code-files)
