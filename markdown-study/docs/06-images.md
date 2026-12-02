@@ -27,6 +27,8 @@ docs/
     └── uart-frame.png
 ```
 
+- 他のツールで描いた図を画像にして入れるときは、元のデータも一緒に管理する。画像だけでは修正できない
+
 ## 6.3 VS Code での貼り方
 
 - スクリーンショットなどをコピーし、Markdown の編集画面に貼り付ける。画像ファイルが保存され、`![](パス)` が挿入される[^2]
@@ -35,22 +37,19 @@ docs/
 
 ## 6.4 大きさの指定
 
-Markdown の記法には、画像の大きさを指定する方法がありません。次のどちらかで指定します。
+Markdown の記法には、画像の大きさを指定する方法がありません。
 
-| 方法 | 書き方 | 使える場所 |
-| --- | --- | --- |
-| HTML の `<img>` タグ | `<img src="img/uart-frame.png" alt="UART の送信波形" width="400">` | VS Code、GitHub、MkDocs |
-| 属性を後ろに付ける | `![UART の送信波形](img/uart-frame.png){ width="400" }` | MkDocs（設定が必要）[^3] |
+VS Code と GitHub では、HTML の `<img>` タグで書きます。
 
-## 6.5 Mermaid と画像の使い分け
+```html
+<img src="img/uart-frame.png" alt="UART の送信波形" width="400">
+```
 
-| | Mermaid | 画像 |
-| --- | --- | --- |
-| 向いている図 | フローチャート、状態遷移図、シーケンス図 | スクリーンショット、写真、測定した波形、回路図 |
-| 差分 | 変更した行がわかる | 変更があったことしかわからない |
-| 修正 | Markdown の中のテキストを直す | 元のデータを直し、画像を書き出し直す |
+MkDocs では、属性を後ろに付けます（`attr_list` の設定が必要）[^3]。`<img>` タグは、標準の設定ではパスがずれて表示されません。
 
-- 他のツールで描いた図を画像にして入れるときは、元のデータも一緒に管理する。画像だけでは修正できない
+```markdown
+![UART の送信波形](img/uart-frame.png){ width="400" }
+```
 
 [^1]: [基本的な書き込みと書式設定の構文（GitHub Docs）](https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 [^2]: [Markdown and Visual Studio Code](https://code.visualstudio.com/docs/languages/markdown)

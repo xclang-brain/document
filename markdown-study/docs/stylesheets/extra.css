@@ -40,3 +40,8 @@
   font-weight: 700;
   margin: .8em 0 .6em;
 }
+
+/* 表の中のコードを途中で折り返さない */
+.md-typeset table:not([class]) code {
+  white-space: nowrap;
+}

@@ -1,21 +1,14 @@
 # 1. 最新の AI 動向
 
-AI に読ませる文書も、AI が書く文書も、Markdown が使われています。ここでは Markdown に関わる動向を4つ紹介します。
-
-| 動向 | 例 |
-| --- | --- |
-| AI への指示を Markdown で書く | `copilot-instructions.md`、`AGENTS.md`、`SKILL.md` |
-| AI の回答が Markdown で返る | Copilot Chat の回答 |
-| AI に読ませる文書を Markdown に変換する | MarkItDown（Microsoft）、Markdown for Agents（Cloudflare） |
-| 仕様書を Markdown で書き、AI に実装させる | Spec Kit（GitHub） |
+AI に読ませる文書にも、AI が書く文書にも、Markdown が使われています。ここでは Markdown に関わる動向を4つ紹介します。
 
 ## 1.1 AI への指示を Markdown で書く
 
-Copilot は、リポジトリに置かれた指示ファイルを読んでから作業します。指示ファイルは Markdown で書きます[^1]。
+Copilot は、プロジェクトに置かれた指示ファイルを読んでから作業します。指示ファイルは Markdown で書きます[^1]。
 
 | ファイル | 書く内容 |
 | --- | --- |
-| `.github/copilot-instructions.md` | リポジトリ全体に適用する指示 |
+| `.github/copilot-instructions.md` | プロジェクト全体に適用する指示 |
 | `AGENTS.md` | AI エージェント向けの指示。Copilot のほか、Codex、Cursor、Gemini CLI などのツールも読む[^2] |
 | `SKILL.md` | 特定の作業の手順（agent skill）[^3] |
 
