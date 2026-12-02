@@ -84,7 +84,7 @@ stateDiagram-v2
     direction LR
     classDef idle fill:#e3f2fd,stroke:#1565c0,color:#0d47a1
     classDef busy fill:#e8f5e9,stroke:#2e7d32,color:#1b5e20
-    classDef error fill:#ffebee,stroke:#c62828,color:#b71c1c,font-weight:bold
+    classDef error fill:#ffebee,stroke:#c62828,color:#b71c1c
     state "待機" as Idle
     state "計測中" as Busy
     state "異常" as Error
@@ -108,7 +108,7 @@ stateDiagram-v2
     direction LR
     classDef idle fill:#e3f2fd,stroke:#1565c0,color:#0d47a1
     classDef busy fill:#e8f5e9,stroke:#2e7d32,color:#1b5e20
-    classDef error fill:#ffebee,stroke:#c62828,color:#b71c1c,font-weight:bold
+    classDef error fill:#ffebee,stroke:#c62828,color:#b71c1c
     state "待機" as Idle
     state "計測中" as Busy
     state "異常" as Error
@@ -132,7 +132,7 @@ stateDiagram-v2
 | --- | --- |
 | `autonumber` | メッセージに番号を付ける |
 | `box 色 名前` 〜 `end` | 参加者をグループにまとめる |
-| `+`、`-` | 処理中の区間を帯で示す |
+| `->>+`、`-->>-`（矢印の後ろの `+` と `-`） | 処理の開始から終了までを帯で示す |
 | `Note` | 注記を付ける |
 | `rect 色` 〜 `end` | 範囲に背景色を付ける |
 

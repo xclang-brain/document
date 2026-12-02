@@ -17,7 +17,7 @@ hide:
 | --- | --- |
 | [1. 最新の AI 動向](01-ai-trends.md) | コーディングエージェントの普及、コーディング以外の工程、仕様書と設計書、Markdown の広がり |
 | [2. Markdown とは](02-markdown.md) | 記号で書式を表すテキスト形式、基本の記法 |
-| [3. Markdown のメリット・デメリット](03-merits-demerits.md) | AI との相性、デメリットと HTML 化で補える点 |
+| [3. Markdown のメリット・デメリット](03-merits-demerits.md) | AI との親和性、デメリットと HTML 化で補える点 |
 | [4. 編集方法](04-editing.md) | VS Code での編集、Copilot への依頼 |
 | [5. 閲覧方法](05-viewing.md) | VS Code、GitHub、SharePoint・OneDrive での表示 |
 | [6. Markdown と Mermaid](06-mermaid.md) | テキストで書く図（状態遷移図、シーケンス図）、デザインの指定 |
