@@ -1,7 +1,5 @@
 # Markdown 勉強会
 
-Markdown の勉強会の資料です。
-
 ```shell
 pip install mkdocs-material
 mkdocs serve    # プレビュー
