@@ -609,14 +609,41 @@ body {
 }
 
 @media screen and (max-width: 44.984375em) {
+  /* スマホ幅では、数字と説明を横に並べ、項目を縦に積む */
+  .md-typeset .stats table:not([class]) {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    row-gap: .4rem;
+    width: 100%;
+  }
+  .md-typeset .stats table:not([class]) thead,
+  .md-typeset .stats table:not([class]) tbody,
+  .md-typeset .stats table:not([class]) tr {
+    display: contents;
+  }
   .md-typeset .stats table:not([class]) th {
-    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+    padding: .5em .2em .5em .9em;
+    font-size: 1.5rem;
+    border-radius: var(--doc-radius) 0 0 var(--doc-radius);
   }
   .md-typeset .stats table:not([class]) td,
   .md-typeset .stats table:not([class]) td:first-child {
-    padding: .2em .4em .8em;
-    font-size: .7rem;
+    display: flex;
+    align-items: center;
+    padding: .5em .9em;
+    text-align: left;
+    border-radius: 0 var(--doc-radius) var(--doc-radius) 0;
   }
+  .md-typeset .stats table:not([class]) th:nth-child(1) { order: 1; }
+  .md-typeset .stats table:not([class]) td:nth-child(1) { order: 2; }
+  .md-typeset .stats table:not([class]) th:nth-child(2) { order: 3; }
+  .md-typeset .stats table:not([class]) td:nth-child(2) { order: 4; }
+  .md-typeset .stats table:not([class]) th:nth-child(3) { order: 5; }
+  .md-typeset .stats table:not([class]) td:nth-child(3) { order: 6; }
+  .md-typeset .stats table:not([class]) th:nth-child(4) { order: 7; }
+  .md-typeset .stats table:not([class]) td:nth-child(4) { order: 8; }
   .md-typeset .bars table:not([class]) td:first-child {
     white-space: normal;
   }
@@ -658,4 +685,8 @@ body {
 }
 .md-typeset .stats-focus table:not([class]) td:first-child {
   font-weight: 700;
+}
+[data-md-color-scheme="slate"] .md-typeset .stats-focus table:not([class]) th:first-child,
+[data-md-color-scheme="slate"] .md-typeset .stats-focus table:not([class]) td:first-child {
+  background: #23588f;
 }
