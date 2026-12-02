@@ -6,12 +6,12 @@
 
 Mermaid の図は、次のツールで表示できます。
 
-| ツール | 対応 |
+| ツール | 対応状況 |
 | --- | --- |
 | VS Code | バージョン 1.121 以降は、プレビュー（4.1）に標準で表示される[^2] |
-| GitHub | Issue、プルリクエスト、Markdown ファイルなどで表示される[^3] |
+| GitHub | Issue、プルリクエスト、Markdown のファイルなどで表示される[^3] |
 | MkDocs | 設定を追加すれば、変換後の HTML に図が表示される（8章） |
-| SharePoint、OneDrive | 公式の発表では、Mermaid への対応に触れられていない[^4] |
+| SharePoint、OneDrive | 公式の発表に、Mermaid への対応についての記載はない[^4] |
 
 ## 6.1 状態遷移図
 

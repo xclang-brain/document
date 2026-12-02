@@ -410,7 +410,7 @@ body {
   margin: 1.4em 0 .6em;
 }
 
-/* 進め方：Markdown の表を、1行ずつの枠にして見せる */
+/* 目次：Markdown の表を、1行ずつの枠にして見せる */
 .md-typeset .agenda table:not([class]) {
   font-size: .85rem;
   border: 0;
@@ -496,7 +496,7 @@ body {
     font-size: 1.7em;
   }
 
-  /* 進め方：列を横に並べず、1行目に章、2行目に内容を置く */
+  /* 目次：列を横に並べず、1行目に章、2行目に内容を置く */
   .md-typeset .agenda table:not([class]),
   .md-typeset .agenda table:not([class]) tbody {
     display: block;

@@ -17,7 +17,7 @@ Markdown を HTML に変換して Web サーバーに置けば、ブラウザだ
 - プレビューをダブルクリックすると、編集画面の該当箇所に移動する[^1]
 - 閲覧が中心なら、Markdown のファイルを最初からプレビューで開くように設定できる[^1]
 
-設定するには、コマンドパレット（++ctrl+shift+p++）で「Preferences: Open User Settings (JSON)」を選び、開いた設定ファイルの `{ }` の中に次の設定を追加します。
+コマンドパレット（++ctrl+shift+p++）で「Preferences: Open User Settings (JSON)」を選び、開いたファイルの `{ }` の中に次の行を追加します。
 
 ```json
 "workbench.editorAssociations": {
@@ -27,13 +27,13 @@ Markdown を HTML に変換して Web サーバーに置けば、ブラウザだ
 
 ## 5.2 GitHub
 
-- GitHub 上で Markdown のファイルを開くと、整形された状態で表示される。元のテキスト表示にも切り替えられる[^2]
+- GitHub 上で Markdown のファイルを開くと、整形して表示される。元のテキストの表示にも切り替えられる[^2]
 - 見出しから目次が自動生成される[^3]
-- 変更内容も、整形された表示のまま変更前後を比較できる[^2]
+- 変更前後の比較も、整形した表示のまま行える[^2]
 
 ## 5.3 SharePoint、OneDrive
 
-- Microsoft 365 の SharePoint や OneDrive でも、Markdown のファイルをブラウザ上で整形表示できる（2026年4月から順次提供されている機能）[^4]
+- Microsoft 365 の SharePoint や OneDrive でも、Markdown のファイルをブラウザ上で整形して表示できる（2026年4月から順次提供されている機能）[^4]
 - 表、リンク、コードブロックにも対応している[^4]
 - 同じ画面でそのまま編集もできる[^4]
 

@@ -1,7 +1,7 @@
 # 8. MkDocs と HTML 化
 
-- MkDocs は、Markdown のファイルから HTML のサイトを生成するツール。設定は `mkdocs.yml` の1ファイルにまとめる[^1]
-- HTML にしておけば、Markdown を知らない人でもブラウザだけで読める
+- MkDocs は、Markdown のファイルから Web サイト（HTML）を生成するツール。設定は `mkdocs.yml` の1ファイルにまとめる[^1]
+- HTML に変換しておけば、Markdown を知らない人でもブラウザだけで読める
 
 ```mermaid
 flowchart LR
@@ -54,7 +54,7 @@ Python がインストールされた PC で、次のコマンドを実行しま
 | コマンド | 動作 |
 | --- | --- |
 | `pip install mkdocs-material` | MkDocs と、テーマの Material for MkDocs をインストールする |
-| `mkdocs serve` | 手元の PC でサイトをプレビューする。Markdown を保存すると表示が自動で更新される |
+| `mkdocs serve` | 手元の PC でサイトをプレビューする。Markdown のファイルを保存すると表示が自動で更新される |
 | `mkdocs build` | `site/` フォルダに HTML を出力する |
 
 ## 8.4 公開
@@ -63,7 +63,7 @@ Python がインストールされた PC で、次のコマンドを実行しま
 
 ## おわりに
 
-実は、この資料自体も Markdown で書き、MkDocs で HTML にしたものです。
+実は、この資料も Markdown で書き、MkDocs で HTML に変換したものです。
 
 - 8.1 のフォルダ構成と 8.2 の `mkdocs.yml` は、この資料で実際に使っているもの
 - 公開には GitHub Actions を使っている。GitHub に push すると `mkdocs build` が自動で実行され、GitHub Pages に公開される
