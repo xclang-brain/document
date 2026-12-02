@@ -1,6 +1,6 @@
 # Markdown 勉強会
 
-組み込み機器のソフトウェア開発課向けの、Markdown の勉強会（30分）の資料です。
+組み込み機器のソフトウェア開発課向けの、Markdown の勉強会の資料です。
 
 ```shell
 pip install mkdocs-material

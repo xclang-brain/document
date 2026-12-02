@@ -2,7 +2,6 @@
 
 - MkDocs は、Markdown のファイルから HTML のサイトを作るツール。設定は `mkdocs.yml` の1ファイルに書く[^1]
 - HTML にすると、Markdown を知らない人も、ブラウザだけで読める
-- この資料も MkDocs で HTML にしている
 
 ```mermaid
 flowchart LR
@@ -14,7 +13,7 @@ flowchart LR
 
 ## 7.1 フォルダ構成
 
-この資料のフォルダ構成です。
+フォルダ構成の例です。
 
 ```text
 markdown-study/
@@ -29,7 +28,7 @@ markdown-study/
 
 ## 7.2 mkdocs.yml
 
-この資料の `mkdocs.yml` から、主な設定を抜き出したものです。
+`mkdocs.yml` の例です。主な設定だけを載せています。
 
 ```yaml
 site_name: Markdown 勉強会     # サイト名
@@ -61,7 +60,13 @@ Python が入った PC で、次のコマンドを実行します。
 ## 7.4 公開
 
 - `site/` フォルダの中身を Web サーバーに置くと、サイトとして公開できる[^2]
-- この資料は、GitHub に push すると、GitHub Actions が `mkdocs build` を実行し、GitHub Pages に公開する
+
+## おわりに
+
+実は、この資料も Markdown で書き、MkDocs で HTML にしています。
+
+- 7.1 のフォルダ構成と 7.2 の `mkdocs.yml` は、この資料のもの
+- GitHub に push すると、GitHub Actions が `mkdocs build` を実行し、GitHub Pages に公開する
 
 [^1]: [MkDocs](https://www.mkdocs.org/)
 [^2]: [Deploying your docs（MkDocs）](https://www.mkdocs.org/user-guide/deploying-your-docs/)
