@@ -53,9 +53,17 @@
 
 ## 2.3 ツールによる違い
 
-- 共通の仕様は CommonMark。最初の Markdown の説明にはあいまいな部分があり、ツールごとに解釈が分かれたため作られた[^3]
-- GitHub の Markdown は、CommonMark に表やタスクリストなどを追加したもの（GitHub Flavored Markdown）[^4]
-- 見出し、箇条書き、リンクなどは、どのツールでも同じように書ける。表、脚注、Mermaid（5章）などは、対応していないツールがある
+Markdown の記法には、どのツールでも使えるものと、ツールによって使えないものがあります。
+
+| 記法 | 例 | 使えるツール |
+| --- | --- | --- |
+| 共通の記法 | 見出し、箇条書き、太字、リンク、コード、画像 | どのツールでも使える |
+| ツールが追加した記法 | 表、脚注、Mermaid の図 | ツールによって違う |
+
+- 共通の記法は、CommonMark という仕様で決まっている[^3]
+- GitHub などのツールは、共通の記法に表などを追加している[^4]
+- 表は、VS Code、GitHub、MkDocs のどれでも使える
+- ツールが追加した記法を使うときは、表示するツールで確かめる
 
 [^1]: [Markdown（Daring Fireball）](https://daringfireball.net/projects/markdown/)
 [^2]: [Markdown: Syntax（Daring Fireball）](https://daringfireball.net/projects/markdown/syntax)
