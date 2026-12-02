@@ -16,7 +16,7 @@ Mermaid の図は、次の場所で表示されます。
 
 `状態 --> 状態 : イベント` の形で、1行に1つの遷移を書きます。`[*]` は開始を表します。`direction LR` は、左から右に並べる指定です。
 
-````markdown
+````markdown title="記述例"
 ```mermaid
 stateDiagram-v2
     direction LR
@@ -28,6 +28,10 @@ stateDiagram-v2
 ```
 ````
 
+<div class="preview" markdown>
+
+表示結果
+
 ```mermaid
 stateDiagram-v2
     direction LR
@@ -37,12 +41,14 @@ stateDiagram-v2
     計測中 --> 異常 : センサ異常
     異常 --> 待機 : リセット
 ```
+
+</div>
 
 ## 5.2 シーケンス図
 
 `送り手->>受け手: メッセージ` の形で、上から順に書きます。`-->>` は破線の矢印で、応答に使います。
 
-````markdown
+````markdown title="記述例"
 ```mermaid
 sequenceDiagram
     participant App as アプリ
@@ -55,6 +61,10 @@ sequenceDiagram
 ```
 ````
 
+<div class="preview" markdown>
+
+表示結果
+
 ```mermaid
 sequenceDiagram
     participant App as アプリ
@@ -65,6 +75,8 @@ sequenceDiagram
     HW-->>Drv: 送信完了割り込み
     Drv-->>App: 送信完了を通知
 ```
+
+</div>
 
 ## 5.3 注意点
 

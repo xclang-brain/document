@@ -5,11 +5,17 @@
 
 ## 6.1 書き方
 
-```markdown
+```markdown title="記述例"
 ![UART の送信波形](img/uart-frame.png)
 ```
 
+<div class="preview" markdown>
+
+表示結果
+
 ![UART の送信波形](img/uart-frame.png)
+
+</div>
 
 - `[ ]` の中には画像の説明を書く。画像を表示できないときに、代わりに表示される
 - `( )` の中には画像ファイルのパスを書く

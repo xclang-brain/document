@@ -1,10 +1,21 @@
+---
+hide:
+  - toc
+---
+
+<div class="hero" markdown>
+
 # Markdown 勉強会
 
 組み込み機器のソフトウェア開発課向けの、Markdown の勉強会（30分）の資料です。Markdown で文書を書き、図と画像を入れ、HTML にするまでを説明します。
 
 この資料も Markdown で書き、MkDocs で HTML にしています。
 
+</div>
+
 ## 進め方
+
+<div class="agenda" markdown>
 
 | 章 | 時間 | 内容 |
 | --- | --- | --- |
@@ -16,3 +27,5 @@
 | [6. Markdown と画像](06-images.md) | 3分 | 画像の貼り方と置き場所 |
 | [7. MkDocs と HTML 化](07-mkdocs.md) | 4分 | Markdown を HTML 化してサイトにする流れ |
 | 質疑 | 3分 | — |
+
+</div>

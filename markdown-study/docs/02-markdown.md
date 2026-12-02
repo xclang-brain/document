@@ -19,9 +19,7 @@
 
 ## 2.2 記述例と表示結果
 
-次のように書きます。
-
-```markdown
+```markdown title="記述例"
 ## UART 受信処理
 
 受信割り込みで **1バイトずつ** リングバッファに格納する。
@@ -35,11 +33,11 @@
 - データの取り出しは `uart_read()` で行う
 ```
 
-次のように表示されます。
+<div class="preview" markdown>
 
-<div class="md-sample" markdown>
+表示結果
 
-<p class="md-sample-heading">UART 受信処理</p>
+<p class="sample-heading">UART 受信処理</p>
 
 受信割り込みで **1バイトずつ** リングバッファに格納する。
 
