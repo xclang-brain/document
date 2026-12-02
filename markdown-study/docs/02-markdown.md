@@ -53,17 +53,16 @@
 
 ## 2.3 ツールによる違い
 
-Markdown の記法には、どのツールでも使えるものと、ツールによって使えないものがあります。
+基本の記法（2.1）は、VS Code、GitHub、MkDocs のどれでも使えます。それ以外の記法には、ツールによっては使えないものがあります。
 
 | 記法 | 例 | 使えるツール |
 | --- | --- | --- |
-| 共通の記法 | 見出し、箇条書き、太字、リンク、コード、画像 | どのツールでも使える |
-| ツールが追加した記法 | 表、脚注、Mermaid の図 | ツールによって違う |
+| 基本の記法（2.1） | 見出し、箇条書き、太字、コード、リンク、表、画像 | VS Code、GitHub、MkDocs のどれでも使える |
+| それ以外の記法 | 脚注、Mermaid の図（5章） | ツールによって違う |
 
-- 共通の記法は、CommonMark という仕様で決まっている[^3]
-- GitHub などのツールは、共通の記法に表などを追加している[^4]
-- 表は、VS Code、GitHub、MkDocs のどれでも使える
-- ツールが追加した記法を使うときは、表示するツールで確かめる
+- 基本の記法以外を使うときは、読む人が見るツールで表示されるかを確かめる
+- 見出しや箇条書きなどは、CommonMark という共通の仕様で決まっている[^3]
+- 表は、GitHub などのツールが共通の仕様に追加した記法[^4]。上の3つのツールは、どれも対応している
 
 [^1]: [Markdown（Daring Fireball）](https://daringfireball.net/projects/markdown/)
 [^2]: [Markdown: Syntax（Daring Fireball）](https://daringfireball.net/projects/markdown/syntax)

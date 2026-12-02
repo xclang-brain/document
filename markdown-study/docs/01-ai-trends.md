@@ -79,10 +79,12 @@ flowchart LR
     M --> AI(["AI"])
 ```
 
+トークンは、AI が文章を処理するときの単位です。AI が一度に読める量も、利用量も、トークンで数えます。
+
 - Microsoft は MarkItDown を公開した理由に、主要な AI が Markdown をよく理解でき、トークンも少なく済むことを挙げている[^5]
 - Cloudflare は 2026年2月に Markdown for Agents を公開した[^7]
 
-トークンは、AI が文章を処理するときの単位です。AI が一度に読める量も、利用量も、トークンで数えます。Cloudflare のブログ記事1本の場合、HTML では 16,180 トークン、Markdown では 3,150 トークンで、約80%少なくなります[^7]。
+Cloudflare のブログ記事1本の場合、HTML では 16,180 トークン、Markdown では 3,150 トークンで、約80%少なくなります[^7]。
 
 ```mermaid
 ---
