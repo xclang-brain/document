@@ -2,7 +2,7 @@
 
 AI に読ませる文書にも、AI が書く文書にも、Markdown が使われています。ここでは Markdown に関わる動向を4つ紹介します。
 
-## 1.1 Markdown で書く AI への指示
+## 1.1 指示ファイル
 
 Copilot は、プロジェクトに置かれた指示ファイルを読んでから作業します。指示ファイルは Markdown で書きます[^1]。
 
@@ -30,25 +30,23 @@ Copilot は、プロジェクトに置かれた指示ファイルを読んでか
 
 - `AGENTS.md` は 2025年12月に、Linux Foundation の下にある Agentic AI Foundation に寄贈された。6万以上のオープンソースプロジェクトが使っている[^4]
 
-## 1.2 Markdown で返る AI の回答
+## 1.2 AI の回答
 
 - 主要な LLM は、指示しなくても回答に Markdown を使う[^5]
 - Copilot Chat の画面は、回答の Markdown を見出しや表に整形して表示している
 - 図も Mermaid（5章）のコードで返せる[^6]
 - 回答は、そのまま Markdown の文書に貼り付けられる
 
-## 1.3 AI に読ませる文書の Markdown への変換
+## 1.3 Markdown への変換
 
 - Microsoft は、Word・Excel・PowerPoint・PDF を Markdown に変換するツール「MarkItDown」を公開している。主要な LLM は Markdown をよく理解でき、トークンも少なく済むことを理由に挙げている[^5]
 - Cloudflare は 2026年2月に、Web ページを Markdown に変換して AI に返す機能を公開した。同社のブログ記事の場合、HTML では 16,180 トークン、Markdown では 3,150 トークンで、約80%少ない[^7]
 
 トークンは、AI が文章を処理するときの単位です。AI が一度に読める量も、利用量も、トークンで数えます。
 
-!!! tip "ポイント"
+最初から Markdown で書いた文書は、変換せずに AI に渡せます。
 
-    最初から Markdown で書いた文書は、変換せずに AI に渡せます。
-
-## 1.4 AI に実装させるための Markdown の仕様書
+## 1.4 仕様書からの実装
 
 - GitHub が公開している「Spec Kit」は、仕様 → 計画 → タスク → コードの順に、AI と開発を進めるツールキット[^8]
 - 仕様、計画、タスクは Markdown のファイルとして残る[^9]
