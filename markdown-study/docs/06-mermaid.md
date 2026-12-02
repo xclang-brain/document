@@ -1,20 +1,21 @@
 # 6. Markdown と Mermaid
 
-- Mermaid は、テキストから図を作るツール[^1]
-- Markdown の中に ` ```mermaid ` で始まるコードブロックを作り、その中に図を書く
-- 図もテキストなので、差分を確認でき、AI に書かせることも読ませることもできる
+- Mermaid は、テキストで書いた定義から図を生成するツール[^1]
+- Markdown の中に ` ```mermaid ` で始まるコードブロックを置き、その中に図の定義を書く
+- 図もテキストなので差分を確認でき、AI に書かせることも読ませることもできる
 
 Mermaid の図は、次のツールで表示できます。
 
 | ツール | 対応 |
 | --- | --- |
-| VS Code | 1.121 以降は、プレビュー（4.1）に標準で表示される[^2] |
+| VS Code | バージョン 1.121 以降は、プレビュー（4.1）に標準で表示される[^2] |
 | GitHub | Issue、プルリクエスト、Markdown ファイルなどで表示される[^3] |
-| MkDocs | 設定を追加すると、変換した HTML に表示される（8章） |
+| MkDocs | 設定を追加すれば、変換後の HTML に図が表示される（8章） |
+| SharePoint、OneDrive | 公式の発表では、Mermaid への対応に触れられていない[^4] |
 
 ## 6.1 状態遷移図
 
-`状態 --> 状態 : イベント` の形で、1行に1つの遷移を書きます。`[*]` は開始を表します。`direction LR` は、左から右に並べる指定です。
+遷移は `状態 --> 状態 : イベント` の形で、1行に1つずつ書きます。`[*]` は開始点、`direction LR` は左から右へ並べる指定です。
 
 ````markdown title="記述例"
 ```mermaid
@@ -46,7 +47,7 @@ stateDiagram-v2
 
 ## 6.2 シーケンス図
 
-`送り手->>受け手: メッセージ` の形で、上から順に書きます。`-->>` は破線の矢印で、応答に使います。
+メッセージは `送信元->>送信先: メッセージ` の形で、上から順に書きます。`-->>` は破線の矢印で、応答を表すときに使います。
 
 ````markdown title="記述例"
 ```mermaid
@@ -80,10 +81,11 @@ sequenceDiagram
 
 ## 6.3 注意点
 
-- 図の配置は自動で決まる。図形の位置や線の経路を細かく指定することはできない
-- 回路図や、配置に意味がある図は、Mermaid ではなく画像で入れる（7章）
-- 表示するツールによって Mermaid のバージョンが違う。新しい種類の図は、表示されないことがある
+- レイアウトは自動で決まる。図形の位置や線の経路は細かく指定できない
+- 回路図など、配置そのものに意味がある図は、Mermaid ではなく画像で入れる（7章）
+- ツールによって対応する Mermaid のバージョンが異なる。新しい種類の図は表示されないことがある
 
 [^1]: [About Mermaid（Mermaid）](https://mermaid.js.org/intro/)
 [^2]: [Visual Studio Code 1.121](https://code.visualstudio.com/updates/v1_121)
 [^3]: [ダイアグラムの作成（GitHub Docs）](https://docs.github.com/ja/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)
+[^4]: [Introducing Markdown support in SharePoint and OneDrive（Microsoft Tech Community）](https://techcommunity.microsoft.com/blog/onedriveblog/introducing-markdown-support-in-sharepoint-and-onedrive/4512174)

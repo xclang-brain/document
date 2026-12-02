@@ -1,14 +1,14 @@
 # 8. MkDocs と HTML 化
 
-- MkDocs は、Markdown のファイルから HTML のサイトを作るツール。設定は `mkdocs.yml` の1ファイルに書く[^1]
-- HTML にすると、Markdown を知らない人も、ブラウザだけで読める
+- MkDocs は、Markdown のファイルから HTML のサイトを生成するツール。設定は `mkdocs.yml` の1ファイルにまとめる[^1]
+- HTML にしておけば、Markdown を知らない人でもブラウザだけで読める
 
 ```mermaid
 flowchart LR
     A["Markdown<br/>docs/*.md"] --> C["mkdocs build"]
     B["設定<br/>mkdocs.yml"] --> C
     C --> D["HTML<br/>site/*.html"]
-    D --> E["Web サーバーに置き、<br/>ブラウザで読む"]
+    D --> E["Web サーバーに置いて<br/>ブラウザで閲覧"]
 ```
 
 ## 8.1 フォルダ構成
@@ -28,7 +28,7 @@ markdown-study/
 
 ## 8.2 mkdocs.yml
 
-`mkdocs.yml` の例です。主な設定だけを載せています。
+`mkdocs.yml` の例です（主な設定のみ）。
 
 ```yaml
 site_name: Markdown 勉強会     # サイト名
@@ -49,24 +49,24 @@ nav:                           # 左側に出る目次
 
 ## 8.3 コマンド
 
-Python が入った PC で、次のコマンドを実行します。
+Python がインストールされた PC で、次のコマンドを実行します。
 
 | コマンド | 動作 |
 | --- | --- |
 | `pip install mkdocs-material` | MkDocs と、テーマの Material for MkDocs をインストールする |
-| `mkdocs serve` | 手元の PC でサイトを表示する。Markdown を保存すると、表示が更新される |
+| `mkdocs serve` | 手元の PC でサイトをプレビューする。Markdown を保存すると表示が自動で更新される |
 | `mkdocs build` | `site/` フォルダに HTML を出力する |
 
 ## 8.4 公開
 
-`site/` フォルダの中身を Web サーバーに置くと、サイトとして公開できます[^2]。
+`site/` フォルダの中身を Web サーバーに置けば、サイトとして公開できます[^2]。
 
 ## おわりに
 
-実は、この資料も Markdown で書き、MkDocs で HTML にしています。
+実は、この資料自体も Markdown で書き、MkDocs で HTML にしたものです。
 
-- 8.1 のフォルダ構成と 8.2 の `mkdocs.yml` は、この資料のもの
-- 公開には GitHub Actions を使っている。GitHub に push すると `mkdocs build` を実行し、GitHub Pages に公開する
+- 8.1 のフォルダ構成と 8.2 の `mkdocs.yml` は、この資料で実際に使っているもの
+- 公開には GitHub Actions を使っている。GitHub に push すると `mkdocs build` が自動で実行され、GitHub Pages に公開される
 
 [^1]: [MkDocs](https://www.mkdocs.org/)
 [^2]: [Deploying your docs（MkDocs）](https://www.mkdocs.org/user-guide/deploying-your-docs/)
