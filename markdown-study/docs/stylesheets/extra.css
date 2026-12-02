@@ -399,17 +399,12 @@ body {
 }
 .md-typeset .hero h1 {
   padding-bottom: .45em;
-  margin-bottom: .6em;
+  margin-bottom: 0;
   font-size: 2em;
   color: #ffffff;
 }
 .md-typeset .hero h1::after {
   background: rgba(255, 255, 255, .85);
-}
-.md-typeset .hero p {
-  max-width: 40em;
-  margin: .5em 0 0;
-  font-size: 1.04em;
 }
 .md-typeset .hero + h2 {
   margin: 1.4em 0 .6em;
