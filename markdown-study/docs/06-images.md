@@ -51,6 +51,8 @@ MkDocs では、属性を後ろに付けます（`attr_list` の設定が必要�
 ![UART の送信波形](img/uart-frame.png){ width="400" }
 ```
 
+この書き方は、VS Code のプレビューと GitHub では `{ width="400" }` が文字のまま表示されます。
+
 [^1]: [基本的な書き込みと書式設定の構文（GitHub Docs）](https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 [^2]: [Markdown and Visual Studio Code](https://code.visualstudio.com/docs/languages/markdown)
 [^3]: [Images（Material for MkDocs）](https://squidfunk.github.io/mkdocs-material/reference/images/)

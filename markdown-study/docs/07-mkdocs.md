@@ -58,15 +58,10 @@ Python が入った PC で、次のコマンドを実行します。
 | `mkdocs serve` | 手元の PC でサイトを表示する。Markdown を保存すると、表示が更新される |
 | `mkdocs build` | `site/` フォルダに HTML を出力する |
 
-!!! note "Material for MkDocs の保守期限"
-
-    テーマの Material for MkDocs は、2027年5月5日で保守が終わります。`mkdocs build` の実行時にも、その案内が表示されます。開発元は後継のツール「Zensical」に開発を移しており、Zensical は `mkdocs.yml` を読めます（プラグインは一部のみ対応）[^2]。
-
 ## 7.4 公開
 
-- `site/` フォルダの中身を Web サーバーに置くと、サイトとして公開できる[^3]
+- `site/` フォルダの中身を Web サーバーに置くと、サイトとして公開できる[^2]
 - この資料は、GitHub に push すると、GitHub Actions が `mkdocs build` を実行し、GitHub Pages に公開する
 
 [^1]: [MkDocs](https://www.mkdocs.org/)
-[^2]: [Zensical – A modern static site generator（Material for MkDocs）](https://squidfunk.github.io/mkdocs-material/blog/2025/11/05/zensical/)
-[^3]: [Deploying your docs（MkDocs）](https://www.mkdocs.org/user-guide/deploying-your-docs/)
+[^2]: [Deploying your docs（MkDocs）](https://www.mkdocs.org/user-guide/deploying-your-docs/)
