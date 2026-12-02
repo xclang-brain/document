@@ -45,7 +45,6 @@
   /* この資料で追加した色 */
   --doc-surface: #f4f7fa;
   --doc-border: #d5dde6;
-  --doc-accent-soft: #e2f3f1;
   --doc-accent-strong: #0a5f5b;
   --doc-hero-from: #14304d;
   --doc-hero-to: #0b6f75;
@@ -79,14 +78,29 @@
 
   --doc-surface: #1c2630;
   --doc-border: #2f3c4b;
-  --doc-accent-soft: #17343a;
   --doc-accent-strong: #7fe0d6;
   --doc-hero-from: #14304d;
   --doc-hero-to: #0b5f66;
 }
 
 /* ------------------------------------------------------------------
- * 3. 文字
+ * 3. 大きさの基準
+ * ---------------------------------------------------------------- */
+:root {
+  /* コード、ラベル、表示結果の左右の余白をそろえる */
+  --doc-pad: .9rem;
+  --doc-radius: .4rem;
+}
+
+/* 大きい画面（会議室のモニターなど）では、全体を大きくする */
+@media screen and (min-width: 100em) {
+  html {
+    font-size: 150%;
+  }
+}
+
+/* ------------------------------------------------------------------
+ * 4. 文字
  *    本文は 16px 以上、行間は 1.5 倍以上、1行は 40 字前後にする
  * ---------------------------------------------------------------- */
 body {
@@ -105,18 +119,17 @@ body {
 }
 
 .md-typeset :is(h1, h2, h3) {
-  color: var(--md-default-fg-color);
   font-weight: 700;
+  color: var(--md-default-fg-color);
   letter-spacing: .01em;
-  font-feature-settings: "palt";
   text-wrap: balance;
   word-break: auto-phrase;
 }
 
 .md-typeset h1 {
   position: relative;
-  margin: 0 0 1.1em;
   padding-bottom: .55em;
+  margin: 0 0 1.1em;
   font-size: 1.9em;
   line-height: 1.4;
 }
@@ -133,8 +146,8 @@ body {
 
 .md-typeset h2 {
   position: relative;
-  margin: 2.6em 0 1em;
   padding-bottom: .45em;
+  margin: 2.6em 0 1em;
   font-size: 1.35em;
   line-height: 1.5;
   border-bottom: .1rem solid var(--doc-border);
@@ -161,34 +174,30 @@ body {
 
 /* 章の最初の箇条書きは、囲んで要点にする */
 .md-typeset h1 + ul {
-  margin: 0 0 1.6em;
   padding: .9em 1.2em .9em .6em;
+  margin: 0 0 1.6em;
   background: var(--doc-surface);
   border-left: .2rem solid var(--md-accent-fg-color);
-  border-radius: 0 .4rem .4rem 0;
+  border-radius: 0 var(--doc-radius) var(--doc-radius) 0;
 }
 .md-typeset h1 + ul > li:last-child {
   margin-bottom: 0;
 }
 
 /* リンクは色だけに頼らず、下線も付ける */
-.md-typeset a:not(.headerlink):not(.footnote-ref):not(.md-button) {
+.md-typeset a:not(.headerlink):not(.footnote-ref) {
   text-decoration: underline;
   text-decoration-thickness: .06em;
-  text-underline-offset: .22em;
   text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  text-underline-offset: .22em;
   transition: text-decoration-color 125ms;
 }
-.md-typeset a:not(.headerlink):not(.footnote-ref):not(.md-button):is(:hover, :focus) {
+.md-typeset a:not(.headerlink):not(.footnote-ref):is(:hover, :focus) {
   text-decoration-color: currentColor;
 }
 
-.md-typeset ::selection {
-  background: var(--doc-accent-soft);
-}
-
 /* ------------------------------------------------------------------
- * 4. コード
+ * 5. コード
  * ---------------------------------------------------------------- */
 .md-typeset code {
   padding: .05em .4em;
@@ -198,33 +207,82 @@ body {
 }
 
 .md-typeset pre > code {
-  padding: 1em 1.2em;
+  padding: .8rem var(--doc-pad);
   line-height: 1.75;
   border: .05rem solid var(--doc-border);
-  border-radius: .4rem;
+  border-radius: var(--doc-radius);
 }
 
-/* コードの上に付ける見出し（title="..."） */
-.md-typeset .highlight span.filename {
-  margin-top: 1em;
-  padding: .55em 1.2em;
-  font-size: .8em;
+/* コードの上のラベル（title="..." で付ける）と、表示結果のラベル */
+.md-typeset .highlight span.filename,
+.md-typeset .preview > p:first-child {
+  padding: .4rem var(--doc-pad);
+  font-size: .7rem;
   font-weight: 700;
+  line-height: 1.6;
   color: var(--md-default-fg-color--light);
   background: var(--doc-surface);
+}
+.md-typeset .highlight span.filename {
+  margin-top: 1em;
   border: .05rem solid var(--doc-border);
   border-bottom: 0;
-  border-radius: .4rem .4rem 0 0;
+  border-radius: var(--doc-radius) var(--doc-radius) 0 0;
 }
 .md-typeset .highlight span.filename + pre {
   margin-top: 0;
 }
 .md-typeset .highlight span.filename + pre > code {
-  border-radius: 0 0 .4rem .4rem;
+  border-radius: 0 0 var(--doc-radius) var(--doc-radius);
 }
 
 /* ------------------------------------------------------------------
- * 5. 表
+ * 6. 表示結果
+ *    記述例の直後に置き、書いたものと表示を1組の枠で見せる
+ * ---------------------------------------------------------------- */
+.md-typeset .preview {
+  padding: 0 var(--doc-pad);
+  margin: 1em 0;
+  overflow: hidden;
+  border: .05rem solid var(--doc-border);
+  border-radius: var(--doc-radius);
+}
+.md-typeset .preview > p:first-child {
+  margin: 0 calc(-1 * var(--doc-pad)) 1em;
+  border-bottom: .05rem solid var(--doc-border);
+}
+/* 直前のコードとつなげる */
+.md-typeset .highlight + .preview {
+  margin-top: -1em;
+  border-top: 0;
+  border-radius: 0 0 var(--doc-radius) var(--doc-radius);
+}
+.md-typeset .highlight:has(+ .preview) pre > code,
+.md-typeset .highlight:has(+ .preview) span.filename + pre > code {
+  border-radius: 0;
+}
+/* 表示結果の中の表は、書いたとおりに見せる（幅を広げず、太字にもしない） */
+.md-typeset .preview .md-typeset__table {
+  display: inline-block;
+}
+.md-typeset .preview table:not([class]) {
+  width: auto;
+}
+.md-typeset .preview table:not([class]) td:first-child {
+  font-weight: 400;
+}
+.md-typeset .preview img:not(.twemoji):not(.emojione) {
+  border: 0;
+}
+/* 表示結果の中の見出しの見本（目次に出さないよう、段落で書いている） */
+.md-typeset .preview .sample-heading {
+  margin: .2em 0 .6em;
+  font-size: 1.3em;
+  font-weight: 700;
+}
+
+/* ------------------------------------------------------------------
+ * 7. 表
  * ---------------------------------------------------------------- */
 /* 表を本文の幅いっぱいに広げる */
 .md-typeset__table {
@@ -235,7 +293,7 @@ body {
   width: 100%;
   font-size: .8rem;
   border: .05rem solid var(--doc-border);
-  border-radius: .4rem;
+  border-radius: var(--doc-radius);
 }
 .md-typeset table:not([class]) :is(th, td) {
   padding: .75em 1.1em;
@@ -266,78 +324,24 @@ body {
 }
 
 /* ------------------------------------------------------------------
- * 6. 囲み（!!! で書くブロック）
+ * 8. 囲み（!!! で書くブロック）
  * ---------------------------------------------------------------- */
 .md-typeset :is(.admonition, details) {
   font-size: .8rem;
   border-width: .05rem;
-  border-radius: .4rem;
+  border-radius: var(--doc-radius);
   box-shadow: none;
-}
-.md-typeset .admonition > .admonition-title {
-  font-weight: 700;
-}
-
-/* 表示結果：コードの直後に置き、書いたものと表示を対にして見せる */
-:root {
-  --md-admonition-icon--preview: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0 8a5 5 0 0 1-5-5 5 5 0 0 1 5-5 5 5 0 0 1 5 5 5 5 0 0 1-5 5m0-12.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5"/></svg>');
-}
-.md-typeset .admonition.preview {
-  font-size: inherit;
-  border-color: var(--doc-border);
-}
-.md-typeset .admonition.preview:focus-within {
-  box-shadow: none;
-}
-.md-typeset .preview > .admonition-title {
-  font-size: .8em;
-  color: var(--md-default-fg-color--light);
-  background: var(--doc-surface);
-  border-bottom: .05rem solid var(--doc-border);
-}
-.md-typeset .preview > .admonition-title::before {
-  background-color: var(--md-accent-fg-color);
-  -webkit-mask-image: var(--md-admonition-icon--preview);
-  mask-image: var(--md-admonition-icon--preview);
-}
-/* 直前のコードとつなげる */
-.md-typeset .highlight + .admonition.preview {
-  margin-top: -1em;
-  border-top: 0;
-  border-radius: 0 0 .4rem .4rem;
-}
-.md-typeset .highlight:has(+ .admonition.preview) pre > code {
-  border-radius: 0;
-}
-.md-typeset .highlight:has(+ .admonition.preview) span.filename + pre > code {
-  border-radius: 0;
-}
-.md-typeset .admonition.preview .mermaid {
-  margin: 1.2em 0;
-}
-/* 表示結果の中の表は、中身に合わせた幅にする */
-.md-typeset .admonition.preview .md-typeset__table {
-  display: inline-block;
-}
-.md-typeset .admonition.preview table:not([class]) {
-  width: auto;
-}
-/* 表示結果の中の見出しの見本（目次に出さないよう、段落で書いている） */
-.md-typeset .sample-heading {
-  display: block;
-  margin: .2em 0 .6em;
-  font-size: 1.3em;
 }
 
 /* ------------------------------------------------------------------
- * 7. 画像と図
+ * 9. 画像と図
  * ---------------------------------------------------------------- */
 .md-typeset img:not(.twemoji):not(.emojione) {
   display: block;
   margin: 1.2em auto;
   background: #ffffff;
   border: .05rem solid var(--doc-border);
-  border-radius: .4rem;
+  border-radius: var(--doc-radius);
 }
 
 .md-typeset .mermaid {
@@ -346,7 +350,7 @@ body {
 }
 
 /* ------------------------------------------------------------------
- * 8. 脚注（出典）
+ * 10. 脚注（出典）
  * ---------------------------------------------------------------- */
 .md-typeset .footnote {
   margin-top: 3em;
@@ -358,19 +362,19 @@ body {
 }
 
 /* ------------------------------------------------------------------
- * 9. トップページ
+ * 11. トップページ
  * ---------------------------------------------------------------- */
 .md-typeset .hero {
-  margin-bottom: 2.4em;
-  padding: 2.2rem 2.4rem;
+  padding: 1.8rem 2.2rem;
+  margin-bottom: 2em;
   color: #ffffff;
   background: linear-gradient(120deg, var(--doc-hero-from), var(--doc-hero-to));
   border-radius: .6rem;
 }
 .md-typeset .hero h1 {
-  margin-bottom: .7em;
   padding-bottom: .5em;
-  font-size: 2.2em;
+  margin-bottom: .7em;
+  font-size: 2.1em;
   color: #ffffff;
 }
 .md-typeset .hero h1::after {
@@ -381,58 +385,64 @@ body {
   margin: .5em 0 0;
   font-size: 1.04em;
 }
+.md-typeset .hero + h2 {
+  margin-top: 1.6em;
+}
 
-/* 進め方のカード */
-.md-typeset .agenda.grid {
-  grid-gap: .7rem;
+/* 進め方：Markdown の表を、1行ずつの枠にして見せる */
+.md-typeset .agenda table:not([class]) {
+  font-size: .85rem;
+  border: 0;
+  border-spacing: 0 .4rem;
+  border-collapse: separate;
+  border-radius: 0;
 }
-.md-typeset .agenda.grid.cards > :is(ul, ol) > li {
-  display: flex;
-  flex-direction: column;
-  padding: 1.1rem 1.2rem;
-  border-color: var(--doc-border);
-  border-radius: .5rem;
-  transition: border-color 200ms, box-shadow 200ms, transform 200ms;
+.md-typeset .agenda table:not([class]) th {
+  padding-top: 0;
+  padding-bottom: .1em;
+  font-size: .7rem;
+  color: var(--md-default-fg-color--light);
+  background: none;
+  border: 0;
 }
-.md-typeset .agenda.grid.cards > :is(ul, ol) > li:is(:hover, :focus-within) {
-  border-color: var(--md-accent-fg-color);
-  box-shadow: var(--md-shadow-z2);
-  transform: translateY(-.1rem);
+.md-typeset .agenda table:not([class]) td {
+  padding: .7em 1.1em;
+  vertical-align: middle;
+  background: var(--md-default-bg-color);
+  border-top: .05rem solid var(--doc-border);
+  border-bottom: .05rem solid var(--doc-border);
+  transition: background-color 125ms;
 }
-.md-typeset .agenda.grid.cards > :is(ul, ol) > li > p:first-child {
-  font-size: 1.08em;
-  line-height: 1.5;
+.md-typeset .agenda table:not([class]) td:first-child {
+  white-space: nowrap;
+  border-left: .2rem solid var(--md-accent-fg-color);
+  border-radius: var(--doc-radius) 0 0 var(--doc-radius);
 }
-.md-typeset .agenda.grid.cards > :is(ul, ol) > li > p:first-child .twemoji {
-  color: var(--md-accent-fg-color);
-}
-.md-typeset .agenda.grid.cards > :is(ul, ol) > li > p:first-child a {
+.md-typeset .agenda table:not([class]) td:first-child a {
   color: var(--md-default-fg-color);
-  text-decoration-color: transparent;
 }
-.md-typeset .agenda.grid.cards > :is(ul, ol) > li > p:first-child a:is(:hover, :focus) {
+.md-typeset .agenda table:not([class]) td:first-child a:is(:hover, :focus) {
   color: var(--md-accent-fg-color);
 }
-.md-typeset .agenda.grid.cards > :is(ul, ol) > li > hr {
-  margin: .8em 0;
-}
-/* カードの最後の行（時間）を右下に置く */
-.md-typeset .agenda.grid.cards > :is(ul, ol) > li > p:last-child {
-  align-self: flex-end;
-  margin: auto 0 0;
-  padding: .15em .8em;
-  font-size: .82em;
+.md-typeset .agenda table:not([class]) td:nth-child(2) {
   font-weight: 700;
   color: var(--doc-accent-strong);
-  background: var(--doc-accent-soft);
-  border-radius: 2em;
+  white-space: nowrap;
 }
-.md-typeset .agenda.grid.cards > :is(ul, ol) > li > p:nth-last-child(2) {
-  margin-bottom: 1em;
+.md-typeset .agenda table:not([class]) td:last-child {
+  color: var(--md-default-fg-color--light);
+  border-right: .05rem solid var(--doc-border);
+  border-radius: 0 var(--doc-radius) var(--doc-radius) 0;
+}
+.md-typeset .agenda table:not([class]) tbody tr:hover {
+  background: none;
+}
+.md-typeset .agenda table:not([class]) tbody tr:hover td {
+  background: var(--doc-surface);
 }
 
 /* ------------------------------------------------------------------
- * 10. ナビゲーション
+ * 12. ナビゲーション
  * ---------------------------------------------------------------- */
 .md-nav__link--active {
   font-weight: 700;
@@ -442,19 +452,7 @@ body {
 }
 
 /* ------------------------------------------------------------------
- * 11. 動きを減らす設定の人には、動きを付けない
- * ---------------------------------------------------------------- */
-@media (prefers-reduced-motion: reduce) {
-  .md-typeset .agenda.grid.cards > :is(ul, ol) > li {
-    transition: none;
-  }
-  .md-typeset .agenda.grid.cards > :is(ul, ol) > li:is(:hover, :focus-within) {
-    transform: none;
-  }
-}
-
-/* ------------------------------------------------------------------
- * 12. 狭い画面（スマートフォン）
+ * 13. 狭い画面（スマートフォン）
  *     コードも本文と同じ幅に収め、表示結果とずれないようにする
  * ---------------------------------------------------------------- */
 @media screen and (max-width: 44.984375em) {
@@ -463,21 +461,60 @@ body {
     margin-left: 0;
   }
   .md-content__inner > .highlight > pre > code {
-    border-radius: .4rem;
+    border-radius: var(--doc-radius);
   }
   .md-content__inner > .highlight > .filename {
-    border-radius: .4rem .4rem 0 0;
+    border-radius: var(--doc-radius) var(--doc-radius) 0 0;
   }
   .md-content__inner > .highlight > .filename + pre > code {
-    border-radius: 0 0 .4rem .4rem;
+    border-radius: 0 0 var(--doc-radius) var(--doc-radius);
   }
-  .md-content__inner > .highlight:has(+ .admonition.preview) > pre > code {
+  .md-content__inner > .highlight:has(+ .preview) > pre > code,
+  .md-content__inner > .highlight:has(+ .preview) > .filename + pre > code {
     border-radius: 0;
   }
   .md-typeset .hero {
-    padding: 1.6rem 1.2rem;
+    padding: 1.4rem 1.2rem;
   }
   .md-typeset .hero h1 {
     font-size: 1.7em;
+  }
+
+  /* 進め方：列を横に並べず、1行目に章と時間、2行目に内容を置く */
+  .md-typeset .agenda table:not([class]),
+  .md-typeset .agenda table:not([class]) tbody {
+    display: block;
+  }
+  .md-typeset .agenda table:not([class]) thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .md-typeset .agenda table:not([class]) tr {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .1rem .8rem;
+    align-items: baseline;
+    padding: .6rem .8rem;
+    margin-bottom: .4rem;
+    border: .05rem solid var(--doc-border);
+    border-left: .2rem solid var(--md-accent-fg-color);
+    border-radius: var(--doc-radius);
+  }
+  .md-typeset .agenda table:not([class]) td,
+  .md-typeset .agenda table:not([class]) td:first-child,
+  .md-typeset .agenda table:not([class]) td:last-child {
+    padding: 0;
+    white-space: normal;
+    background: none;
+    border: 0;
+  }
+  .md-typeset .agenda table:not([class]) td:first-child {
+    flex: 1 1 0;
+  }
+  .md-typeset .agenda table:not([class]) td:last-child {
+    flex: 1 0 100%;
   }
 }

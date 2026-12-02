@@ -28,6 +28,6 @@ Copilot Chat に、Markdown で書くように依頼します。
 
 !!! warning "注意"
 
-    Copilot が書いた文書は、内容が正しいかを人が読んで確かめる
+    Copilot が書いた文書は、内容が正しいかを人が読んで確かめる。
 
 [^1]: [Markdown and Visual Studio Code](https://code.visualstudio.com/docs/languages/markdown)
