@@ -1,4 +1,4 @@
-# 7. MkDocs と HTML 化
+# 8. MkDocs と HTML 化
 
 - MkDocs は、Markdown のファイルから HTML のサイトを作るツール。設定は `mkdocs.yml` の1ファイルに書く[^1]
 - HTML にすると、Markdown を知らない人も、ブラウザだけで読める
@@ -11,7 +11,7 @@ flowchart LR
     D --> E["Web サーバーに置き、<br/>ブラウザで読む"]
 ```
 
-## 7.1 フォルダ構成
+## 8.1 フォルダ構成
 
 フォルダ構成の例です。
 
@@ -26,7 +26,7 @@ markdown-study/
         └── uart-frame.png
 ```
 
-## 7.2 mkdocs.yml
+## 8.2 mkdocs.yml
 
 `mkdocs.yml` の例です。主な設定だけを載せています。
 
@@ -36,8 +36,8 @@ theme:
   name: material               # テーマ（見た目）
   language: ja
 markdown_extensions:
-  - attr_list                  # 画像の大きさの指定（6.4）
-  - pymdownx.superfences:      # Mermaid の表示（5章）
+  - attr_list                  # 画像の大きさの指定（7.4）
+  - pymdownx.superfences:      # Mermaid の表示（6章）
       custom_fences:
         - name: mermaid
           class: mermaid
@@ -47,7 +47,7 @@ nav:                           # 左側に出る目次
   - 1. 最新の AI 動向: 01-ai-trends.md
 ```
 
-## 7.3 コマンド
+## 8.3 コマンド
 
 Python が入った PC で、次のコマンドを実行します。
 
@@ -57,7 +57,7 @@ Python が入った PC で、次のコマンドを実行します。
 | `mkdocs serve` | 手元の PC でサイトを表示する。Markdown を保存すると、表示が更新される |
 | `mkdocs build` | `site/` フォルダに HTML を出力する |
 
-## 7.4 公開
+## 8.4 公開
 
 `site/` フォルダの中身を Web サーバーに置くと、サイトとして公開できます[^2]。
 
@@ -65,7 +65,7 @@ Python が入った PC で、次のコマンドを実行します。
 
 実は、この資料も Markdown で書き、MkDocs で HTML にしています。
 
-- 7.1 のフォルダ構成と 7.2 の `mkdocs.yml` は、この資料のもの
+- 8.1 のフォルダ構成と 8.2 の `mkdocs.yml` は、この資料のもの
 - 公開には GitHub Actions を使っている。GitHub に push すると `mkdocs build` を実行し、GitHub Pages に公開する
 
 [^1]: [MkDocs](https://www.mkdocs.org/)

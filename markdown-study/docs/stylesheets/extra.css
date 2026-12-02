@@ -534,3 +534,88 @@ body {
     flex: 1 0 100%;
   }
 }
+
+/* ------------------------------------------------------------------
+ * 14. 数値の見せ方
+ * ---------------------------------------------------------------- */
+/* 大きな数字：表の見出し行に数字、次の行に説明を書く */
+.md-typeset .stats table:not([class]) {
+  table-layout: fixed;
+  border: 0;
+  border-spacing: .5rem 0;
+  border-collapse: separate;
+  border-radius: 0;
+}
+.md-typeset .stats table:not([class]) th {
+  padding: .5em .4em 0;
+  font-size: 2.2rem;
+  line-height: 1.3;
+  color: var(--md-accent-fg-color);
+  text-align: center;
+  background: var(--doc-surface);
+  border: 0;
+  border-radius: var(--doc-radius) var(--doc-radius) 0 0;
+}
+.md-typeset .stats table:not([class]) td,
+.md-typeset .stats table:not([class]) td:first-child {
+  padding: .2em .9em 1em;
+  font-weight: 400;
+  text-align: center;
+  background: var(--doc-surface);
+  border: 0;
+  border-radius: 0 0 var(--doc-radius) var(--doc-radius);
+}
+
+/* 棒グラフ：表の2列目に <meter> と数値を書く */
+.md-typeset .bars table:not([class]) td:first-child {
+  white-space: nowrap;
+}
+.md-typeset .bars table:not([class]) td:last-child {
+  width: 60%;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.md-typeset .bars meter {
+  width: calc(100% - 4.6em);
+  height: .8rem;
+  margin-right: .6em;
+  vertical-align: middle;
+  appearance: none;
+  background: var(--doc-surface);
+  border: 0;
+  border-radius: .2rem;
+}
+.md-typeset .bars meter::-webkit-meter-bar {
+  height: .8rem;
+  background: var(--doc-surface);
+  border: 0;
+  border-radius: .2rem;
+}
+.md-typeset .bars meter::-webkit-meter-optimum-value {
+  background: var(--md-accent-fg-color);
+  border-radius: .2rem;
+}
+.md-typeset .bars meter::-moz-meter-bar {
+  background: var(--md-accent-fg-color);
+  border-radius: .2rem;
+}
+.md-typeset .bars table:not([class]) tbody tr:hover {
+  background: none;
+}
+
+@media screen and (max-width: 44.984375em) {
+  .md-typeset .stats table:not([class]) th {
+    font-size: 1.6rem;
+  }
+  .md-typeset .stats table:not([class]) td,
+  .md-typeset .stats table:not([class]) td:first-child {
+    padding: .2em .4em .8em;
+    font-size: .7rem;
+  }
+  .md-typeset .bars table:not([class]) td:first-child {
+    white-space: normal;
+  }
+  .md-typeset .bars table:not([class]) td:last-child {
+    width: 55%;
+  }
+}

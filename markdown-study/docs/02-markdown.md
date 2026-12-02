@@ -15,7 +15,7 @@
 | コード | 文中は `` `code` ``、複数行は ` ``` ` の行で囲む |
 | リンク | `[表示する文字](URL)` |
 | 表 | 列を `|` で区切り、見出し行の下に `| --- |` の行を書く |
-| 画像 | `![説明](画像のパス)`（6章） |
+| 画像 | `![説明](画像のパス)`（7章） |
 
 ## 2.2 記述例と表示結果
 
@@ -51,21 +51,5 @@
 
 </div>
 
-## 2.3 ツールによる違い
-
-Markdown のファイルは、ツールが記号を読み取り、整形して表示します。この資料では、役割の違う3つのツールを扱います。
-
-| ツール | 役割 |
-| --- | --- |
-| VS Code | エディタ。書きながら、プレビューで表示を確かめる（4章） |
-| GitHub | Web のサービス。リポジトリに置いた Markdown を、整形して表示する |
-| MkDocs | 変換ツール。Markdown を HTML に変換する（7章） |
-
-基本の記法（2.1）は、この3つのどれでも使えます。脚注や Mermaid の図（5章）などは、ツールによっては使えません。使う前に、そのツールで表示を確かめます。
-
-ツールによって違うのは、共通の仕様（CommonMark[^3]）に、それぞれのツールが記法を追加しているためです[^4]。
-
 [^1]: [Markdown（Daring Fireball）](https://daringfireball.net/projects/markdown/)
 [^2]: [Markdown: Syntax（Daring Fireball）](https://daringfireball.net/projects/markdown/syntax)
-[^3]: [CommonMark](https://commonmark.org/)
-[^4]: [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
