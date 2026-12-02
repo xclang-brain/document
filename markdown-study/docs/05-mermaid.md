@@ -16,7 +16,7 @@ Mermaid の図は、次の場所で表示されます。
 
 `状態 --> 状態 : イベント` の形で、1行に1つの遷移を書きます。`[*]` は開始を表します。`direction LR` は、左から右に並べる指定です。
 
-````markdown
+````markdown title="書き方"
 ```mermaid
 stateDiagram-v2
     direction LR
@@ -28,21 +28,23 @@ stateDiagram-v2
 ```
 ````
 
-```mermaid
-stateDiagram-v2
-    direction LR
-    [*] --> 待機
-    待機 --> 計測中 : 開始要求
-    計測中 --> 待機 : 計測完了
-    計測中 --> 異常 : センサ異常
-    異常 --> 待機 : リセット
-```
+!!! preview "表示結果"
+
+    ```mermaid
+    stateDiagram-v2
+        direction LR
+        [*] --> 待機
+        待機 --> 計測中 : 開始要求
+        計測中 --> 待機 : 計測完了
+        計測中 --> 異常 : センサ異常
+        異常 --> 待機 : リセット
+    ```
 
 ## 5.2 シーケンス図
 
 `送り手->>受け手: メッセージ` の形で、上から順に書きます。`-->>` は破線の矢印で、応答に使います。
 
-````markdown
+````markdown title="書き方"
 ```mermaid
 sequenceDiagram
     participant App as アプリ
@@ -55,16 +57,18 @@ sequenceDiagram
 ```
 ````
 
-```mermaid
-sequenceDiagram
-    participant App as アプリ
-    participant Drv as UART ドライバ
-    participant HW as UART
-    App->>Drv: 送信要求
-    Drv->>HW: 送信データを書き込む
-    HW-->>Drv: 送信完了割り込み
-    Drv-->>App: 送信完了を通知
-```
+!!! preview "表示結果"
+
+    ```mermaid
+    sequenceDiagram
+        participant App as アプリ
+        participant Drv as UART ドライバ
+        participant HW as UART
+        App->>Drv: 送信要求
+        Drv->>HW: 送信データを書き込む
+        HW-->>Drv: 送信完了割り込み
+        Drv-->>App: 送信完了を通知
+    ```
 
 ## 5.3 注意点
 

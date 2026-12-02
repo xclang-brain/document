@@ -6,9 +6,30 @@ theme:
   font:
     text: Noto Sans JP
     code: Roboto Mono
+  icon:
+    logo: material/language-markdown
+  palette:
+    # 色は docs/stylesheets/extra.css で指定する
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: ダークモードに切り替える
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: ライトモードに切り替える
   features:
     - navigation.sections
     - navigation.footer
+    - navigation.top
+    - toc.follow
+    - content.code.copy
 plugins: []
 extra_css:
   - stylesheets/extra.css
@@ -24,6 +45,9 @@ markdown_extensions:
           format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.highlight
   - pymdownx.keys
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - footnotes
 nav:
   - 概要: index.md

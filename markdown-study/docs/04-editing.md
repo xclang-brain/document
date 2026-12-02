@@ -26,6 +26,8 @@ Copilot Chat に、Markdown で書くように依頼します。
 | 図にする | 「この状態遷移を、Mermaid の状態遷移図にして」 |
 | 直す | 「この文書の表記ゆれを直して」 |
 
-- Copilot が書いた文書は、内容が正しいかを人が読んで確かめる
+!!! warning "注意"
+
+    Copilot が書いた文書は、内容が正しいかを人が読んで確かめる
 
 [^1]: [Markdown and Visual Studio Code](https://code.visualstudio.com/docs/languages/markdown)

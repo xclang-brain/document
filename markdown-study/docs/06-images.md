@@ -5,11 +5,13 @@
 
 ## 6.1 書き方
 
-```markdown
+```markdown title="書き方"
 ![UART の送信波形](img/uart-frame.png)
 ```
 
-![UART の送信波形](img/uart-frame.png)
+!!! preview "表示結果"
+
+    ![UART の送信波形](img/uart-frame.png)
 
 - `[ ]` の中には画像の説明を書く。画像を表示できないときに、代わりに表示される
 - `( )` の中には画像ファイルのパスを書く

@@ -14,7 +14,7 @@ Copilot は、プロジェクトに置かれた指示ファイルを読んでか
 
 `AGENTS.md` の例です。特別な書式はなく、見出しと箇条書きで書きます。
 
-```markdown
+```markdown title="AGENTS.md"
 # AGENTS.md
 
 ## ビルド
@@ -42,9 +42,13 @@ Copilot は、プロジェクトに置かれた指示ファイルを読んでか
 - Microsoft は、Word・Excel・PowerPoint・PDF を Markdown に変換するツール「MarkItDown」を公開している。主要な LLM は Markdown をよく理解でき、トークンも少なく済むことを理由に挙げている[^5]
 - Cloudflare は 2026年2月に、Web ページを Markdown に変換して AI に返す機能を公開した。同社のブログ記事の場合、HTML では 16,180 トークン、Markdown では 3,150 トークンで、約80%少ない[^7]
 
-トークンは、AI が文章を処理するときの単位です。AI が一度に読める量も、利用量も、トークンで数えます。
+!!! note "トークン"
 
-最初から Markdown で書いた文書は、変換せずに AI に渡せます。
+    AI が文章を処理するときの単位です。AI が一度に読める量も、利用量も、トークンで数えます。
+
+!!! tip "ポイント"
+
+    最初から Markdown で書いた文書は、変換せずに AI に渡せます。
 
 ## 1.4 仕様書を Markdown で書き、AI に実装させる
 
