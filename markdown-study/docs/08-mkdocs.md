@@ -2,7 +2,7 @@
 
 ## 8.1 Markdown と HTML の使い分け
 
-原稿は Markdown で書き、AI には Markdown のまま渡し、人は HTML に変換したものを読む、という使い分けが広がっています。
+原稿は Markdown で書き、AI には Markdown のまま渡し、人は HTML に変換したものを読む、という使い分けが広がっている。
 
 ```mermaid
 flowchart LR
@@ -16,7 +16,7 @@ flowchart LR
 
 ## 8.2 MkDocs
 
-この使い分けを実現する手段の1つが MkDocs です。
+この使い分けを実現する手段の1つが MkDocs である。
 
 - MkDocs は、Markdown のファイルから Web サイト（HTML）を生成するツール[^3]
 - 設定は `mkdocs.yml` の1ファイルにまとめる
@@ -24,7 +24,7 @@ flowchart LR
 
 ## 8.3 フォルダ構成
 
-フォルダ構成の例です。
+フォルダ構成の例を示す。
 
 ```text
 markdown-study/
@@ -39,7 +39,7 @@ markdown-study/
 
 ## 8.4 mkdocs.yml
 
-`mkdocs.yml` の例です（主な設定のみ）。
+`mkdocs.yml` の例を示す（主な設定のみ）。
 
 ```yaml
 site_name: Markdown 勉強会     # サイト名
@@ -60,7 +60,7 @@ nav:                           # 左側に出る目次
 
 ## 8.5 コマンド
 
-Python がインストールされた PC で、次のコマンドを実行します。
+Python がインストールされた PC で、次のコマンドを実行する。
 
 | コマンド | 動作 |
 | --- | --- |
@@ -70,9 +70,9 @@ Python がインストールされた PC で、次のコマンドを実行しま
 
 ## 8.6 公開
 
-`site/` フォルダの中身を Web サーバーに置けば、サイトとして公開できます[^4]。
+`site/` フォルダの中身を Web サーバーに置けば、サイトとして公開できる[^4]。
 
-公開先としてよく使われるのが、GitHub Pages（GitHub のリポジトリから Web サイトを公開する機能）です。GitHub Actions と組み合わせると、ビルドから公開までを自動化できます[^5]。
+公開先としてよく使われるのが、GitHub Pages（GitHub のリポジトリから Web サイトを公開する機能）である。GitHub Actions と組み合わせると、ビルドから公開までを自動化できる[^5]。
 
 1. Markdown のファイルを編集し、プルリクエストを出す
 2. レビューを受けて、マージする
@@ -80,7 +80,7 @@ Python がインストールされた PC で、次のコマンドを実行しま
 
 ## おわりに
 
-この資料も Markdown で書き、MkDocs で HTML に変換したものです。
+この資料も Markdown で書き、MkDocs で HTML に変換したものである。
 
 [^1]: [Markdown and Visual Studio Code（Markdown 版）](https://code.visualstudio.com/docs/languages/markdown.md) ／ [概要（Claude Code Docs、Markdown 版）](https://code.claude.com/docs/ja/overview.md)
 [^2]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)

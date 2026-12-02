@@ -6,4 +6,4 @@ mkdocs serve    # プレビュー
 mkdocs build    # site/ に HTML を出力
 ```
 
-図は Markdown の中に Mermaid で直接書いています。
+図は Markdown の中に Mermaid で直接書いている。

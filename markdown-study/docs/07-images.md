@@ -43,21 +43,21 @@ docs/
 
 ## 7.4 大きさの指定
 
-Markdown には、画像の大きさを指定する記法がありません。
+Markdown には、画像の大きさを指定する記法がない。
 
-VS Code と GitHub では、HTML の `<img>` タグを使って指定します。
+VS Code と GitHub では、HTML の `<img>` タグを使って指定する。
 
 ```html
 <img src="img/uart-frame.png" alt="UART の送信波形" width="400">
 ```
 
-MkDocs では、画像の記法の後ろに属性を付けて指定します（`attr_list` の設定が必要）[^3]。MkDocs で `<img>` タグを使うと、標準の設定では画像のパスがずれて表示されません。
+MkDocs では、画像の記法の後ろに属性を付けて指定する（`attr_list` の設定が必要）[^3]。MkDocs で `<img>` タグを使うと、標準の設定では画像のパスがずれて表示されない。
 
 ```markdown
 ![UART の送信波形](img/uart-frame.png){ width="400" }
 ```
 
-ただし、この書き方は VS Code のプレビューと GitHub では解釈されず、`{ width="400" }` が文字のまま表示されます。
+ただし、この書き方は VS Code のプレビューと GitHub では解釈されず、`{ width="400" }` が文字のまま表示される。
 
 [^1]: [基本的な書き込みと書式設定の構文（GitHub Docs）](https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 [^2]: [Markdown and Visual Studio Code](https://code.visualstudio.com/docs/languages/markdown)
