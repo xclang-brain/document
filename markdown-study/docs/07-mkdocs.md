@@ -59,14 +59,14 @@ Python が入った PC で、次のコマンドを実行します。
 
 ## 7.4 公開
 
-- `site/` フォルダの中身を Web サーバーに置くと、サイトとして公開できる[^2]
+`site/` フォルダの中身を Web サーバーに置くと、サイトとして公開できます[^2]。
 
 ## おわりに
 
 実は、この資料も Markdown で書き、MkDocs で HTML にしています。
 
 - 7.1 のフォルダ構成と 7.2 の `mkdocs.yml` は、この資料のもの
-- GitHub に push すると、GitHub Actions が `mkdocs build` を実行し、GitHub Pages に公開する
+- 公開には GitHub Actions を使っている。GitHub に push すると `mkdocs build` を実行し、GitHub Pages に公開する
 
 [^1]: [MkDocs](https://www.mkdocs.org/)
 [^2]: [Deploying your docs（MkDocs）](https://www.mkdocs.org/user-guide/deploying-your-docs/)
