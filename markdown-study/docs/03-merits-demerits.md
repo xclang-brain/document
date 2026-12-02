@@ -11,11 +11,11 @@ Markdown のメリットは、**AI との親和性が高い**ことである。
 | メリット | 説明 |
 | --- | --- |
 | AI が読める | テキスト形式なので、AI エージェントが変換なしで読み取れる |
-| AI が書ける | AI エージェントが人に渡す文書は、Markdown が主流である。Claude Code の開発チームは「Markdown は、エージェントが人とやり取りするファイル形式の主流になった」と述べている（2026年5月）[^1]。GitHub Copilot の実装計画や、Kiro や Spec Kit の仕様書・設計書も、Markdown のファイルである[^2] |
-| AI の処理量が少ない | 書式の記述が少ないため、トークン数（AI が文章を処理する単位）を抑えられる |
+| AI が書ける | AI エージェントが人に渡す文書は、Markdown が主流である。Claude Code の開発チームは2026年5月に、「Markdown は、エージェントが人とやり取りするファイル形式の主流になった」と述べている[^1]。GitHub Copilot の実装計画や、Kiro や GitHub Spec Kit の仕様書・設計書も、Markdown のファイルである[^2] |
+| AI の処理量が少ない | 書式の記述が少ないため、トークン数を抑えられる |
 | AI の変更を確認できる | テキストなので、差分表示で、AI が書き換えた箇所を行単位で確認できる |
 
-ある Web ページを、HTML のままの場合と Markdown に変換した場合とで比べた例では、Markdown のほうがトークン数が約80%少なくなった[^3]。
+トークンは、AI が文章を処理する単位である。ある Web ページを、HTML のままの場合と Markdown に変換した場合とで比べた例では、Markdown のほうがトークン数が約80%少なくなった[^3]。
 
 <div class="bars" markdown>
 
@@ -58,5 +58,5 @@ Markdown のメリットは、**AI との親和性が高い**ことである。
 </div>
 
 [^1]: [Using Claude Code: The unreasonable effectiveness of HTML（claude.dev Blog）](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/)
-[^2]: [Plan work with agents in VS Code（VS Code Docs）](https://code.visualstudio.com/docs/copilot/agents/planning) ／ [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [Quick Start Guide（Spec Kit）](https://github.github.com/spec-kit/quickstart.html)
+[^2]: [Plan work with agents in VS Code（VS Code Docs）](https://code.visualstudio.com/docs/copilot/agents/planning) ／ [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [Quick Start Guide（GitHub Spec Kit）](https://github.github.com/spec-kit/quickstart.html)
 [^3]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)

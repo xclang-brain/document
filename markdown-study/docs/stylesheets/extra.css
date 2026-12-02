@@ -565,6 +565,7 @@ body {
   padding: .2em .9em 1em;
   font-weight: 400;
   text-align: center;
+  white-space: normal;
   background: var(--doc-surface);
   border: 0;
   border-radius: 0 0 var(--doc-radius) var(--doc-radius);
@@ -609,7 +610,7 @@ body {
 
 @media screen and (max-width: 44.984375em) {
   .md-typeset .stats table:not([class]) th {
-    font-size: 1.6rem;
+    font-size: 1.3rem;
   }
   .md-typeset .stats table:not([class]) td,
   .md-typeset .stats table:not([class]) td:first-child {
@@ -647,4 +648,14 @@ body {
 /* 題のない囲み */
 .md-typeset .admonition > p:first-child:not(.admonition-title) {
   margin-top: .6rem;
+}
+
+/* 大きな数字のうち、いちばん伝えたい1つ目を目立たせる */
+.md-typeset .stats-focus table:not([class]) th:first-child,
+.md-typeset .stats-focus table:not([class]) td:first-child {
+  color: #ffffff;
+  background: var(--doc-hero-from);
+}
+.md-typeset .stats-focus table:not([class]) td:first-child {
+  font-weight: 700;
 }
