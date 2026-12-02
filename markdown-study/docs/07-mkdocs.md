@@ -31,7 +31,7 @@ markdown-study/
 
 この資料の `mkdocs.yml` から、主な設定を抜き出したものです。
 
-```yaml title="mkdocs.yml"
+```yaml
 site_name: Markdown 勉強会     # サイト名
 theme:
   name: material               # テーマ（見た目）

@@ -269,6 +269,7 @@ body {
   width: auto;
 }
 .md-typeset .preview table:not([class]) td:first-child {
+  min-width: 0;
   font-weight: 400;
 }
 .md-typeset .preview img:not(.twemoji):not(.emojione) {
@@ -309,13 +310,20 @@ body {
 .md-typeset table:not([class]) td {
   border-top: .05rem solid var(--doc-border);
 }
-/* 1列目は項目名なので太字にする */
+/* 1列目は項目名なので太字にし、折り返すときは行の長さをそろえる */
 .md-typeset table:not([class]) td:first-child {
   font-weight: 700;
+  text-wrap: balance;
 }
 .md-typeset table:not([class]) tbody tr:hover {
   background: var(--doc-surface);
   box-shadow: none;
+}
+/* 2列の表は、1列目（項目名）を広めに取り、短い項目名が途中で折り返されないようにする */
+@media screen and (min-width: 45em) {
+  .md-typeset table:not([class]) td:first-child:nth-last-child(2) {
+    min-width: 14.5em;
+  }
 }
 /* 表の中のコードは途中で折り返さず、太字にもしない */
 .md-typeset table:not([class]) code {
@@ -349,6 +357,26 @@ body {
   text-align: center;
 }
 
+/* ダークでは、図を白い台紙に載せ、色をライトと同じにする
+   （図の中の矢印の先は色を変えられず、暗い背景では見えなくなるため） */
+[data-md-color-scheme="slate"] .md-typeset .mermaid {
+  --md-mermaid-edge-color: #24313f;
+  --md-mermaid-node-bg-color: rgba(11, 122, 117, .1);
+  --md-mermaid-node-fg-color: #0b7a75;
+  --md-mermaid-label-bg-color: #ffffff;
+  --md-mermaid-label-fg-color: #24313f;
+  --md-mermaid-sequence-actor-bg-color: #ffffff;
+  --md-mermaid-sequence-actor-fg-color: #24313f;
+  --md-mermaid-sequence-actor-border-color: #0b7a75;
+  --md-mermaid-sequence-actor-line-color: rgba(28, 39, 51, .36);
+  --md-mermaid-sequence-message-fg-color: #24313f;
+  --md-mermaid-sequence-message-line-color: #24313f;
+
+  padding: 1rem;
+  background: #ffffff;
+  border-radius: var(--doc-radius);
+}
+
 /* ------------------------------------------------------------------
  * 10. 脚注（出典）
  * ---------------------------------------------------------------- */
@@ -365,16 +393,16 @@ body {
  * 11. トップページ
  * ---------------------------------------------------------------- */
 .md-typeset .hero {
-  padding: 1.8rem 2.2rem;
-  margin-bottom: 2em;
+  padding: 1.4rem 2rem 1.5rem;
+  margin-bottom: 1.6em;
   color: #ffffff;
   background: linear-gradient(120deg, var(--doc-hero-from), var(--doc-hero-to));
   border-radius: .6rem;
 }
 .md-typeset .hero h1 {
-  padding-bottom: .5em;
-  margin-bottom: .7em;
-  font-size: 2.1em;
+  padding-bottom: .45em;
+  margin-bottom: .6em;
+  font-size: 2em;
   color: #ffffff;
 }
 .md-typeset .hero h1::after {
@@ -386,14 +414,14 @@ body {
   font-size: 1.04em;
 }
 .md-typeset .hero + h2 {
-  margin-top: 1.6em;
+  margin: 1.4em 0 .6em;
 }
 
 /* 進め方：Markdown の表を、1行ずつの枠にして見せる */
 .md-typeset .agenda table:not([class]) {
   font-size: .85rem;
   border: 0;
-  border-spacing: 0 .4rem;
+  border-spacing: 0 .3rem;
   border-collapse: separate;
   border-radius: 0;
 }
@@ -406,7 +434,7 @@ body {
   border: 0;
 }
 .md-typeset .agenda table:not([class]) td {
-  padding: .7em 1.1em;
+  padding: .5em 1.1em;
   vertical-align: middle;
   background: var(--md-default-bg-color);
   border-top: .05rem solid var(--doc-border);

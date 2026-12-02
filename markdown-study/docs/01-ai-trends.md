@@ -14,7 +14,7 @@ Copilot は、プロジェクトに置かれた指示ファイルを読んでか
 
 `AGENTS.md` の例です。特別な書式はなく、見出しと箇条書きで書きます。
 
-```markdown title="AGENTS.md"
+```markdown
 # AGENTS.md
 
 ## ビルド
