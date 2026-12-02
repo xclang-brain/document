@@ -11,7 +11,7 @@ Markdown のメリットは、**AI との親和性が高い**ことである。
 | メリット | 説明 |
 | --- | --- |
 | AI が読める | テキスト形式なので、AI エージェントが変換なしで読み取れる |
-| AI が書ける | 主要な AI は、指示がなくても、回答を Markdown で出力することが多い[^1] |
+| AI が書ける | AI エージェントが作成する文書は、Markdown のファイルで出力される。GitHub Copilot が作成する実装計画や、Kiro や Spec Kit が作成する仕様書・設計書は、いずれも Markdown のファイルである[^1] |
 | AI の処理量が少ない | 書式の記述が少ないため、トークン数（AI が文章を処理する単位）を抑えられる |
 | AI の変更を確認できる | テキストなので、差分表示で、AI が書き換えた箇所を行単位で確認できる |
 
@@ -58,5 +58,5 @@ Markdown のデメリットは、人が読むときの見た目にある。
 
 </div>
 
-[^1]: [MarkItDown（Microsoft）](https://github.com/microsoft/markitdown)
+[^1]: [Plan work with agents in VS Code](https://code.visualstudio.com/docs/copilot/agents/planning) ／ [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [Quick Start Guide（Spec Kit）](https://github.github.com/spec-kit/quickstart.html)
 [^2]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
