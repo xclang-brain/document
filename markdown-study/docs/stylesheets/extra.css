@@ -322,6 +322,10 @@ body {
   .md-typeset table:not([class]) td:first-child:nth-last-child(2) {
     min-width: 14.5em;
   }
+  /* 3列の表は、1列目（観点）を折り返さない */
+  .md-typeset table:not([class]) td:first-child:nth-last-child(3) {
+    white-space: nowrap;
+  }
 }
 /* 表の中のコードは途中で折り返さず、太字にもしない */
 .md-typeset table:not([class]) code {
