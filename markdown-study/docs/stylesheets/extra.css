@@ -45,7 +45,6 @@
   /* この資料で追加した色 */
   --doc-surface: #f4f7fa;
   --doc-border: #d5dde6;
-  --doc-accent-strong: #0a5f5b;
   --doc-hero-from: #14304d;
   --doc-hero-to: #0b6f75;
 }
@@ -78,7 +77,6 @@
 
   --doc-surface: #1c2630;
   --doc-border: #2f3c4b;
-  --doc-accent-strong: #7fe0d6;
   --doc-hero-from: #14304d;
   --doc-hero-to: #0b5f66;
 }
@@ -452,11 +450,6 @@ body {
 .md-typeset .agenda table:not([class]) td:first-child a:is(:hover, :focus) {
   color: var(--md-accent-fg-color);
 }
-.md-typeset .agenda table:not([class]) td:nth-child(2) {
-  font-weight: 700;
-  color: var(--doc-accent-strong);
-  white-space: nowrap;
-}
 .md-typeset .agenda table:not([class]) td:last-child {
   color: var(--md-default-fg-color--light);
   border-right: .05rem solid var(--doc-border);
@@ -508,7 +501,7 @@ body {
     font-size: 1.7em;
   }
 
-  /* 進め方：列を横に並べず、1行目に章と時間、2行目に内容を置く */
+  /* 進め方：列を横に並べず、1行目に章、2行目に内容を置く */
   .md-typeset .agenda table:not([class]),
   .md-typeset .agenda table:not([class]) tbody {
     display: block;
