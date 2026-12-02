@@ -1,46 +1,29 @@
 # 1. 最新の AI 動向
 
-AI を活用した開発が広がるなかで、仕様書や設計書を Markdown で書く動きが出てきている。Markdown は、記号で書式を表すテキスト形式である（2章）。
+ソフトウェア開発は、AI が人を補助する段階から、AI が主体になって進める「AI 駆動開発」に移りつつある。AI 駆動開発では、仕様書や設計書も AI が作成する。その形式として広がっているのが、Markdown（記号で書式を表すテキスト形式。2章）である。
 
-## 1.1 コーディングエージェントの普及
+## 1.1 AI 駆動開発
 
-Stack Overflow の2026年の開発者調査では、業務での AI の利用を聞いた質問（回答者 約17,500人、複数回答）で、66%がコーディング用の AI を使っていると答えた。そのうち73%は毎日使っている[^1]。
+AI 駆動開発は、AI エージェント（指示を受けて、自律的に作業を進める AI）が開発作業の主体になり、人が監督する（方針を決め、成果物を確認する）進め方である[^1][^2]。
 
-<div class="stats" markdown>
+| | これまで | AI 駆動開発 |
+| --- | --- | --- |
+| 作業の主体 | 人。AI は、コード補完や質問への回答で補助する | AI エージェント。計画から実装、検証までを自律的に進める |
+| 人の役割 | 設計、実装、テストを人が行う | 方針を決め、工程の節目で AI の成果物を確認して承認する |
+| AI を使う範囲 | コーディングが中心 | 要件定義からテストまでの全工程 |
 
-| 66% | 73% |
-| --- | --- |
-| 業務でコーディング用の AI を使っている人 | そのうち毎日使っている人 |
+- GitHub（ソースコードを共有する Web サービス）は2026年10月に、開発者の役割を「方針を決め、判断し、出荷するものに責任を持つ」こと、AI エージェントの役割を「変更を実装し、検証する」ことと説明した[^3]
+- GitHub 上でレビューに出された変更のうち、AI エージェントが下書きを作成したものは、2026年3月には17%だったが、9月には40%を超えた[^4]
+- 人による確認は続いている。2026年11月に公表された LeadDev の調査（米国と欧州のエンジニアと管理者 377人）では、82%が、AI が生成したコードの大半またはすべてを、取り込む前に人が確認していると答えた[^5]
 
-</div>
+## 1.2 全工程への広がり
 
-この調査の概要は、次のとおり[^2]。
+AI 駆動開発では、コーディングだけでなく、要件定義、設計、テストも AI エージェントが進める。
 
-| 項目 | 内容 |
-| --- | --- |
-| 実施者 | Stack Overflow（プログラミングの Q&A サイト）。毎年実施している |
-| 回答者 | 169か国の 30,903人（質問によって回答者数は異なる）。Stack Overflow のサイトやメールで募集した利用者 |
-| 回答者の仕事 | 76%が、コードを書くことを主な仕事にしている。職種はフルスタック（27%）とバックエンド（14%）が多く、組み込みは3% |
+- AWS は、AI 駆動開発の進め方を「AI-DLC（AI 駆動開発ライフサイクル）」として公開している（2026年11月時点で 2.11 版）。開発の開始から運用までを5つのフェーズに分け、AI が各フェーズの作業を進め、人が承認してから次に進む[^1]
+- SCSK は2026年11月に、要件定義から設計、実装、テストまでの全工程を AI エージェントで支援する「AI 駆動開発ワークフロー」の導入を発表した。AI エージェントが前工程の成果物を後工程に引き継ぎ、工程をまたいで作業を進める。2026年度末までに、エンジニア4,000名を対象に教育を実施する[^2]
 
-コーディング用の AI の使い方は、大きく2つに分かれる。
-
-| 使い方 | 説明 |
-| --- | --- |
-| 支援として使う | 人がソースコードを書き、AI が補助する。コード補完、チャットでの質問への回答など |
-| エージェントとして使う | 作業そのものを AI に任せる。ソースコードの修正から動作確認までを AI が自律的に行う |
-
-エージェントとして使う AI を、コーディングエージェントと呼ぶ（以下、エージェント）。
-
-- 同じ調査で、この1年に使った製品を聞いた質問（回答者 約12,300人、複数回答）では、多い順に Claude Code（65.5%）、GitHub Copilot（58.7%）、OpenAI Codex（29.5%）[^1]
-- GitHub Copilot では、月間利用者の55%がエージェント機能を使っている（1年前は35%）[^3]
-
-## 1.2 コーディング以外の工程
-
-エージェントに任せる作業は、コーディングだけではなくなっている。調査、計画、テストの作成、レビューの依頼まで、エージェントが自律的に行う[^4]。
-
-GitHub は、ソースコードを共有するための Web サービスである。GitHub 上でレビューに出された変更のうち、エージェントが下書きを作成したものは、2026年3月には17%だったが、9月には40%を超えた[^3]。
-
-次の表は、1.1 の Stack Overflow の調査で、AI をどの作業に使っているかを聞いた結果である（回答者 約12,500人。主な作業を抜粋）[^1]。コーディングだけでなく、テスト、ドキュメントの作成、レビュー、要件や計画の作成にも使われている。
+開発者への調査でも、AI はコーディング以外の作業に使われている。次の表は、Stack Overflow の2026年の開発者調査で、AI をどの作業に使っているかを聞いた結果である（この設問の回答者 約12,500人。主な作業を抜粋）[^6]。
 
 <div class="bars" markdown>
 
@@ -55,11 +38,13 @@ GitHub は、ソースコードを共有するための Web サービスであ�
 
 </div>
 
+この調査は、Stack Overflow（プログラミングの Q&A サイト）が、利用者を対象に毎年行っている。2026年は、6月から8月に169か国の 30,903人が回答した。回答者の76%は、コードを書くことを主な仕事にしている。職種はフルスタックとバックエンドが多く、組み込みは3%である[^7]。
+
 ## 1.3 仕様書と設計書
 
-エージェントの活用は、仕様書や設計書の作成にも広がっている。実装の前に仕様書や設計書を作成し、その内容に沿ってエージェントが実装する進め方を「仕様駆動開発」と呼ぶ[^5]。
+AI 駆動開発では、仕様書や設計書も AI エージェントが作成し、人が確認する。実装の前に仕様書や設計書を作成し、それをもとに AI エージェントが実装する進め方を「仕様駆動開発」と呼ぶ[^8]。
 
-AWS の開発ツール「Kiro」では、仕様書や設計書の下書きもエージェントが作成し、人がレビューする。実装に入る前に作成するのは、次の3つのファイルである[^6]。
+AWS の開発ツール「Kiro」は、実装に入る前に、次の3つのファイルを作成する[^9]。
 
 | ファイル | 内容 |
 | --- | --- |
@@ -67,22 +52,25 @@ AWS の開発ツール「Kiro」では、仕様書や設計書の下書きもエ
 | `design.md` | どう作るか（アーキテクチャ、シーケンス図、エラー処理の方針） |
 | `tasks.md` | どの順序で作るか（実装タスクの一覧、進捗） |
 
-GitHub が公開している仕様駆動開発用のツール「Spec Kit」は、スター（利用者による評価）の数が15万を超えている[^7]。
+GitHub が公開している仕様駆動開発用のツール「Spec Kit」は、スター（利用者による評価）の数が15万を超えている（2026年12月時点）[^10]。
 
 ## 1.4 Markdown の広がり
 
-仕様駆動開発で使う仕様書や設計書は、Markdown で書くのが一般的である[^5]。Kiro や Spec Kit が作成するファイルも Markdown である。
+仕様駆動開発の仕様書や設計書は、Markdown で書くのが一般的である[^8]。
 
-- GitHub の公開リポジトリを対象にした研究では、73,030 件のリポジトリから、Markdown で書かれた仕様書ファイルが 470,795 件見つかった。その92%は、2026年1月から7月までに追加されたもの[^5]
-- 既存の文書を Markdown に変換して AI に渡す動きもある。Microsoft は、Word、Excel、PowerPoint、PDF を Markdown に変換するツール「MarkItDown」を公開している[^8]
+- GitHub の公開リポジトリを対象にした研究では、73,030 件のリポジトリから、Markdown で書かれた仕様書ファイルが 470,795 件見つかった。その92%は、2026年1月から7月までに追加されたもの[^8]
+- 既存の文書を Markdown に変換して AI に渡す動きもある。Microsoft は、Word、Excel、PowerPoint、PDF を Markdown に変換するツール「MarkItDown」を公開している[^11]
 
-Markdown が AI を使った開発に向いている理由は、3章で説明する。
+Markdown が AI 駆動開発に向いている理由は、3章で説明する。
 
-[^1]: [AI data 2026（Stack Overflow Developer Survey）](https://survey.stackoverflow.co/2026/ai/data)
-[^2]: [Methodology 2026](https://survey.stackoverflow.co/2026/methodology) ／ [Work data 2026（Stack Overflow Developer Survey）](https://survey.stackoverflow.co/2026/work/data)
-[^3]: [Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents（The GitHub Blog）](https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/)
-[^4]: [GitHub Copilot エージェントについて（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/agent-capabilities/about-agents/about-github-copilot-agents) ／ [概要（Claude Code Docs）](https://code.claude.com/docs/ja/overview)
-[^5]: [Spec-Driven Development as Prescribed and as Practiced（arXiv）](https://arxiv.org/abs/2608.25202)
-[^6]: [進化し続ける Kiro の仕様駆動開発を一度立ち止まって整理する（AWS builders.flash）](https://aws.amazon.com/jp/builders-flash/202606/organize-kiro-sdd-evolution/)
-[^7]: [Spec Kit（GitHub）](https://github.com/github/spec-kit)
-[^8]: [MarkItDown（Microsoft）](https://github.com/microsoft/markitdown)
+[^1]: [AI-DLC Workflows（awslabs、2026年11月時点の 2.11 版）](https://github.com/awslabs/aidlc-workflows) ／ [AI 駆動開発ライフサイクル：ソフトウェアエンジニアリングの再構築（AWS ブログ、2025年8月。公開当初の説明で、フェーズは3つ）](https://aws.amazon.com/jp/blogs/news/ai-driven-development-life-cycle/)
+[^2]: [システム開発・保守の全工程をカバーする「AI駆動開発ワークフロー」の導入開始（SCSK、2026年11月30日）](https://www.scsk.jp/news/2026/press/product/20261130.html) ／ [発表資料（PDF）](https://www.scsk.jp/news/2026/pdf/20261130.pdf)
+[^3]: [GitHub Universe 2026: Evolving every layer of the stack（The GitHub Blog）](https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack/)
+[^4]: [Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents（The GitHub Blog）](https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/)
+[^5]: [Nearly half of surveyed engineers and leaders say the AI agents that write their code also review it（VentureBeat、2026年11月24日）](https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it)
+[^6]: [AI data 2026（Stack Overflow Developer Survey）](https://survey.stackoverflow.co/2026/ai/data)
+[^7]: [Methodology 2026](https://survey.stackoverflow.co/2026/methodology) ／ [Work data 2026（Stack Overflow Developer Survey）](https://survey.stackoverflow.co/2026/work/data)
+[^8]: [Spec-Driven Development as Prescribed and as Practiced（arXiv）](https://arxiv.org/abs/2608.25202)
+[^9]: [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [進化し続ける Kiro の仕様駆動開発を一度立ち止まって整理する（AWS builders.flash）](https://aws.amazon.com/jp/builders-flash/202606/organize-kiro-sdd-evolution/)
+[^10]: [Spec Kit（GitHub）](https://github.com/github/spec-kit)
+[^11]: [MarkItDown（Microsoft）](https://github.com/microsoft/markitdown)

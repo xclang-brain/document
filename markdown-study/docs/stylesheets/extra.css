@@ -322,6 +322,10 @@ body {
   .md-typeset table:not([class]) td:first-child:nth-last-child(2) {
     min-width: 14.5em;
   }
+  /* 3列の表は、1列目（観点）を折り返さない */
+  .md-typeset table:not([class]) td:first-child:nth-last-child(3) {
+    white-space: nowrap;
+  }
 }
 /* 表の中のコードは途中で折り返さず、太字にもしない */
 .md-typeset table:not([class]) code {
@@ -618,4 +622,29 @@ body {
   .md-typeset .bars table:not([class]) td:last-child {
     width: 55%;
   }
+}
+
+/* ------------------------------------------------------------------
+ * 15. 章でいちばん伝えたいこと
+ * ---------------------------------------------------------------- */
+.md-typeset .key-message {
+  padding: 1.1rem 1.4rem;
+  margin: 1em 0 1.6em;
+  font-size: 1.25em;
+  font-weight: 700;
+  line-height: 1.6;
+  background: var(--doc-surface);
+  border-left: .3rem solid var(--md-accent-fg-color);
+  border-radius: 0 var(--doc-radius) var(--doc-radius) 0;
+}
+.md-typeset .key-message p {
+  margin: 0;
+}
+.md-typeset .key-message strong {
+  color: var(--md-accent-fg-color);
+}
+
+/* 題のない囲み */
+.md-typeset .admonition > p:first-child:not(.admonition-title) {
+  margin-top: .6rem;
 }

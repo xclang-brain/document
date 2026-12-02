@@ -70,109 +70,9 @@ sequenceDiagram
 
 </div>
 
-## 6.3 デザインの指定
+## 6.3 デザインの変更
 
-色やグループ分けを指定すると、図が読みやすくなる。
-
-### 色分け（状態遷移図）
-
-`classDef` で色を定義し、`class` で状態に適用する[^2]。
-
-````markdown title="記述例"
-```mermaid
-stateDiagram-v2
-    direction LR
-    classDef idle fill:#e3f2fd,stroke:#1565c0,color:#0d47a1
-    classDef busy fill:#e8f5e9,stroke:#2e7d32,color:#1b5e20
-    classDef error fill:#ffebee,stroke:#c62828,color:#b71c1c
-    state "待機" as Idle
-    state "計測中" as Busy
-    state "異常" as Error
-    [*] --> Idle
-    Idle --> Busy : 開始要求
-    Busy --> Idle : 計測完了
-    Busy --> Error : センサ異常
-    Error --> Idle : リセット
-    class Idle idle
-    class Busy busy
-    class Error error
-```
-````
-
-<div class="preview" markdown>
-
-表示結果
-
-```mermaid
-stateDiagram-v2
-    direction LR
-    classDef idle fill:#e3f2fd,stroke:#1565c0,color:#0d47a1
-    classDef busy fill:#e8f5e9,stroke:#2e7d32,color:#1b5e20
-    classDef error fill:#ffebee,stroke:#c62828,color:#b71c1c
-    state "待機" as Idle
-    state "計測中" as Busy
-    state "異常" as Error
-    [*] --> Idle
-    Idle --> Busy : 開始要求
-    Busy --> Idle : 計測完了
-    Busy --> Error : センサ異常
-    Error --> Idle : リセット
-    class Idle idle
-    class Busy busy
-    class Error error
-```
-
-</div>
-
-### 配色とグループ分け（シーケンス図）
-
-図全体の配色は、先頭の `config` で指定する[^3]。図の中では、次の書き方が使える[^4]。
-
-| 書き方 | 効果 |
-| --- | --- |
-| `autonumber` | メッセージに番号を付ける |
-| `box 色 名前` 〜 `end` | 参加者をグループにまとめる |
-| `->>+`、`-->>-`（矢印の後ろの `+` と `-`） | 処理の開始から終了までを帯で示す |
-| `Note` | 注記を付ける |
-| `rect 色` 〜 `end` | 範囲に背景色を付ける |
-
-````markdown title="記述例"
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    actorBkg: "#14304d"
-    actorBorder: "#14304d"
-    actorTextColor: "#ffffff"
-    signalColor: "#37474f"
-    signalTextColor: "#263238"
-    noteBkgColor: "#fff8e1"
-    noteBorderColor: "#f9a825"
-    activationBkgColor: "#b3d4f5"
-    activationBorderColor: "#14304d"
----
-sequenceDiagram
-    autonumber
-    box rgb(232, 240, 250) ソフトウェア
-        participant App as アプリ
-        participant Drv as UART ドライバ
-    end
-    box rgb(255, 244, 229) ハードウェア
-        participant HW as UART
-    end
-    App->>+Drv: 送信要求
-    Drv->>HW: 送信データを書き込む
-    Note right of HW: 送信中
-    HW-->>Drv: 送信完了割り込み
-    Drv-->>-App: 送信完了を通知
-    rect rgb(253, 236, 234)
-        Note over Drv,HW: 異常時
-        HW-->>Drv: エラー割り込み
-        Drv-->>App: エラーを通知
-    end
-```
-````
+6.1 と 6.2 の図は、標準の見た目である。Mermaid の記法では、配色やグループ分けも指定でき、図を読みやすくできる[^2]。6.2 のシーケンス図のデザインを変えた例を示す。
 
 <div class="preview" markdown>
 
@@ -192,8 +92,6 @@ config:
     actorTextColor: "#ffffff"
     signalColor: "#37474f"
     signalTextColor: "#263238"
-    noteBkgColor: "#fff8e1"
-    noteBorderColor: "#f9a825"
     activationBkgColor: "#b3d4f5"
     activationBorderColor: "#14304d"
 ---
@@ -208,19 +106,41 @@ sequenceDiagram
     end
     App->>+Drv: 送信要求
     Drv->>HW: 送信データを書き込む
-    Note right of HW: 送信中
     HW-->>Drv: 送信完了割り込み
     Drv-->>-App: 送信完了を通知
-    rect rgb(253, 236, 234)
-        Note over Drv,HW: 異常時
-        HW-->>Drv: エラー割り込み
-        Drv-->>App: エラーを通知
-    end
 ```
 
 </div>
 
+````markdown title="記述例"
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    actorBkg: "#14304d"
+    actorBorder: "#14304d"
+    actorTextColor: "#ffffff"
+    signalColor: "#37474f"
+    signalTextColor: "#263238"
+    activationBkgColor: "#b3d4f5"
+    activationBorderColor: "#14304d"
+---
+sequenceDiagram
+    autonumber
+    box rgb(232, 240, 250) ソフトウェア
+        participant App as アプリ
+        participant Drv as UART ドライバ
+    end
+    box rgb(255, 244, 229) ハードウェア
+        participant HW as UART
+    end
+    App->>+Drv: 送信要求
+    Drv->>HW: 送信データを書き込む
+    HW-->>Drv: 送信完了割り込み
+    Drv-->>-App: 送信完了を通知
+```
+````
+
 [^1]: [About Mermaid（Mermaid）](https://mermaid.js.org/intro/)
-[^2]: [State diagrams（Mermaid）](https://mermaid.js.org/syntax/stateDiagram.html)
-[^3]: [Theme Configuration（Mermaid）](https://mermaid.js.org/config/theming.html)
-[^4]: [Sequence diagrams（Mermaid）](https://mermaid.js.org/syntax/sequenceDiagram.html)
+[^2]: [Theme Configuration（Mermaid）](https://mermaid.js.org/config/theming.html) ／ [Sequence diagrams（Mermaid）](https://mermaid.js.org/syntax/sequenceDiagram.html)
