@@ -45,7 +45,7 @@
   /* この資料で追加した色 */
   --doc-surface: #f4f7fa;
   --doc-border: #d5dde6;
-  --doc-bar-muted: #b9c4cf;
+  --doc-bar-muted: #a3b1bf;
   --doc-focus-bg: #e6f3f2;
   --doc-hero-from: #14304d;
   --doc-hero-to: #0b6f75;
@@ -648,6 +648,7 @@ body {
   .md-typeset .stats table:not([class]) td:nth-child(3) { order: 6; }
   .md-typeset .stats table:not([class]) th:nth-child(4) { order: 7; }
   .md-typeset .stats table:not([class]) td:nth-child(4) { order: 8; }
+  .md-typeset .bars table:not([class]) th,
   .md-typeset .bars table:not([class]) td:first-child {
     white-space: normal;
   }
