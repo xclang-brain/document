@@ -11,9 +11,7 @@
 
 ## 5.1 VS Code
 
-- ファイルを開き、++ctrl+shift+v++ でプレビューに切り替える（4.1）
-- プレビューをダブルクリックすると、編集画面の該当箇所に移動する[^1]
-- 試験的な機能として、レンダリングした表示のまま編集できる「Markdown Editor」もある。エディター右上の「…」から「Reopen Editor With」→「Markdown Editor」を選ぶ[^1]
+編集せずに読むときは、ファイルを開き、++ctrl+shift+v++ でプレビューに切り替える[^1]。
 
 ## 5.2 GitHub
 
@@ -25,7 +23,6 @@
 
 - Microsoft 365 の SharePoint や OneDrive でも、2026年4月から順次、Markdown のファイルをブラウザ上でレンダリングして表示できるようになっている[^4]
 - 表、リンク、コードブロックにも対応している[^4]
-- 同じ画面でそのまま編集もできる[^4]
 
 [^1]: [Markdown and Visual Studio Code](https://code.visualstudio.com/docs/languages/markdown)
 [^2]: [非コード ファイルの操作（GitHub Docs）](https://docs.github.com/ja/repositories/working-with-files/using-files/working-with-non-code-files)
