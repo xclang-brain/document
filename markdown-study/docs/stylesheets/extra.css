@@ -45,6 +45,8 @@
   /* この資料で追加した色 */
   --doc-surface: #f4f7fa;
   --doc-border: #d5dde6;
+  --doc-bar-muted: #b9c4cf;
+  --doc-focus-bg: #e6f3f2;
   --doc-hero-from: #14304d;
   --doc-hero-to: #0b6f75;
 }
@@ -77,6 +79,8 @@
 
   --doc-surface: #1c2630;
   --doc-border: #2f3c4b;
+  --doc-bar-muted: #4a5868;
+  --doc-focus-bg: #17343a;
   --doc-hero-from: #14304d;
   --doc-hero-to: #0b5f66;
 }
@@ -677,16 +681,29 @@ body {
   margin-top: .6rem;
 }
 
-/* 大きな数字のうち、いちばん伝えたい1つ目を目立たせる */
-.md-typeset .stats-focus table:not([class]) th:first-child,
-.md-typeset .stats-focus table:not([class]) td:first-child {
-  color: #ffffff;
-  background: var(--doc-hero-from);
+/* 棒グラフの強調：伝えたい行を太字で書くと、その行だけ色が付く */
+.md-typeset .bars-focus table:not([class]) td,
+.md-typeset .bars-focus table:not([class]) td:first-child {
+  font-weight: 400;
+  color: var(--md-default-fg-color--light);
 }
-.md-typeset .stats-focus table:not([class]) td:first-child {
-  font-weight: 700;
+.md-typeset .bars-focus meter::-webkit-meter-optimum-value {
+  background: var(--doc-bar-muted);
 }
-[data-md-color-scheme="slate"] .md-typeset .stats-focus table:not([class]) th:first-child,
-[data-md-color-scheme="slate"] .md-typeset .stats-focus table:not([class]) td:first-child {
-  background: #23588f;
+.md-typeset .bars-focus meter::-moz-meter-bar {
+  background: var(--doc-bar-muted);
+}
+.md-typeset .bars-focus table:not([class]) tr:has(strong),
+.md-typeset .bars-focus table:not([class]) tbody tr:has(strong):hover {
+  background: var(--doc-focus-bg);
+}
+.md-typeset .bars-focus table:not([class]) td strong {
+  font-size: 1.1em;
+  color: var(--md-default-fg-color);
+}
+.md-typeset .bars-focus tr:has(strong) meter::-webkit-meter-optimum-value {
+  background: var(--md-accent-fg-color);
+}
+.md-typeset .bars-focus tr:has(strong) meter::-moz-meter-bar {
+  background: var(--md-accent-fg-color);
 }
