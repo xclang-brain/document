@@ -1,6 +1,6 @@
 # 4. 編集方法
 
-Markdown はテキストファイルなので、どのエディターでも編集できる。SharePoint や OneDrive に置いたファイルは、ブラウザ上の閲覧画面（5.3）でそのまま編集もできる[^1]。ここでは VS Code を使う方法を説明する。
+Markdown はテキストファイルなので、どのエディターでも編集できる。SharePoint や OneDrive に置いたファイルは、ブラウザ上の閲覧画面（5.4）でそのまま編集もできる[^1]。ここでは VS Code と Obsidian を使う方法を説明する。
 
 ## 4.1 VS Code での編集
 
@@ -11,7 +11,16 @@ VS Code には、Markdown のプレビュー機能が標準で付いている[^2
 - プレビューをダブルクリックすると、編集画面の該当箇所に移動する[^2]
 - 試験的な機能として、レンダリングした表示のまま編集できる「Markdown Editor」もある。エディター右上の「…」から「Reopen Editor With」→「Markdown Editor」を選ぶ[^2]
 
-## 4.2 AI への依頼
+## 4.2 Obsidian での編集
+
+Obsidian は、Markdown のファイルを編集・閲覧するためのアプリである。業務でも無料で使える[^3]。
+
+使い始めるときは、起動画面の「保管庫としてフォルダを開く」で、Markdown のファイルを置いたフォルダを選ぶ[^4]。標準の編集画面では、レンダリングした表示のまま編集できる。カーソルを置いた箇所だけ、Markdown の記号が表示される[^5]。
+
+- ファイルは、手元の PC にテキストのまま保存される[^6]
+- 2026年10月公開のバージョン 1.14 から、保管庫の外にある Markdown のファイルも1つずつ開いて編集できる。ファイルを右クリックし、「プログラムから開く」で Obsidian を選ぶ[^7]
+
+## 4.3 AI への依頼
 
 AI に言葉で指示して、Markdown の文書を作成・編集する。
 
@@ -23,3 +32,8 @@ AI に言葉で指示して、Markdown の文書を作成・編集する。
 
 [^1]: [Introducing Markdown support in SharePoint and OneDrive（Microsoft Tech Community）](https://techcommunity.microsoft.com/blog/onedriveblog/introducing-markdown-support-in-sharepoint-and-onedrive/4512174)
 [^2]: [Markdown and Visual Studio Code](https://code.visualstudio.com/docs/languages/markdown)
+[^3]: [License overview（Obsidian）](https://obsidian.md/license)
+[^4]: [Create a vault（Obsidian Help）](https://obsidian.md/help/vault)
+[^5]: [Views and editing mode（Obsidian Help）](https://obsidian.md/help/edit-and-read)
+[^6]: [How Obsidian stores data（Obsidian Help）](https://obsidian.md/help/data-storage)
+[^7]: [Obsidian 1.14 Desktop（Obsidian Changelog、2026年10月5日）](https://obsidian.md/changelog/2026-10-05-desktop-v1.14.4/) ／ [Manage notes（Obsidian Help）](https://obsidian.md/help/manage-notes)
