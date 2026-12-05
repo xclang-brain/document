@@ -474,6 +474,11 @@ body {
 .md-nav--secondary .md-nav__link--active {
   font-weight: 400;
 }
+/* 目次の長い見出しは、1字だけが次の行に残らないように折り返す */
+.md-nav--secondary .md-nav__link .md-ellipsis {
+  text-wrap: balance;
+  word-break: auto-phrase;
+}
 
 /* ------------------------------------------------------------------
  * 13. 狭い画面（スマートフォン）
