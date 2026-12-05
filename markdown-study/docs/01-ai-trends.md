@@ -1,8 +1,6 @@
 # 1. 最新の AI 動向
 
-なぜ今、仕様書や設計書を Markdown で書く動きが広がっているのか。
-
-ソフトウェア開発は、AI が人を補助する段階から、AI が主体になって進める「AI 駆動開発」に移りつつある。
+なぜ今、仕様書や設計書を Markdown で書く動きが広がっているのか。背景には、AI が主体になって開発を進める「AI 駆動開発」への移行がある。
 
 ## 1.1 AI 駆動開発
 
@@ -72,9 +70,9 @@ AI エージェントは、LLM と呼ばれる大規模言語モデルを使っ�
 
 </div>
 
-ルールとスキルは、Markdown のファイルとして書く[^11]。
+ルールとスキルは、Markdown のファイルとして書く[^11]。ドキュメントにあたる仕様書や設計書にも、Markdown が広がっている。
 
-ドキュメントにあたる仕様書や設計書は、人が読む文書であると同時に、AI に渡すコンテキストである。
+仕様書や設計書は、人が読む文書であると同時に、AI に渡すコンテキストである。
 
 ## 1.4 仕様書と設計書
 
@@ -99,7 +97,7 @@ GitHub が公開している仕様駆動開発用のツール「GitHub Spec Kit�
 
 <div class="key-message" markdown>
 
-仕様書や設計書を Markdown で書く動きが広がっているのは、仕様書や設計書が **AI エージェントに渡すコンテキスト**になったからである。
+仕様書や設計書を Markdown で書く動きが広がっているのは、仕様書や設計書が **AI に渡すコンテキスト**になったからである。
 
 </div>
 
@@ -114,7 +112,7 @@ GitHub が公開している仕様駆動開発用のツール「GitHub Spec Kit�
 [^7]: [Methodology 2026](https://survey.stackoverflow.co/2026/methodology) ／ [Work data 2026（Stack Overflow Developer Survey）](https://survey.stackoverflow.co/2026/work/data)
 [^8]: [Set up a context engineering flow in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/copilot/guides/context-engineering-guide)
 [^9]: [Context windows（Claude Platform Docs）](https://platform.claude.com/docs/en/build-with-claude/context-windows)
-[^10]: 松本淳太郎『[プロフェッショナルAI駆動開発](https://gihyo.jp/book/2026/978-4-297-15788-3)』技術評論社、2026年8月（3.2「コンテキストの7要素」）
+[^10]: 松本淳太郎、サカモト『[プロフェッショナルAI駆動開発](https://gihyo.jp/book/2026/978-4-297-15788-3)』技術評論社、2026年8月（3.2「コンテキストの7要素」）
 [^11]: [AGENTS.md](https://agents.md/) ／ [Specification（Agent Skills）](https://agentskills.io/specification)
 [^12]: [Spec-Driven Development as Prescribed and as Practiced（arXiv）](https://arxiv.org/abs/2608.25202)
 [^13]: [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [進化し続ける Kiro の仕様駆動開発を一度立ち止まって整理する（AWS builders.flash）](https://aws.amazon.com/jp/builders-flash/202606/organize-kiro-sdd-evolution/)
