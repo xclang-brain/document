@@ -474,6 +474,11 @@ body {
 .md-nav--secondary .md-nav__link--active {
   font-weight: 400;
 }
+/* 目次の長い見出しは、1字だけが次の行に残らないように折り返す */
+.md-nav--secondary .md-nav__link .md-ellipsis {
+  text-wrap: balance;
+  word-break: auto-phrase;
+}
 
 /* ------------------------------------------------------------------
  * 13. 狭い画面（スマートフォン）
@@ -697,6 +702,14 @@ body {
 .md-typeset .bars-focus table:not([class]) tr:has(strong),
 .md-typeset .bars-focus table:not([class]) tbody tr:has(strong):hover {
   background: var(--doc-focus-bg);
+}
+/* 表の行の強調：伝えたい行の1列目を太字で書くと、その行だけ色が付く */
+.md-typeset .rows-focus table:not([class]) tr:has(strong),
+.md-typeset .rows-focus table:not([class]) tbody tr:has(strong):hover {
+  background: var(--doc-focus-bg);
+}
+.md-typeset .rows-focus table:not([class]) tr:has(strong) td:first-child {
+  box-shadow: inset 3px 0 0 var(--md-accent-fg-color);
 }
 .md-typeset .bars-focus table:not([class]) td strong {
   font-size: 1.1em;
