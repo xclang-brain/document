@@ -8,42 +8,41 @@ Markdown のメリットは、**AI との親和性が高い**ことである。
 
 </div>
 
-親和性が高いのは、Markdown が、テキスト形式で、文書の構造を書け、書式の記述が少ないからである。Microsoft は、文書を Markdown に変換するツール「MarkItDown」で Markdown を選んだ理由に、この3点を挙げている[^1]。ほかの形式は、3点のどれかを満たさない。
+AI に渡すコンテキストの形式として比べると、Markdown は、変換なしで渡せ、文書の構造を表せ、記述量が少ない。Word、Excel、テキストファイル、HTML は、このどれかを満たさない。
 
-<div class="rows-focus" markdown>
+<div class="rows-focus marks" markdown>
 
-| 形式 | テキスト形式 | 文書の構造 | 書式の少なさ |
+| 形式 | 変換なしで渡せる | 構造を表せる | 記述量が少ない |
 | --- | :---: | :---: | :---: |
-| Word、Excel | × | ○ | × |
-| テキストファイル | ○ | × | ○ |
-| HTML | ○ | ○ | × |
+| Word、Excel | <span class="no">×</span> | ○ | — |
+| テキストファイル | ○ | <span class="no">×</span> | ○ |
+| HTML | ○ | ○ | <span class="no">×</span> |
 | **Markdown** | ○ | ○ | ○ |
 
 </div>
 
-### テキスト形式
+### Word、Excel との違い
 
-AI エージェントは、テキストのファイルを変換なしで読み取れる。Word や Excel のファイルは、ZIP にまとめた XML であり[^2]、AI に渡す前に変換が入る。
+Markdown はテキスト形式で、AI エージェントが変換なしで読み取れる。Word や Excel のファイルは、XML を ZIP にまとめたものであり[^1]、AI に渡す前に変換が必要になる。
 
-- 変換で内容が抜けることがある。OpenAI の API は、Word のファイルからテキストだけを取り出し、図やグラフは AI に渡さない。Excel のファイルは、シートごとに先頭の 1,000 行までを読み取る[^3]
-- 変換してから渡すよう求める製品もある。Claude の API は、Word や Excel のファイルを、テキストか PDF に変換してから渡すよう案内している[^4]
-- 検索の対象から外れることがある。VS Code が AI エージェントの検索のために作成する索引は、テキストファイルが対象で、バイナリファイルは入らない[^5]
+- 変換で内容が欠落することがある。OpenAI の API は、Word のファイルからテキストだけを取り出し、図やグラフは AI に渡さない[^2]
+- 検索の対象から外れることがある。VS Code が AI エージェントの検索のために作成する索引は、テキスト形式のファイルが対象で、バイナリファイルは入らない[^3]
 
-テキストであれば、差分表示で、AI が書き換えた箇所を行単位で確認できる。
+テキスト形式であれば、差分表示で、AI が書き換えた箇所を行単位で確認できる。
 
-### 文書の構造
+### テキストファイルとの違い
 
-テキストファイルは、見出しや表を書く決まった記法がない。Markdown は、見出し、リスト、表、コードブロックを記号で書ける。この構造が、文書の区切りと階層を AI に伝える。
+テキストファイルは、見出しや表を書く記法が決まっていない。Markdown は、見出し、リスト、表、コードブロックを、決まった記号で書ける。
 
-- OpenAI は、Markdown の見出しとリストが、区切りを示し、階層を AI に伝えるのに役立つと説明している[^6]
-- GitHub は、GitHub Copilot に渡す指示を、話題ごとに見出しで分け、箇条書きで書くと効果があると説明している[^7]
-- Microsoft は、主要な LLM が、指示がなくても Markdown で応答することから、大量の Markdown の文章で学習し、Markdown をよく理解しているとみている[^1]
+- OpenAI は、Markdown の見出しとリストが、プロンプトの区切りを示し、階層を AI に伝えるのに役立つと説明している[^4]
+- GitHub は、GitHub Copilot に渡す指示を、話題ごとに見出しで分け、箇条書きで書くと効果があると説明している[^5]
+- Microsoft は、主要な LLM が、指示がなくても Markdown で応答することが多いことから、大量の Markdown の文章で学習し、Markdown をよく理解しているとみている[^6]
 
-### 書式の少なさ
+### HTML との違い
 
-書式の記述が少ないと、トークン数を抑えられる。トークンは、AI が文章を処理する単位である。コンテキストウィンドウには上限があり、情報が増えると出力の精度も下がるため（1.3）、同じ内容を少ないトークン数で渡せる形式が向いている。
+HTML は、テキスト形式で文書の構造も表せるが、タグの記述が多く、トークン数が増える。トークンは、AI が文章を処理する単位である。コンテキストウィンドウには上限があるため（1.3）、同じ内容を少ないトークン数で渡せる形式が向いている。
 
-ある Web ページを、HTML のままの場合と Markdown に変換した場合とで比べた例では、Markdown のほうがトークン数が約80%少なくなった[^8]。
+ある Web ページを、HTML のままの場合と Markdown に変換した場合とで比べた例では、Markdown のほうがトークン数が約80%少なくなった[^7]。
 
 <div class="bars" markdown>
 
@@ -56,12 +55,9 @@ AI エージェントは、テキストのファイルを変換なしで読み�
 
 ### AI エージェントでの採用
 
-この3点を満たす Markdown を、AI エージェントは、読む文書にも書く文書にも使っている。
+AI エージェントが人に渡す文書は、Markdown が主流である。Claude Code の開発チームは2026年5月に、「Markdown は、エージェントが人とやり取りするファイル形式の主流になった」と述べている[^8]。GitHub Copilot の実装計画や、Kiro や GitHub Spec Kit の仕様書・設計書も、Markdown のファイルである[^9]。
 
-- 読む文書：AI エージェントに渡すルールやスキルは、Markdown のファイルである（1.3）
-- 書く文書：AI エージェントが人に渡す文書は、Markdown が主流である。Claude Code の開発チームは2026年5月に、「Markdown は、エージェントが人とやり取りするファイル形式の主流になった」と述べている[^9]。GitHub Copilot の実装計画や、Kiro や GitHub Spec Kit の仕様書・設計書も、Markdown のファイルである[^10]
-
-仕様書や設計書も Markdown で書くと、AI エージェントが作成した文書を、変換なしで次の作業のコンテキストにできる。
+AI エージェントが Markdown で作成した仕様書や設計書は、変換なしで次の作業のコンテキストにできる。
 
 ## 3.2 デメリット
 
@@ -94,13 +90,12 @@ AI エージェントは、テキストのファイルを変換なしで読み�
 
 </div>
 
-[^1]: [MarkItDown（Microsoft）の README「Why Markdown?」](https://github.com/microsoft/markitdown)
-[^2]: [About the Open XML SDK for Office（Microsoft Learn）](https://learn.microsoft.com/en-us/office/open-xml/about-the-open-xml-sdk)
-[^3]: [File inputs（OpenAI API Docs）](https://developers.openai.com/api/docs/guides/file-inputs)
-[^4]: [PDF support（Claude Platform Docs）](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
-[^5]: [How Copilot understands your workspace（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/reference/workspace-context)
-[^6]: [Prompt engineering（OpenAI API Docs）](https://developers.openai.com/api/docs/guides/prompt-engineering)
-[^7]: [Using custom instructions to unlock the power of Copilot code review（GitHub Docs）](https://docs.github.com/en/copilot/tutorials/customize-code-review)
-[^8]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
-[^9]: [Using Claude Code: The unreasonable effectiveness of HTML（claude.dev Blog）](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/)
-[^10]: [Plan work with agents in VS Code（VS Code Docs）](https://code.visualstudio.com/docs/copilot/agents/planning) ／ [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [Quick Start Guide（GitHub Spec Kit）](https://github.github.com/spec-kit/quickstart.html)
+[^1]: [About the Open XML SDK for Office（Microsoft Learn）](https://learn.microsoft.com/en-us/office/open-xml/about-the-open-xml-sdk)
+[^2]: [File inputs（OpenAI API Docs）](https://developers.openai.com/api/docs/guides/file-inputs)
+[^3]: [How Copilot understands your workspace（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/reference/workspace-context)
+[^4]: [Prompt engineering（OpenAI API Docs）](https://developers.openai.com/api/docs/guides/prompt-engineering)
+[^5]: [Using custom instructions to unlock the power of Copilot code review（GitHub Docs）](https://docs.github.com/en/copilot/tutorials/customize-code-review)
+[^6]: [MarkItDown（Microsoft）の README「Why Markdown?」](https://github.com/microsoft/markitdown)
+[^7]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
+[^8]: [Using Claude Code: The unreasonable effectiveness of HTML（claude.dev Blog）](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/)
+[^9]: [Plan work with agents in VS Code（VS Code Docs）](https://code.visualstudio.com/docs/copilot/agents/planning) ／ [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [Quick Start Guide（GitHub Spec Kit）](https://github.github.com/spec-kit/quickstart.html)
