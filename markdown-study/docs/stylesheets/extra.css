@@ -712,8 +712,9 @@ body {
 .md-typeset .rows-focus table:not([class]) tr:has(strong) td:first-child {
   box-shadow: inset 3px 0 0 var(--md-accent-fg-color);
 }
-/* ○×の比較表：記号を大きく太くし、×は色を落として○と区別する */
+/* ○×の比較表：記号を大きく太くし、×と—は色を落として○と区別する */
 .md-typeset .marks table:not([class]) :is(th, td):not(:first-child) {
+  padding-inline: .75em;
   text-align: center;
 }
 .md-typeset .marks table:not([class]) td:not(:first-child) {
@@ -725,20 +726,31 @@ body {
 .md-typeset .marks table:not([class]) td .no {
   color: var(--md-default-fg-color--light);
 }
-/* 狭い画面では、見出しを折り返して、表を画面の幅に収める */
+/* 表の下の凡例 */
+.md-typeset .marks > p {
+  margin: -.6em 0 0;
+  font-size: .8em;
+  color: var(--md-default-fg-color--light);
+}
+/* 狭い画面では、見出しを <wbr> の位置で折り返して、表を画面の幅に収める */
 @media screen and (max-width: 44.9375em) {
   .md-typeset .marks table:not([class]) th {
     white-space: normal;
+    word-break: keep-all;
   }
   .md-typeset .marks table:not([class]) th:not(:first-child) {
-    font-size: .875em;
+    font-size: .8em;
+  }
+  .md-typeset .marks table:not([class]) :is(th, td):not(:first-child) {
+    padding-inline: .25em;
   }
   .md-typeset .marks table:not([class]) :is(th, td) {
     min-width: 0;
-    padding: .6em .3em;
+    padding: .6em .25em;
   }
   .md-typeset .marks table:not([class]) :is(th, td):first-child {
-    padding-left: .7em;
+    padding-left: .6em;
+    font-size: .9em;
   }
 }
 .md-typeset .bars-focus table:not([class]) td strong {
