@@ -1,6 +1,6 @@
 # 1. 最新の AI 動向
 
-ソフトウェア開発は、AI が人を補助する段階から、AI が主体になって進める「AI 駆動開発」に移りつつある。AI 駆動開発では、仕様書や設計書も AI が作成する。作成した仕様書や設計書は、AI が次の作業で参照する情報になる。その形式として広がっているのが Markdown である。
+なぜ今、仕様書や設計書を Markdown で書く動きが広がっているのか。背景には、「AI 駆動開発」への移行がある。
 
 ## 1.1 AI 駆動開発
 
@@ -19,7 +19,7 @@ AI 駆動開発は、AI エージェントが開発作業の主体になり、�
 
 ## 1.2 全工程への広がり
 
-AI は、コーディングだけでなく、ドキュメントや要件の作成にも使われている。Stack Overflow の2026年の開発者調査では、仕事で AI を使っている回答者の半数が、ドキュメントやコメントの作成に AI を使っていると答えた[^6]。
+AI を使う範囲は、コーディングだけでなく、ドキュメントや要件の作成にも広がっている。Stack Overflow の2026年の開発者調査では、仕事で AI を使っている回答者の半数が、ドキュメントやコメントの作成に AI を使っていると答えた[^6]。
 
 <div class="bars bars-focus" markdown>
 
@@ -47,20 +47,20 @@ AI は、コーディングだけでなく、ドキュメントや要件の作�
 
 ## 1.3 コンテキストエンジニアリング
 
-AI エージェントの成果物の質は、AI に渡す情報に左右される。渡す情報を選び、整理する取り組みを「コンテキストエンジニアリング」と呼ぶ[^8]。
+どの工程でも、AI エージェントの成果物の質は、AI に渡す情報に左右される。渡す情報を選び、整理する取り組みを「コンテキストエンジニアリング」と呼ぶ[^8]。
 
 AI エージェントは、LLM と呼ばれる大規模言語モデルを使って動作する。LLM は、入力された文章をもとに、続きの文章を生成する。LLM が出力を生成するときに参照できる情報の範囲を「コンテキストウィンドウ」と呼ぶ[^9]。
 
 - LLM が使えるのは、学習した知識と、コンテキストウィンドウにある情報だけである。開発中の製品の仕様や設計は学習していないため、コンテキストウィンドウに入れて渡す
 - コンテキストウィンドウには上限がある。上限の範囲内でも、情報が増えると出力の精度が下がる[^9]。このため、渡す情報を選ぶ必要がある
 
-コンテキストウィンドウに入れる情報を、コンテキストと呼ぶ。コンテキストは、次の7つの要素に分けられる。色を付けた3つは、文章で書き、ファイルとして用意する要素である。
+コンテキストウィンドウに入れる情報を、コンテキストと呼ぶ。コンテキストは、次の7つの要素に分けられる[^10]。色を付けた4つは、文章で書く要素である。
 
 <div class="rows-focus" markdown>
 
 | 要素 | 内容 |
 | --- | --- |
-| プロンプト | 人が入力する作業の指示 |
+| **プロンプト** | 人が入力する作業の指示 |
 | **ルール** | コーディング規約など、プロジェクトで常に守る決まり |
 | コードベース | リポジトリにあるソースコード |
 | **ドキュメント** | 仕様書、設計書 |
@@ -70,15 +70,15 @@ AI エージェントは、LLM と呼ばれる大規模言語モデルを使っ�
 
 </div>
 
-ルールとスキルは、Markdown のファイルとして書く[^10]。仕様書や設計書にも Markdown が広がっている。これは 1.4 と 1.5 で説明する。
+ルールとスキルは、Markdown のファイルとして書く[^11]。プロンプトも、Markdown で書くことが多い。ドキュメントにあたる仕様書や設計書にも、Markdown が広がっている。
 
 仕様書や設計書は、人が読む文書であると同時に、AI に渡すコンテキストである。
 
 ## 1.4 仕様書と設計書
 
-AI 駆動開発では、仕様書や設計書も AI エージェントが作成し、人が確認する。実装の前に仕様書や設計書を作成し、それをもとに AI エージェントが実装する進め方を「仕様駆動開発」と呼ぶ[^11]。
+AI 駆動開発では、この仕様書や設計書も AI エージェントが作成し、人が確認する。実装の前に仕様書や設計書を作成し、それをもとに AI エージェントが実装する進め方を「仕様駆動開発」と呼ぶ[^12]。
 
-AWS の開発ツール「Kiro」は、実装に入る前に、次の3つのファイルを作成する[^12]。
+AWS の開発ツール「Kiro」は、実装に入る前に、次の3つのファイルを作成する[^13]。
 
 | ファイル | 役割 | 記載内容 |
 | --- | --- | --- |
@@ -86,16 +86,22 @@ AWS の開発ツール「Kiro」は、実装に入る前に、次の3つのフ�
 | `design.md` | どう作るか | アーキテクチャ、シーケンス図、エラー処理の方針 |
 | `tasks.md` | どの順序で作るか | 実装タスクの一覧、進捗 |
 
-GitHub が公開している仕様駆動開発用のツール「GitHub Spec Kit」は、2026年12月時点で、スターの数が15万を超えている[^13]。
+GitHub が公開している仕様駆動開発用のツール「GitHub Spec Kit」は、2026年12月時点で、スターの数が15万を超えている[^14]。
 
 ## 1.5 Markdown の広がり
 
-仕様駆動開発の仕様書や設計書は、Markdown で書くのが一般的である[^11]。
+仕様駆動開発の仕様書や設計書は、Markdown で書くのが一般的である[^12]。
 
-- GitHub の公開リポジトリを対象にした研究では、73,030 件のリポジトリから、Markdown で書かれた仕様書ファイルが 470,795 件見つかった。その92%は、2026年1月から7月までに追加されたもの[^11]
-- 既存の文書を Markdown に変換して AI に渡す動きもある。Microsoft は、Word、Excel、PowerPoint、PDF を Markdown に変換するツール「MarkItDown」を公開している[^14]
+- GitHub の公開リポジトリを対象にした研究では、73,030 件のリポジトリから、Markdown で書かれた仕様書ファイルが 470,795 件見つかった。その92%は、2026年1月から7月までに追加されたもの[^12]
+- 既存の文書を Markdown に変換して AI に渡す動きもある。Microsoft は、Word、Excel、PowerPoint、PDF を Markdown に変換するツール「MarkItDown」を公開している[^15]
 
-Markdown が AI 駆動開発に向いている理由は、3章で説明する。
+<div class="key-message" markdown>
+
+仕様書や設計書を Markdown で書く動きが広がっているのは、仕様書や設計書が **AI に渡すコンテキスト**になったからである。
+
+</div>
+
+コンテキストの形式として Markdown が向いている理由は、3章で説明する。
 
 [^1]: [AI-DLC Workflows（awslabs、2026年11月時点の 2.11 版）](https://github.com/awslabs/aidlc-workflows) ／ [AI 駆動開発ライフサイクル：ソフトウェアエンジニアリングの再構築（AWS ブログ、2025年8月。公開当初の説明で、フェーズは3つ）](https://aws.amazon.com/jp/blogs/news/ai-driven-development-life-cycle/)
 [^2]: [システム開発・保守の全工程をカバーする「AI駆動開発ワークフロー」の導入開始（SCSK、2026年11月30日）](https://www.scsk.jp/news/2026/press/product/20261130.html) ／ [発表資料（PDF）](https://www.scsk.jp/news/2026/pdf/20261130.pdf)
@@ -106,8 +112,9 @@ Markdown が AI 駆動開発に向いている理由は、3章で説明する。
 [^7]: [Methodology 2026](https://survey.stackoverflow.co/2026/methodology) ／ [Work data 2026（Stack Overflow Developer Survey）](https://survey.stackoverflow.co/2026/work/data)
 [^8]: [Set up a context engineering flow in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/copilot/guides/context-engineering-guide)
 [^9]: [Context windows（Claude Platform Docs）](https://platform.claude.com/docs/en/build-with-claude/context-windows)
-[^10]: [AGENTS.md](https://agents.md/) ／ [Specification（Agent Skills）](https://agentskills.io/specification)
-[^11]: [Spec-Driven Development as Prescribed and as Practiced（arXiv）](https://arxiv.org/abs/2608.25202)
-[^12]: [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [進化し続ける Kiro の仕様駆動開発を一度立ち止まって整理する（AWS builders.flash）](https://aws.amazon.com/jp/builders-flash/202606/organize-kiro-sdd-evolution/)
-[^13]: [GitHub Spec Kit](https://github.com/github/spec-kit)
-[^14]: [MarkItDown（Microsoft）](https://github.com/microsoft/markitdown)
+[^10]: 松本淳太郎、サカモト『[プロフェッショナルAI駆動開発](https://gihyo.jp/book/2026/978-4-297-15788-3)』技術評論社、2026年8月（3.2「コンテキストの7要素」）
+[^11]: [AGENTS.md](https://agents.md/) ／ [Specification（Agent Skills）](https://agentskills.io/specification)
+[^12]: [Spec-Driven Development as Prescribed and as Practiced（arXiv）](https://arxiv.org/abs/2608.25202)
+[^13]: [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [進化し続ける Kiro の仕様駆動開発を一度立ち止まって整理する（AWS builders.flash）](https://aws.amazon.com/jp/builders-flash/202606/organize-kiro-sdd-evolution/)
+[^14]: [GitHub Spec Kit](https://github.com/github/spec-kit)
+[^15]: [MarkItDown（Microsoft）](https://github.com/microsoft/markitdown)

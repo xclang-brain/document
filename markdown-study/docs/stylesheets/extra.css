@@ -679,6 +679,7 @@ body {
   margin: 0;
 }
 .md-typeset .key-message strong {
+  display: inline-block; /* 強調した語を、行の途中で分けない */
   color: var(--md-accent-fg-color);
 }
 
