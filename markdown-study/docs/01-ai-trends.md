@@ -67,11 +67,13 @@ AI 駆動開発では、この仕様書や設計書も AI エージェントが�
 
 AWS の開発ツール「Kiro」は、実装に入る前に、次の3つの Markdown ファイルを作成する[^9]。
 
-| ファイル | 役割 |
-| --- | --- |
-| `requirements.md` | 何を作るか |
-| `design.md` | どう作るか |
-| `tasks.md` | どの順序で作るか |
+| ファイル | 役割 | 記載内容 |
+| --- | --- | --- |
+| `requirements.md` | 何を作るか | 要件、受け入れ基準 |
+| `design.md` | どう作るか | アーキテクチャ、シーケンス図、エラー処理の方針 |
+| `tasks.md` | どの順序で作るか | 実装タスクの一覧、進捗 |
+
+GitHub が公開している仕様駆動開発用のツール「GitHub Spec Kit」は、2026年12月時点で、スターの数が15万を超えている[^10]。
 
 ## 1.5 Markdown の広がり
 
@@ -92,3 +94,4 @@ AWS の開発ツール「Kiro」は、実装に入る前に、次の3つの Mark
 [^7]: [AGENTS.md](https://agents.md/) ／ [Specification（Agent Skills）](https://agentskills.io/specification)
 [^8]: [Spec-Driven Development as Prescribed and as Practiced（arXiv）](https://arxiv.org/abs/2608.25202)。73,030 件のリポジトリから、470,795 件の仕様書ファイルが見つかった
 [^9]: [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [進化し続ける Kiro の仕様駆動開発を一度立ち止まって整理する（AWS builders.flash）](https://aws.amazon.com/jp/builders-flash/202606/organize-kiro-sdd-evolution/)
+[^10]: [GitHub Spec Kit](https://github.com/github/spec-kit)
