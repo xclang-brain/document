@@ -28,7 +28,7 @@
 
   <!-- 学習した知識 -->
   <rect x="26" y="324" width="348" height="80" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="40" y="356" font-size="19" font-weight="700" fill="#1c2733">学習した知識</text>
+  <text x="40" y="356" font-size="19" font-weight="700" fill="#1c2733">学習した知識（パラメータ）</text>
   <text x="40" y="384" font-size="16" fill="#4a5766">開発中の製品の仕様や設計は含まれない</text>
 
   <!-- 成果物 -->

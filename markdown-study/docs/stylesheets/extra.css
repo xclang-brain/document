@@ -49,6 +49,8 @@
   --doc-focus-bg: #e6f3f2;
   --doc-hero-from: #14304d;
   --doc-hero-to: #0b6f75;
+  --doc-supplement-bg: #fdf6e3;
+  --doc-supplement-icon: #b7791f;
 }
 
 /* ------------------------------------------------------------------
@@ -83,6 +85,8 @@
   --doc-focus-bg: #17343a;
   --doc-hero-from: #14304d;
   --doc-hero-to: #0b5f66;
+  --doc-supplement-bg: #2a2619;
+  --doc-supplement-icon: #e3b341;
 }
 
 /* ------------------------------------------------------------------
@@ -781,4 +785,54 @@ body {
 }
 .md-typeset .bars-focus tr:has(strong) meter::-moz-meter-bar {
   background: var(--md-accent-fg-color);
+}
+
+/* ------------------------------------------------------------------
+ * 16. 補足（調査の結果、事例、数値の根拠）：本筋の文と見た目を分ける
+ *     <div class="supplement" markdown> で囲む
+ * ---------------------------------------------------------------- */
+.md-typeset .supplement {
+  position: relative;
+  padding: .7rem 1rem .7rem 2.6rem;
+  margin: 1.2em 0 1.6em;
+  font-size: .9em;
+  color: var(--md-default-fg-color--light);
+  background: var(--doc-supplement-bg);
+  border-radius: var(--doc-radius);
+}
+.md-typeset .supplement::before {
+  position: absolute;
+  top: .78rem;
+  left: .85rem;
+  width: 1.1rem;
+  height: 1.1rem;
+  content: "";
+  background-color: var(--doc-supplement-icon);
+  -webkit-mask: var(--doc-supplement-mark) center / contain no-repeat;
+  mask: var(--doc-supplement-mark) center / contain no-repeat;
+}
+.md-typeset .supplement > :first-child {
+  margin-top: 0;
+}
+.md-typeset .supplement > :last-child,
+.md-typeset .supplement > .bars:last-child > :last-child {
+  margin-bottom: 0;
+}
+.md-typeset .supplement + .supplement {
+  margin-top: -.8em;
+}
+:root {
+  --doc-supplement-mark: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11h3v2h-3zM1 11h3v2H1zM13 1v3h-2V1zM4.92 3.5l2.13 2.14-1.42 1.41L3.5 4.93zm12.03 2.13 2.12-2.13 1.43 1.43-2.13 2.12zM12 6a6 6 0 0 1 6 6c0 2.22-1.21 4.16-3 5.2V19a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-1.8c-1.79-1.04-3-2.98-3-5.2a6 6 0 0 1 6-6m2 15v1a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-1zm-3-3h2v-2.13c1.73-.44 3-2.01 3-3.87a4 4 0 0 0-4-4 4 4 0 0 0-4 4c0 1.86 1.27 3.43 3 3.87z"/></svg>');
+}
+/* 狭い画面では、枠の中の表を枠の幅いっぱいに使う。アイコンの分は、1つ目の段落だけ字下げする */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .supplement {
+    padding: .7rem .8rem;
+  }
+  .md-typeset .supplement::before {
+    left: .75rem;
+  }
+  .md-typeset .supplement > :first-child {
+    padding-left: 1.7rem;
+  }
 }
