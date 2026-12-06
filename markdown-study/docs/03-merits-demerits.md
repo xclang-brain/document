@@ -25,17 +25,7 @@ AI に渡すコンテキストの形式として Word、Excel、テキストフ�
 
 - **変換なしで読み取れる**：Word や Excel と違い、AI が読み取る前の変換が要らない。変換では、図やグラフが欠落することがある[^1]
 - **構造を表す記法がある**：テキストファイルと違い、見出しや箇条書きの記号で、文書の区切りと階層を AI に伝えられる[^2]
-- **記述量が少ない**：HTML と違い、タグが要らないので、同じ内容を少ないトークン数で渡せる
-
-<div class="supplement" markdown>
-
-Microsoft は、主要な LLM が大量の Markdown の文章で学習し、よく理解しているとみている[^3]。
-
-</div>
-
-<div class="supplement" markdown>
-
-コンテキストウィンドウの上限（1.2）は、トークンという単位で数える。ある Web ページを、HTML のままの場合と Markdown に変換した場合とで比べた例では、Markdown のほうがトークン数が約80%少なくなった[^4]。
+- **記述量が少ない**：HTML と違い、タグが要らないので、同じ内容を少ないトークン数で渡せる。コンテキストウィンドウの上限（1.2）は、トークンという単位で数える
 
 <div class="bars" markdown>
 
@@ -45,6 +35,11 @@ Microsoft は、主要な LLM が大量の Markdown の文章で学習し、よ�
 | Markdown | <meter value="3150" max="16180"></meter> 3,150 |
 
 </div>
+
+<div class="supplement" markdown>
+
+- ある Web ページを、HTML のままの場合と Markdown に変換した場合とで比べた例では、Markdown のほうがトークン数が約80%少なくなった[^3]
+- Microsoft は、主要な LLM が大量の Markdown の文章で学習し、よく理解しているとみている[^4]
 
 </div>
 
@@ -81,6 +76,6 @@ AI エージェントが人に渡す文書も、Markdown が主流である[^5]�
 
 [^1]: [File inputs（OpenAI API Docs）](https://developers.openai.com/api/docs/guides/file-inputs)
 [^2]: [Prompt engineering（OpenAI API Docs）](https://developers.openai.com/api/docs/guides/prompt-engineering) ／ [Using custom instructions to unlock the power of Copilot code review（GitHub Docs）](https://docs.github.com/en/copilot/tutorials/customize-code-review)
-[^3]: [MarkItDown（Microsoft）の README「Why Markdown?」](https://github.com/microsoft/markitdown)
-[^4]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
+[^3]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
+[^4]: [MarkItDown（Microsoft）の README「Why Markdown?」](https://github.com/microsoft/markitdown)
 [^5]: [Using Claude Code: The unreasonable effectiveness of HTML（claude.dev Blog）](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/)。Claude Code の開発チームのメンバーによる2026年5月の記事。Markdown で出力する例：[Plan work with agents in VS Code（VS Code Docs）](https://code.visualstudio.com/docs/agents/run/planning) ／ [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [Spec-Driven Development Quickstart（GitHub Spec Kit）](https://github.github.com/spec-kit/quickstart.html)

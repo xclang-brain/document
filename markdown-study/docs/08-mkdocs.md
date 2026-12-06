@@ -1,4 +1,4 @@
-# 8. MkDocs と HTML 化
+# 8. Markdown の HTML 化
 
 ## 8.1 Markdown と HTML の使い分け
 
