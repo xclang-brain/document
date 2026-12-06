@@ -836,3 +836,17 @@ body {
     padding-left: 1.7rem;
   }
 }
+
+/* 17. 形式の列がある表：狭い画面でも横にスクロールせずに収める */
+.md-typeset .format-col table:not([class]) td:last-child {
+  white-space: nowrap;
+}
+@media screen and (max-width: 600px) {
+  .md-typeset .format-col table:not([class]) :is(th, td) {
+    padding-inline: .4em;
+    font-size: .85em;
+  }
+  .md-typeset .format-col table:not([class]) td:last-child {
+    white-space: normal;
+  }
+}
