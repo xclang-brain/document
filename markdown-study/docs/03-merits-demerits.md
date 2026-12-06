@@ -38,7 +38,7 @@ AI に渡すコンテキストの形式として Word、Excel、テキストフ�
 
 <div class="supplement" markdown>
 
-- ある Web ページを、HTML のままの場合と Markdown に変換した場合とで比べた例では、Markdown のほうがトークン数が約80%少なくなった[^3]
+- トークン数は、ある Web ページを、HTML のままの場合と Markdown に変換した場合とで比べた例[^3]
 - Microsoft は、主要な LLM が大量の Markdown の文章で学習し、よく理解しているとみている[^4]
 
 </div>
