@@ -9,7 +9,7 @@
   <!-- AI に渡す情報 -->
   <rect x="10" y="76" width="142" height="96" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="81" y="118" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2733">AI に渡す情報</text>
-  <text x="81" y="146" text-anchor="middle" font-size="15" fill="#4a5766">選んで、整理する</text>
+  <text x="81" y="146" text-anchor="middle" font-size="15" fill="#4a5766">選び、整理する</text>
 
   <!-- LLM -->
   <rect x="190" y="14" width="384" height="302" rx="10" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
@@ -18,8 +18,8 @@
   <!-- コンテキストウィンドウ -->
   <rect x="208" y="62" width="348" height="124" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
   <text x="222" y="94" font-size="19" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
-  <rect x="448" y="73" width="96" height="28" rx="14" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="496" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">上限がある</text>
+  <rect x="442" y="72" width="104" height="30" rx="15" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="494" y="93" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">上限がある</text>
   <rect x="222" y="110" width="320" height="62" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
   <text x="382" y="137" text-anchor="middle" font-size="20" font-weight="700" fill="#1c2733">コンテキスト</text>
   <text x="382" y="160" text-anchor="middle" font-size="15" fill="#4a5766">AI に渡された情報</text>
@@ -32,9 +32,8 @@
   <text x="222" y="280" font-size="16" fill="#4a5766">開発中の製品の仕様や設計は含まれない</text>
 
   <!-- 成果物 -->
-  <rect x="612" y="117" width="98" height="96" rx="8" fill="#14304d"/>
-  <text x="661" y="159" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">成果物</text>
-  <text x="661" y="186" text-anchor="middle" font-size="14" fill="#d5dde6">コード、文書</text>
+  <rect x="612" y="129" width="98" height="72" rx="8" fill="#14304d"/>
+  <text x="661" y="172" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">成果物</text>
 
   <!-- 矢印 -->
   <line x1="158" y1="124" x2="202" y2="124" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>

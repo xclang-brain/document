@@ -22,7 +22,7 @@ AI 駆動開発は、AI エージェントが開発作業の主体になり、�
 AI エージェントを動かす LLM が使えるのは、学習した知識と、コンテキストウィンドウにある情報だけである[^4]。
 
 <picture>
-  <source media="(max-width: 480px)" srcset="img/context-window-narrow.png">
+  <source media="(max-width: 600px)" srcset="img/context-window-narrow.png 2x">
   <img src="img/context-window.png" alt="LLM が使える情報は、学習した知識と、コンテキストウィンドウに入れたコンテキストである。コンテキストウィンドウには上限がある。学習した知識に、開発中の製品の仕様や設計は含まれない">
 </picture>
 
