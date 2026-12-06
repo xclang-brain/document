@@ -23,26 +23,11 @@ AI に渡すコンテキストの形式として Word、Excel、テキストフ�
 
 </div>
 
-### Word、Excel との違い
+- **変換なしで読み取れる**：Word や Excel のファイルは、AI が読み取る前に変換が入り、図やグラフが欠落することがある[^1]
+- **構造を表す記法がある**：テキストファイルと違い、見出しや箇条書きの記号で、文書の区切りと階層を AI に伝えられる。OpenAI と GitHub はこの書き方を勧めており、Microsoft は、主要な LLM が大量の Markdown の文章で学習しているとみている[^2]
+- **記述量が少ない**：HTML と違い、タグの記述が少なく、同じ内容を少ないトークン数で渡せる
 
-Markdown はテキスト形式で、AI エージェントが変換なしで読み取れる。Word や Excel のファイルは、XML を ZIP にまとめたもので[^1]、テキスト形式ではなくバイナリファイルである。AI が読み取る前に、ツールや API による変換が入る。
-
-- 変換で内容が欠落することがある。OpenAI の API は、Word のファイルからテキストだけを取り出し、図やグラフは AI に渡さない[^2]
-- 検索の対象から外れることがある。VS Code が AI エージェントの検索のために作成する索引は、テキスト形式のファイルが対象で、バイナリファイルは入らない[^3]
-
-### テキストファイルとの違い
-
-テキストファイルは、見出しや表を書く記法が決まっていない。Markdown は、見出し、リスト、表、コードブロックを決まった記号で書け、その記号で文書の区切りと階層を AI に伝えられる。
-
-- OpenAI は、プロンプトの区切りと階層を示す書き方として、Markdown の見出しとリストを挙げている[^4]
-- GitHub は、GitHub Copilot のコードレビューに渡す指示を、話題ごとに見出しで分けて箇条書きで書くと効果があると説明している[^5]
-- Microsoft は、主要な LLM が、指示がなくても Markdown で応答することが多いと指摘している。このことから、LLM が大量の Markdown の文章で学習し、Markdown をよく理解しているとみている[^6]
-
-### HTML との違い
-
-HTML は、テキスト形式で文書の構造も表せるが、タグの記述が多く、トークン数が増える。トークンは、AI が文章を処理する単位である。コンテキストウィンドウには上限があるため（1.3）、同じ内容を少ないトークン数で渡せる形式が向いている。
-
-ある Web ページを、HTML のままの場合と Markdown に変換した場合とで比べた例では、Markdown のほうがトークン数が約80%少なくなった[^7]。
+ある Web ページを、HTML のままの場合と Markdown に変換した場合とで比べた例では、Markdown のほうがトークン数が約80%少なくなった[^3]。トークンは、AI が文章を処理する単位である。
 
 <div class="bars" markdown>
 
@@ -53,11 +38,7 @@ HTML は、テキスト形式で文書の構造も表せるが、タグの記述
 
 </div>
 
-### AI が作成する文書
-
-AI エージェントが人に渡す文書も、Markdown が主流である。Claude Code の開発チームのメンバーは2026年5月に、「Markdown は、エージェントが人とやり取りするファイル形式の主流になった」と述べている[^8]。GitHub Copilot の実装計画や、Kiro や GitHub Spec Kit の仕様書・設計書も、Markdown のファイルである[^9]。
-
-Markdown はテキスト形式なので、差分表示で、AI が書き換えた箇所を行単位で確認できる。
+AI エージェントが人に渡す文書も、Markdown が主流である[^4]。テキスト形式なので、AI が書き換えた箇所を、差分表示で行単位に確認できる。
 
 ## 3.2 デメリット
 
@@ -88,12 +69,7 @@ Markdown はテキスト形式なので、差分表示で、AI が書き換え�
 
 </div>
 
-[^1]: [About the Open XML SDK for Office（Microsoft Learn）](https://learn.microsoft.com/en-us/office/open-xml/about-the-open-xml-sdk)
-[^2]: [File inputs（OpenAI API Docs）](https://developers.openai.com/api/docs/guides/file-inputs)
-[^3]: [How Copilot understands your workspace（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/reference/workspace-context)
-[^4]: [Prompt engineering（OpenAI API Docs）](https://developers.openai.com/api/docs/guides/prompt-engineering)
-[^5]: [Using custom instructions to unlock the power of Copilot code review（GitHub Docs）](https://docs.github.com/en/copilot/tutorials/customize-code-review)
-[^6]: [MarkItDown（Microsoft）の README「Why Markdown?」](https://github.com/microsoft/markitdown)
-[^7]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
-[^8]: [Using Claude Code: The unreasonable effectiveness of HTML（claude.dev Blog）](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/)
-[^9]: [Plan work with agents in VS Code（VS Code Docs）](https://code.visualstudio.com/docs/agents/run/planning) ／ [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [Spec-Driven Development Quickstart（GitHub Spec Kit）](https://github.github.com/spec-kit/quickstart.html)
+[^1]: [About the Open XML SDK for Office（Microsoft Learn）](https://learn.microsoft.com/en-us/office/open-xml/about-the-open-xml-sdk) ／ [File inputs（OpenAI API Docs）](https://developers.openai.com/api/docs/guides/file-inputs)
+[^2]: [Prompt engineering（OpenAI API Docs）](https://developers.openai.com/api/docs/guides/prompt-engineering) ／ [Using custom instructions to unlock the power of Copilot code review（GitHub Docs）](https://docs.github.com/en/copilot/tutorials/customize-code-review) ／ [MarkItDown（Microsoft）の README「Why Markdown?」](https://github.com/microsoft/markitdown)
+[^3]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
+[^4]: [Using Claude Code: The unreasonable effectiveness of HTML（claude.dev Blog）](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/) ／ [Plan work with agents in VS Code（VS Code Docs）](https://code.visualstudio.com/docs/agents/run/planning) ／ [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [Spec-Driven Development Quickstart（GitHub Spec Kit）](https://github.github.com/spec-kit/quickstart.html)
