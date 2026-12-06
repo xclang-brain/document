@@ -23,11 +23,11 @@ AI に渡すコンテキストの形式として Word、Excel、テキストフ�
 
 </div>
 
-- **変換なしで読み取れる**：Word や Excel のファイルは、AI が読み取る前に変換が入り、図やグラフが欠落することがある[^1]
-- **構造を表す記法がある**：テキストファイルと違い、見出しや箇条書きの記号で、文書の区切りと階層を AI に伝えられる。OpenAI と GitHub はこの書き方を勧めており、Microsoft は、主要な LLM が大量の Markdown の文章で学習しているとみている[^2]
+- **変換なしで読み取れる**：Word や Excel と違い、AI が読み取る前の変換が要らない。変換では、図やグラフが欠落することがある[^1]
+- **構造を表す記法がある**：テキストファイルと違い、見出しや箇条書きの記号で、文書の区切りと階層を AI に伝えられる[^2]。Microsoft は、主要な LLM が大量の Markdown の文章で学習し、よく理解しているとみている[^3]
 - **記述量が少ない**：HTML と違い、タグの記述が少なく、同じ内容を少ないトークン数で渡せる
 
-ある Web ページを、HTML のままの場合と Markdown に変換した場合とで比べた例では、Markdown のほうがトークン数が約80%少なくなった[^3]。トークンは、AI が文章を処理する単位である。
+トークンは、AI が文章を処理する単位である。ある Web ページを、HTML のままの場合と Markdown に変換した場合とで比べた例では、Markdown のほうがトークン数が約80%少なくなった[^4]。
 
 <div class="bars" markdown>
 
@@ -38,7 +38,7 @@ AI に渡すコンテキストの形式として Word、Excel、テキストフ�
 
 </div>
 
-AI エージェントが人に渡す文書も、Markdown が主流である[^4]。テキスト形式なので、AI が書き換えた箇所を、差分表示で行単位に確認できる。
+AI エージェントが人に渡す文書も、Markdown が主流である[^5]。テキスト形式なので、差分表示で、AI が書き換えた箇所を行単位で確認できる。
 
 ## 3.2 デメリット
 
@@ -69,7 +69,8 @@ AI エージェントが人に渡す文書も、Markdown が主流である[^4]�
 
 </div>
 
-[^1]: [About the Open XML SDK for Office（Microsoft Learn）](https://learn.microsoft.com/en-us/office/open-xml/about-the-open-xml-sdk) ／ [File inputs（OpenAI API Docs）](https://developers.openai.com/api/docs/guides/file-inputs)
-[^2]: [Prompt engineering（OpenAI API Docs）](https://developers.openai.com/api/docs/guides/prompt-engineering) ／ [Using custom instructions to unlock the power of Copilot code review（GitHub Docs）](https://docs.github.com/en/copilot/tutorials/customize-code-review) ／ [MarkItDown（Microsoft）の README「Why Markdown?」](https://github.com/microsoft/markitdown)
-[^3]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
-[^4]: [Using Claude Code: The unreasonable effectiveness of HTML（claude.dev Blog）](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/) ／ [Plan work with agents in VS Code（VS Code Docs）](https://code.visualstudio.com/docs/agents/run/planning) ／ [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [Spec-Driven Development Quickstart（GitHub Spec Kit）](https://github.github.com/spec-kit/quickstart.html)
+[^1]: [File inputs（OpenAI API Docs）](https://developers.openai.com/api/docs/guides/file-inputs)
+[^2]: [Prompt engineering（OpenAI API Docs）](https://developers.openai.com/api/docs/guides/prompt-engineering) ／ [Using custom instructions to unlock the power of Copilot code review（GitHub Docs）](https://docs.github.com/en/copilot/tutorials/customize-code-review)
+[^3]: [MarkItDown（Microsoft）の README「Why Markdown?」](https://github.com/microsoft/markitdown)
+[^4]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
+[^5]: [Using Claude Code: The unreasonable effectiveness of HTML（claude.dev Blog）](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/)。Claude Code の開発チームのメンバーによる2026年5月の記事。Markdown で出力する例：[Plan work with agents in VS Code（VS Code Docs）](https://code.visualstudio.com/docs/agents/run/planning) ／ [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [Spec-Driven Development Quickstart（GitHub Spec Kit）](https://github.github.com/spec-kit/quickstart.html)

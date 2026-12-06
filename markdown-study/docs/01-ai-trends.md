@@ -30,10 +30,7 @@ AI を使う範囲は、コーディングだけでなく、ドキュメント�
 
 </div>
 
-要件定義からテストまでの全工程を、AI エージェントで進める取り組みも始まっている。
-
-- AWS は、AI 駆動開発の進め方を「AI-DLC」として公開している[^1]
-- SCSK は2026年11月に、要件定義から設計、実装、テストまでの全工程を AI エージェントで支援する「AI 駆動開発ワークフロー」の導入を発表した[^2]
+要件定義からテストまでの全工程を、AI エージェントで進める取り組みも始まっている。SCSK は2026年11月に、全工程を AI エージェントで支援する「AI 駆動開発ワークフロー」の導入を発表した[^2]。
 
 ## 1.3 コンテキストエンジニアリング
 
@@ -68,17 +65,17 @@ AI エージェントは、LLM と呼ばれる大規模言語モデルを使っ�
 
 AI 駆動開発では、この仕様書や設計書も AI エージェントが作成し、人が確認する。実装の前に仕様書や設計書を作成し、それをもとに AI エージェントが実装する進め方を「仕様駆動開発」と呼ぶ[^8]。
 
-AWS の開発ツール「Kiro」は、実装に入る前に、次の3つのファイルを作成する[^9]。
+AWS の開発ツール「Kiro」は、実装に入る前に、次の3つの Markdown ファイルを作成する[^9]。
 
-| ファイル | 役割 | 記載内容 |
-| --- | --- | --- |
-| `requirements.md` | 何を作るか | 要件、受け入れ基準 |
-| `design.md` | どう作るか | アーキテクチャ、シーケンス図、エラー処理の方針 |
-| `tasks.md` | どの順序で作るか | 実装タスクの一覧、進捗 |
+| ファイル | 役割 |
+| --- | --- |
+| `requirements.md` | 何を作るか |
+| `design.md` | どう作るか |
+| `tasks.md` | どの順序で作るか |
 
 ## 1.5 Markdown の広がり
 
-仕様駆動開発の仕様書や設計書は、Markdown で書くのが一般的である[^8]。GitHub の公開リポジトリを対象にした研究では、Markdown で書かれた仕様書ファイル約47万件のうち、92%が2026年1月から7月までに追加されたものだった[^8]。
+仕様駆動開発の仕様書や設計書は、Markdown で書くのが一般的である。GitHub の公開リポジトリを対象にした研究では、Markdown で書かれた仕様書ファイル約47万件のうち、92%が2026年1月から7月までに追加されたものだった[^8]。
 
 <div class="key-message" markdown>
 
@@ -90,7 +87,7 @@ AWS の開発ツール「Kiro」は、実装に入る前に、次の3つのフ�
 
 [^1]: [AI-DLC Workflows（awslabs）](https://github.com/awslabs/aidlc-workflows) ／ [AI 駆動開発ライフサイクル：ソフトウェアエンジニアリングの再構築（AWS ブログ、2025年8月）](https://aws.amazon.com/jp/blogs/news/ai-driven-development-life-cycle/)
 [^2]: [システム開発・保守の全工程をカバーする「AI駆動開発ワークフロー」の導入開始（SCSK、2026年11月30日）](https://www.scsk.jp/news/2026/press/product/20261130.html) ／ [発表資料（PDF）](https://www.scsk.jp/news/2026/pdf/20261130.pdf)
-[^3]: [AI data 2026（Stack Overflow Developer Survey）](https://survey.stackoverflow.co/2026/ai/data)。AI をどの作業に使っているかを聞いた設問の結果から、主な作業を抜粋した。この設問には、仕事で AI を使っている回答者のうち約12,500人が回答した。調査全体では、2026年6月から8月に169か国の 30,903人が回答した。職種はフルスタックとバックエンドが多く、組み込みは3%である（[Methodology 2026](https://survey.stackoverflow.co/2026/methodology)、[Work data 2026](https://survey.stackoverflow.co/2026/work/data)）
+[^3]: [AI data 2026（Stack Overflow Developer Survey）](https://survey.stackoverflow.co/2026/ai/data)。本文の表は、AI をどの作業に使っているかを聞いた設問の結果から、主な作業を抜粋したもの。この設問には、仕事で AI を使っている回答者のうち約12,500人が回答した。Stack Overflow はプログラミングの Q&A サイトで、利用者を対象に毎年調査している。2026年は169か国の 30,903人が回答し、75%はコードを書くことを主な仕事にしている（[Methodology 2026](https://survey.stackoverflow.co/2026/methodology)、[Work data 2026](https://survey.stackoverflow.co/2026/work/data)）
 [^4]: [Set up a context engineering flow in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/guides/context-engineering-guide)
 [^5]: [Context windows（Claude Platform Docs）](https://platform.claude.com/docs/en/build-with-claude/context-windows)
 [^6]: 松本淳太郎、サカモト『[プロフェッショナルAI駆動開発](https://gihyo.jp/book/2026/978-4-297-15788-3)』技術評論社、2026年8月（3.2「コンテキストの7要素」）

@@ -19,14 +19,13 @@
 
 ## 5.3 GitHub
 
-- GitHub 上で Markdown のファイルを開くと、レンダリングして表示される。元のテキストの表示にも切り替えられる[^3]
+- GitHub 上で Markdown のファイルを開くと、レンダリングして表示される[^3]
 - 見出しから目次が自動生成される[^4]
 - 変更前後の比較も、レンダリングした表示のまま行える[^3]
 
 ## 5.4 SharePoint、OneDrive
 
-- Microsoft 365 の SharePoint や OneDrive でも、Markdown のファイルをブラウザ上でレンダリングして表示できる。2026年4月に、表示の画面が新しくなった[^5]
-- 表、リンク、コードブロックにも対応している[^5]
+Microsoft 365 の SharePoint や OneDrive でも、Markdown のファイルをブラウザ上でレンダリングして表示できる[^5]。
 
 [^1]: [Markdown and Visual Studio Code](https://code.visualstudio.com/docs/languages/markdown)
 [^2]: [Views and editing mode（Obsidian Help）](https://obsidian.md/help/edit-and-read)
