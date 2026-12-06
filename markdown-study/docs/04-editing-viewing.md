@@ -32,6 +32,8 @@ VS Code には、Markdown のプレビュー機能が標準で付いている[^1
 
 試験的な機能として、レンダリングした表示のまま編集できる「Markdown Editor」がある。エディター右上の「…」から「Reopen Editor With」→「Markdown Editor」を選ぶ[^1]。
 
+![VS Code の Markdown Editor の画面。見出しや表をレンダリングした表示のまま編集している。カーソルを置いた見出しには、Markdown の記号「#」が表示されている](img/vscode-markdown-editor.png)
+
 ### AI に指示して編集
 
 GitHub Copilot のチャットに言葉で指示して、Markdown の文書を作成・編集する。
