@@ -1,6 +1,6 @@
-# 8. Markdown の HTML 化
+# 7. Markdown の HTML 化
 
-## 8.1 Markdown と HTML の使い分け
+## 7.1 Markdown と HTML の使い分け
 
 原稿は Markdown で書き、AI には Markdown のまま渡し、人は HTML に変換したものを読む、という使い分けが広がっている。
 
@@ -19,7 +19,7 @@ flowchart LR
 
 </div>
 
-## 8.2 MkDocs
+## 7.2 MkDocs
 
 この使い分けを実現する手段の1つが MkDocs である。
 
@@ -27,7 +27,7 @@ flowchart LR
 - 設定は `mkdocs.yml` の1ファイルにまとめる
 - 生成した Web サイトは、Markdown を知らない人でもブラウザだけで読める
 
-## 8.3 フォルダ構成
+## 7.3 フォルダ構成
 
 ```text
 markdown-study/
@@ -40,7 +40,7 @@ markdown-study/
         └── uart-frame.png
 ```
 
-## 8.4 mkdocs.yml
+## 7.4 mkdocs.yml
 
 ```yaml
 site_name: Markdown 勉強会     # サイト名
@@ -48,8 +48,8 @@ theme:
   name: material               # テーマ（見た目）
   language: ja
 markdown_extensions:
-  - attr_list                  # 画像の大きさの指定（7.4）
-  - pymdownx.superfences:      # Mermaid の表示（6章）
+  - attr_list                  # 画像の大きさの指定（6.4）
+  - pymdownx.superfences:      # Mermaid の表示（5章）
       custom_fences:
         - name: mermaid
           class: mermaid
@@ -59,7 +59,7 @@ nav:                           # 左側に出る目次
   - 1. 最新の AI 動向: 01-ai-trends.md
 ```
 
-## 8.5 コマンド
+## 7.5 コマンド
 
 Python がインストールされた PC で、次のコマンドを実行する。
 
@@ -69,7 +69,7 @@ Python がインストールされた PC で、次のコマンドを実行する
 | `mkdocs serve` | 手元の PC でサイトをプレビューする。Markdown のファイルを保存すると表示が自動で更新される |
 | `mkdocs build` | `site/` フォルダに HTML を出力する |
 
-## 8.6 公開
+## 7.6 公開
 
 `site/` フォルダの中身を Web サーバーに置けば、サイトとして公開できる[^5]。
 
