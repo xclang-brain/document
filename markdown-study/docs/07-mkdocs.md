@@ -4,12 +4,10 @@
 
 原稿は Markdown で書き、AI には Markdown のまま渡し、人は HTML に変換したものを読む、という使い分けが広がっている。
 
-```mermaid
-flowchart LR
-    M["Markdown<br/>（原稿）"] -->|"そのまま渡す"| AI(["AI"])
-    M -->|"HTML に変換"| H["HTML"]
-    H -->|"ブラウザで読む"| P(["人"])
-```
+<picture>
+  <source media="(max-width: 600px)" srcset="img/md-html-narrow.png 2x">
+  <img src="img/md-html.png" alt="原稿の Markdown を、AI にはそのまま渡す。人は、Markdown を変換した HTML を読む">
+</picture>
 
 <div class="supplement" markdown>
 
