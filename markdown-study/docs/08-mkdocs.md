@@ -1,4 +1,4 @@
-# 8. MkDocs と HTML 化
+# 8. Markdown の HTML 化
 
 ## 8.1 Markdown と HTML の使い分け
 
@@ -11,9 +11,13 @@ flowchart LR
     H -->|"ブラウザで読む"| P(["人"])
 ```
 
+<div class="supplement" markdown>
+
 - 開発ツールの公式ドキュメントには、人向けの HTML のページとは別に、同じ内容の Markdown を提供しているものがある。VS Code や Claude Code のドキュメントは、URL の末尾に `.md` を付けると Markdown で取得できる[^1]
 - Cloudflare は、同じ Web ページを、人には HTML で、AI には Markdown で返す機能を2026年2月に公開した[^2]
 - Claude Code の開発チームのメンバーは2026年5月に、人が読む出力に Markdown より読みやすい HTML を使うことが、チーム内で増えていると紹介した[^3]
+
+</div>
 
 ## 8.2 MkDocs
 

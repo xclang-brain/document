@@ -53,4 +53,4 @@ nav:
   - 5. 閲覧方法: 05-viewing.md
   - 6. Markdown と Mermaid: 06-mermaid.md
   - 7. Markdown と画像: 07-images.md
-  - 8. MkDocs と HTML 化: 08-mkdocs.md
+  - 8. Markdown の HTML 化: 08-mkdocs.md
