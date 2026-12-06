@@ -81,15 +81,19 @@ GitHub の公開リポジトリを対象にした研究では、Markdown で書�
 
 ## 1.4 実例
 
-GitHub が公開している仕様駆動開発用のツール「GitHub Spec Kit」は、2026年12月時点で、スターの数が15万を超えている[^9]。
-
-AWS の開発ツール「Kiro」は、実装に入る前に、次の3つの Markdown ファイルを作成する[^10]。
+AWS の開発ツール「Kiro」は、実装に入る前に、次の3つの Markdown ファイルを作成する[^9]。
 
 | ファイル | 役割 | 記載内容 |
 | --- | --- | --- |
 | `requirements.md` | 何を作るか | 要件、受け入れ基準 |
 | `design.md` | どう作るか | アーキテクチャ、シーケンス図、エラー処理の方針 |
 | `tasks.md` | どの順序で作るか | 実装タスクの一覧、進捗 |
+
+<div class="supplement" markdown>
+
+GitHub が公開している仕様駆動開発用のツール「GitHub Spec Kit」は、2026年12月時点で、スターの数が15万を超えている[^10]。
+
+</div>
 
 <div class="key-message" markdown>
 
@@ -105,5 +109,5 @@ AWS の開発ツール「Kiro」は、実装に入る前に、次の3つの Mark
 [^6]: [AGENTS.md](https://agents.md/) ／ [Specification（Agent Skills）](https://agentskills.io/specification)
 [^7]: [AI data 2026（Stack Overflow Developer Survey）](https://survey.stackoverflow.co/2026/ai/data)。本文の表は、AI をどの作業に使っているかを聞いた設問の結果から、主な作業を抜粋したもの。この設問には、仕事で AI を使っている回答者のうち約12,500人が回答した。Stack Overflow はプログラミングの Q&A サイトで、利用者を対象に毎年調査している。2026年は169か国の 30,903人が回答し、75%はコードを書くことを主な仕事にしている。組み込みの開発者は3%である（[Methodology 2026](https://survey.stackoverflow.co/2026/methodology)、[Work data 2026](https://survey.stackoverflow.co/2026/work/data)）
 [^8]: [Spec-Driven Development as Prescribed and as Practiced（arXiv）](https://arxiv.org/abs/2608.25202)。73,030 件のリポジトリから、470,795 件の仕様書ファイルが見つかった
-[^9]: [GitHub Spec Kit](https://github.com/github/spec-kit)
-[^10]: [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [進化し続ける Kiro の仕様駆動開発を一度立ち止まって整理する（AWS builders.flash）](https://aws.amazon.com/jp/builders-flash/202606/organize-kiro-sdd-evolution/)
+[^9]: [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [進化し続ける Kiro の仕様駆動開発を一度立ち止まって整理する（AWS builders.flash）](https://aws.amazon.com/jp/builders-flash/202606/organize-kiro-sdd-evolution/)
+[^10]: [GitHub Spec Kit](https://github.com/github/spec-kit)
