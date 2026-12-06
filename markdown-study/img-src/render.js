@@ -1,5 +1,6 @@
 // SVG を、サイトと同じフォント（Noto Sans JP）で PNG に書き出す。
 // 使い方：node render.js context-window.svg ../docs/img/context-window.png
+//         node render.js context-window-narrow.svg ../docs/img/context-window-narrow.png
 const { chromium } = require('playwright');
 const fs = require('fs');
 (async () => {

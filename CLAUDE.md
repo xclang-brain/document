@@ -144,7 +144,7 @@
 - 3.2 のデメリットには「計算機能がない」「記法を覚える必要がある」を書かない。3.3 の「向いていない文書」の「計算を含む表」は残す。どちらも依頼者の判断
 - 製品名は、事実の出典や操作の説明に必要なときだけ書く
 - 「この資料も Markdown で書いた」ことは、最後の「おわりに」に1文で書く
-- 1.2 の画像の元データは `markdown-study/img-src/context-window.svg`。`img-src/render.js` で、サイトと同じフォントの PNG を `docs/img/` に書き出す
+- 1.2 の画像の元データは `markdown-study/img-src/` の `context-window.svg`（横長）と `context-window-narrow.svg`（狭い画面用の縦長）。`img-src/render.js` で、サイトと同じフォントの PNG を `docs/img/` に書き出す。内容を変えるときは、両方を直す
 - 依頼者がよいと言った内容、残すように言った内容：2章、4章と5章の内容（Obsidian を足す前からある文）、6.1 と 6.2 の説明、7章、1.1 の表の「AI の役割」の行、1.3 の表の6行と調査の属性（Stack Overflow がどういう調査か）、1.4 の Kiro と GitHub Spec Kit の記述、3.1 のトークン数の比較。消さない
 
 ## 作業の進め方
