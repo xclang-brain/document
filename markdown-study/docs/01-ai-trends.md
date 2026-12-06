@@ -36,13 +36,13 @@ AI エージェントを動かす LLM が使えるのは、学習した知識と
 
 | 要素 | 内容 | 形式 |
 | --- | --- | --- |
-| **プロンプト** | 人が入力する作業の指示 | Markdown が多い |
+| **プロンプト** | 人が入力する作業の指示 | テキスト、Markdown[^6] |
 | **ルール** | コーディング規約など、プロジェクトで常に守る決まり | Markdown[^6] |
 | コードベース | リポジトリにあるソースコード | `.c`、`.h` など |
 | **ドキュメント** | 仕様書、設計書 | Markdown |
 | **スキル** | レビューや試験など、特定の作業の手順 | Markdown[^6] |
 | 外部情報 | Web 検索の結果や、チケット管理などの外部のシステムから取得する情報 | テキスト、JSON[^7] |
-| 対話履歴 | それまでの人とのやり取りと、AI エージェントが行った作業の結果 | テキスト |
+| 対話履歴 | それまでの人とのやり取りと、AI エージェントが行った作業の結果 | JSONL[^8] |
 
 </div>
 
@@ -54,7 +54,7 @@ AI 駆動開発では、この仕様書や設計書も AI エージェントが�
 
 <div class="bars bars-focus" markdown>
 
-| 作業 | AI を使っている人の割合[^8] |
+| 作業 | AI を使っている人の割合[^9] |
 | --- | --- |
 | 慣れた分野でのコード生成 | <meter value="69.3" max="100"></meter> 69.3% |
 | デバッグ・リファクタリング | <meter value="63.8" max="100"></meter> 63.8% |
@@ -67,21 +67,21 @@ AI 駆動開発では、この仕様書や設計書も AI エージェントが�
 
 <div class="supplement" markdown>
 
-Stack Overflow の2026年の開発者調査では、仕事で AI を使っている回答者の半数がドキュメントやコメントの作成に、3割弱がチケットや要件、計画の作成に、すでに AI を使っていると答えた[^8]。
+Stack Overflow の2026年の開発者調査では、仕事で AI を使っている回答者の半数がドキュメントやコメントの作成に、3割弱がチケットや要件、計画の作成に、すでに AI を使っていると答えた[^9]。
 
 </div>
 
-実装の前に仕様書や設計書を作成し、それをもとに AI エージェントが実装する進め方を「仕様駆動開発」と呼ぶ[^9]。仕様駆動開発の仕様書や設計書は、Markdown で書くのが一般的で、その数は2026年に急増している。
+実装の前に仕様書や設計書を作成し、それをもとに AI エージェントが実装する進め方を「仕様駆動開発」と呼ぶ[^10]。仕様駆動開発の仕様書や設計書は、Markdown で書くのが一般的で、その数は2026年に急増している。
 
 <div class="supplement" markdown>
 
-GitHub の公開リポジトリを対象にした研究では、Markdown で書かれた仕様書ファイル約47万件のうち、**92%**が2026年1月から7月までに追加されたものだった[^9]。
+GitHub の公開リポジトリを対象にした研究では、Markdown で書かれた仕様書ファイル約47万件のうち、**92%**が2026年1月から7月までに追加されたものだった[^10]。
 
 </div>
 
 ## 1.4 実例
 
-AWS の開発ツール「Kiro」と、GitHub が公開している仕様駆動開発用のツール「GitHub Spec Kit」は、実装に入る前に、次の Markdown ファイルを作成する[^10][^11]。
+AWS の開発ツール「Kiro」と、GitHub が公開している仕様駆動開発用のツール「GitHub Spec Kit」は、実装に入る前に、次の Markdown ファイルを作成する[^11][^12]。
 
 | 内容 | Kiro | GitHub Spec Kit |
 | --- | --- | --- |
@@ -91,7 +91,7 @@ AWS の開発ツール「Kiro」と、GitHub が公開している仕様駆動�
 
 <div class="supplement" markdown>
 
-GitHub Spec Kit は、2026年12月時点で、スターの数が15万を超えている[^11]。
+GitHub Spec Kit は、2026年12月時点で、スターの数が15万を超えている[^12]。
 
 </div>
 
@@ -106,9 +106,10 @@ GitHub Spec Kit は、2026年12月時点で、スターの数が15万を超え�
 [^3]: [Set up a context engineering flow in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/guides/context-engineering-guide)
 [^4]: [Context windows（Claude Platform Docs）](https://platform.claude.com/docs/en/build-with-claude/context-windows) ／ [Machine Learning Glossary の「parameter」（Google for Developers）](https://developers.google.com/machine-learning/glossary#parameter)
 [^5]: 松本淳太郎、サカモト『[プロフェッショナルAI駆動開発](https://gihyo.jp/book/2026/978-4-297-15788-3)』技術評論社、2026年8月（3.2「コンテキストの7要素」）
-[^6]: [AGENTS.md](https://agents.md/) ／ [Specification（Agent Skills）](https://agentskills.io/specification)
+[^6]: ルール：[AGENTS.md](https://agents.md/) ／ スキル：[Specification（Agent Skills）](https://agentskills.io/specification) ／ プロンプト：[Use prompt files in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/copilot/customization/prompt-files)。繰り返し使うプロンプトは、Markdown のファイルとして保存する
 [^7]: [Tools（Model Context Protocol Specification）](https://modelcontextprotocol.io/specification/2025-06-18/server/tools)。AI エージェントが外部のシステムとやり取りするための規格。取得した結果は、テキストまたは JSON で返る
-[^8]: [AI data 2026（Stack Overflow Developer Survey）](https://survey.stackoverflow.co/2026/ai/data)。本文の表は、AI をどの作業に使っているかを聞いた設問の結果から、主な作業を抜粋したもの。この設問には、仕事で AI を使っている回答者のうち約12,500人が回答した。Stack Overflow はプログラミングの Q&A サイトで、利用者を対象に毎年調査している。2026年は169か国の 30,903人が回答し、75%はコードを書くことを主な仕事にしている。組み込みの開発者は3%である（[Methodology 2026](https://survey.stackoverflow.co/2026/methodology)、[Work data 2026](https://survey.stackoverflow.co/2026/work/data)）
-[^9]: [Spec-Driven Development as Prescribed and as Practiced（arXiv）](https://arxiv.org/abs/2608.25202)。73,030 件のリポジトリから、470,795 件の仕様書ファイルが見つかった
-[^10]: [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [進化し続ける Kiro の仕様駆動開発を一度立ち止まって整理する（AWS builders.flash）](https://aws.amazon.com/jp/builders-flash/202606/organize-kiro-sdd-evolution/)
-[^11]: [GitHub Spec Kit](https://github.com/github/spec-kit) ／ [Quickstart（GitHub Spec Kit）](https://github.github.com/spec-kit/quickstart.html)
+[^8]: [How Claude Code works（Claude Code Docs）](https://code.claude.com/docs/en/how-claude-code-works)。Claude Code の例。メッセージ、ツールの実行、その結果を JSONL ファイルに保存する
+[^9]: [AI data 2026（Stack Overflow Developer Survey）](https://survey.stackoverflow.co/2026/ai/data)。本文の表は、AI をどの作業に使っているかを聞いた設問の結果から、主な作業を抜粋したもの。この設問には、仕事で AI を使っている回答者のうち約12,500人が回答した。Stack Overflow はプログラミングの Q&A サイトで、利用者を対象に毎年調査している。2026年は169か国の 30,903人が回答し、75%はコードを書くことを主な仕事にしている。組み込みの開発者は3%である（[Methodology 2026](https://survey.stackoverflow.co/2026/methodology)、[Work data 2026](https://survey.stackoverflow.co/2026/work/data)）
+[^10]: [Spec-Driven Development as Prescribed and as Practiced（arXiv）](https://arxiv.org/abs/2608.25202)。73,030 件のリポジトリから、470,795 件の仕様書ファイルが見つかった
+[^11]: [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [進化し続ける Kiro の仕様駆動開発を一度立ち止まって整理する（AWS builders.flash）](https://aws.amazon.com/jp/builders-flash/202606/organize-kiro-sdd-evolution/)
+[^12]: [GitHub Spec Kit](https://github.com/github/spec-kit) ／ [Quickstart（GitHub Spec Kit）](https://github.github.com/spec-kit/quickstart.html)
