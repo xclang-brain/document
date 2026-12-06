@@ -23,6 +23,8 @@
 - 見出しから目次が自動生成される[^4]
 - 変更前後の比較も、レンダリングした表示のまま行える[^3]
 
+![GitHub の画面。Markdown のファイルの変更箇所が、レンダリングした表示の上に、削除は赤、追加は緑で示されている](img/github-rendered-diff.png)
+
 ## 5.4 SharePoint、OneDrive
 
 - Microsoft 365 の SharePoint や OneDrive でも、Markdown のファイルをブラウザ上でレンダリングして表示できる[^5]
@@ -30,6 +32,6 @@
 
 [^1]: [Markdown and Visual Studio Code](https://code.visualstudio.com/docs/languages/markdown)
 [^2]: [Views and editing mode（Obsidian Help）](https://obsidian.md/help/edit-and-read)
-[^3]: [非コード ファイルの操作（GitHub Docs）](https://docs.github.com/ja/repositories/working-with-files/using-files/working-with-non-code-files)
+[^3]: [非コード ファイルの操作（GitHub Docs）](https://docs.github.com/ja/repositories/working-with-files/using-files/working-with-non-code-files)。画像は同ページから引用（CC BY 4.0）
 [^4]: [リポジトリの README ファイルについて（GitHub Docs）](https://docs.github.com/ja/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
 [^5]: [Introducing Markdown support in SharePoint and OneDrive（Microsoft Tech Community）](https://techcommunity.microsoft.com/blog/onedriveblog/introducing-markdown-support-in-sharepoint-and-onedrive/4512174)
