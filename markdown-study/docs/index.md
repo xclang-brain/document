@@ -15,7 +15,7 @@ hide:
 
 | 章 | 内容 |
 | --- | --- |
-| [1. 最新の AI 動向](01-ai-trends.md) | AI 駆動開発、全工程への広がり、コンテキストエンジニアリング、仕様書と設計書、Markdown の広がり |
+| [1. 最新の AI 動向](01-ai-trends.md) | AI 駆動開発、コンテキストエンジニアリング、仕様書と設計書、実例 |
 | [2. Markdown とは](02-markdown.md) | 記号で書式を表すテキスト形式、基本の記法 |
 | [3. Markdown のメリット・デメリット](03-merits-demerits.md) | AI との親和性、デメリットと HTML 化 |
 | [4. 編集方法](04-editing.md) | VS Code・Obsidian での編集、AI への依頼 |
