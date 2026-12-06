@@ -13,6 +13,8 @@
 
 編集せずに読むときは、ファイルを開き、++ctrl+shift+v++ でプレビューに切り替える[^1]。
 
+![VS Code の画面。Markdown のファイルが、プレビューだけで表示されている](img/vscode-preview-only.png)
+
 ## 5.2 Obsidian
 
 編集せずに読むときは、ファイルを開き、++ctrl+e++ で閲覧用の表示に切り替える[^2]。
@@ -23,7 +25,7 @@
 - 見出しから目次が自動生成される[^4]
 - 変更前後の比較も、レンダリングした表示のまま行える[^3]
 
-![GitHub の画面。Markdown のファイルの変更箇所が、レンダリングした表示の上に、削除は赤、追加は緑で示されている](img/github-rendered-diff.png)
+![GitHub の画面。Markdown のファイルが、見出しや表をレンダリングした状態で表示されている](img/github-rendered.png)
 
 ## 5.4 SharePoint、OneDrive
 
@@ -32,6 +34,6 @@
 
 [^1]: [Markdown and Visual Studio Code](https://code.visualstudio.com/docs/languages/markdown)
 [^2]: [Views and editing mode（Obsidian Help）](https://obsidian.md/help/edit-and-read)
-[^3]: [非コード ファイルの操作（GitHub Docs）](https://docs.github.com/ja/repositories/working-with-files/using-files/working-with-non-code-files)。画像は同ページから引用（CC BY 4.0）
+[^3]: [非コード ファイルの操作（GitHub Docs）](https://docs.github.com/ja/repositories/working-with-files/using-files/working-with-non-code-files)
 [^4]: [リポジトリの README ファイルについて（GitHub Docs）](https://docs.github.com/ja/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
 [^5]: [Introducing Markdown support in SharePoint and OneDrive（Microsoft Tech Community）](https://techcommunity.microsoft.com/blog/onedriveblog/introducing-markdown-support-in-sharepoint-and-onedrive/4512174)

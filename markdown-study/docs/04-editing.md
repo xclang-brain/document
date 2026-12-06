@@ -26,7 +26,7 @@ Obsidian は、Markdown のファイルを編集・閲覧するためのアプ�
 
 AI に言葉で指示して、Markdown の文書を作成・編集する。
 
-![VS Code の画面。左に C のソースコード、右の GitHub Copilot のチャットに「この関数の処理を、Markdown の仕様書にまとめて」と入力している](img/vscode-copilot-chat.png)
+![VS Code の画面。左に Markdown の仕様書、右の GitHub Copilot のチャットに「通信条件の表に、ストップビット（1 bit）の行を追加して」と入力している](img/vscode-copilot-chat.png)
 
 | 用途 | 依頼の例 |
 | --- | --- |
