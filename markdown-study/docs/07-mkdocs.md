@@ -2,12 +2,17 @@
 
 ## 7.1 Markdown と HTML の使い分け
 
-原稿は Markdown で書き、AI には Markdown のまま渡し、人は HTML に変換したものを読む、という使い分けが広がっている。
+Markdown を正本とし、AI には Markdown のまま渡し、人には HTML に変換して見せる、という使い分けが広がっている。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/md-html-narrow.png 2x">
-  <img src="img/md-html.png" alt="原稿の Markdown を、AI にはそのまま渡す。人は、Markdown を変換した HTML を読む">
+  <img src="img/md-html.png" alt="正本の Markdown を、AI にはそのまま渡す。人は、Markdown を変換し、CSS と JavaScript を組み込んだ HTML を読む">
 </picture>
+
+| 読み手 | 形式 | 理由 |
+| --- | --- | --- |
+| AI | Markdown | デザインや操作性の情報は不要。渡すと、トークンの消費が増える（3.1） |
+| 人 | HTML | デザインや操作性が必要。CSS と JavaScript で整える |
 
 <div class="supplement" markdown>
 
@@ -23,6 +28,7 @@
 
 - MkDocs は、Markdown のファイルを HTML に変換し、Web サイトを生成するツール[^4]
 - 設定は `mkdocs.yml` の1ファイルにまとめる
+- CSS と JavaScript を組み込んで、デザインや操作性を変えられる（7.5）
 - 生成した Web サイトは、Markdown を知らない人でもブラウザだけで読める
 
 ## 7.3 フォルダ構成
@@ -34,8 +40,10 @@ markdown-study/
     ├── index.md
     ├── 01-ai-trends.md
     ├── …
-    └── img/
-        └── uart-frame.png
+    ├── img/
+    │   └── uart-frame.png
+    └── stylesheets/
+        └── extra.css     # デザインの指定（7.5）
 ```
 
 ## 7.4 mkdocs.yml
@@ -57,7 +65,20 @@ nav:                           # 左側に出る目次
   - 1. 最新の AI 動向: 01-ai-trends.md
 ```
 
-## 7.5 コマンド
+## 7.5 CSS と JavaScript
+
+`mkdocs.yml` に CSS と JavaScript のファイルを指定すると、生成する HTML に組み込まれる[^5]。正本の Markdown には入らない。
+
+```yaml
+extra_css:
+  - stylesheets/extra.css      # デザイン（色、表、枠など）
+extra_javascript:
+  - javascripts/extra.js       # 操作性（画面の動きなど）
+```
+
+この資料は、表の色分けや補足の枠を CSS で指定している。
+
+## 7.6 コマンド
 
 Python がインストールされた PC で、次のコマンドを実行する。
 
@@ -67,11 +88,11 @@ Python がインストールされた PC で、次のコマンドを実行する
 | `mkdocs serve` | 手元の PC でサイトをプレビューする。Markdown のファイルを保存すると表示が自動で更新される |
 | `mkdocs build` | `site/` フォルダに HTML を出力する |
 
-## 7.6 公開
+## 7.7 公開
 
-`site/` フォルダの中身を Web サーバーに置けば、サイトとして公開できる[^5]。
+`site/` フォルダの中身を Web サーバーに置けば、サイトとして公開できる[^6]。
 
-GitHub Pages は、GitHub のリポジトリから Web サイトを公開する機能である。処理を自動実行する GitHub Actions と組み合わせると、ビルドから公開までを自動化できる[^6]。
+GitHub Pages は、GitHub のリポジトリから Web サイトを公開する機能である。処理を自動実行する GitHub Actions と組み合わせると、ビルドから公開までを自動化できる[^7]。
 
 1. Markdown のファイルを編集し、プルリクエストを出す
 2. レビューを受けて、マージする
@@ -85,5 +106,6 @@ GitHub Pages は、GitHub のリポジトリから Web サイトを公開する�
 [^2]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
 [^3]: [Using Claude Code: The unreasonable effectiveness of HTML（claude.dev Blog）](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/)
 [^4]: [MkDocs](https://www.mkdocs.org/)
-[^5]: [Deploying your docs（MkDocs）](https://www.mkdocs.org/user-guide/deploying-your-docs/)
-[^6]: [Publishing your site（Material for MkDocs）](https://squidfunk.github.io/mkdocs-material/publishing-your-site/)
+[^5]: [Configuration（MkDocs）](https://www.mkdocs.org/user-guide/configuration/#extra_css)
+[^6]: [Deploying your docs（MkDocs）](https://www.mkdocs.org/user-guide/deploying-your-docs/)
+[^7]: [Publishing your site（Material for MkDocs）](https://squidfunk.github.io/mkdocs-material/publishing-your-site/)
