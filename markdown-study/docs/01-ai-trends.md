@@ -13,7 +13,7 @@ AI 駆動開発は、AI エージェントが開発作業の主体になり、�
 | 人の役割 | 設計、実装、テストを行う | 方針を決め、工程の節目で AI の成果物を確認して承認する |
 | AI を使う範囲 | コーディングが中心 | 要件定義からテストまでの全工程 |
 
-SCSK は2026年11月に、要件定義からテストまでの全工程を AI エージェントで支援する「AI 駆動開発ワークフロー」の導入を発表した[^2]。
+国内でも、SCSK が2026年11月に、全工程を AI エージェントで支援する「AI 駆動開発ワークフロー」の導入を発表した[^2]。
 
 ## 1.2 コンテキストエンジニアリング
 
@@ -46,7 +46,7 @@ AI エージェントは、LLM と呼ばれる大規模言語モデルを使っ�
 
 ## 1.3 仕様書と設計書
 
-AI 駆動開発では、この仕様書や設計書も AI エージェントが作成し、人が確認する。Stack Overflow の2026年の開発者調査では、仕事で AI を使っている回答者の半数が、ドキュメントやコメントの作成に AI を使っていると答えた[^7]。
+AI 駆動開発では、この仕様書や設計書も AI エージェントが作成し、人が確認する。Stack Overflow の2026年の開発者調査では、仕事で AI を使っている回答者の半数がドキュメントやコメントの作成に、3割弱がチケットや要件、計画の作成に、すでに AI を使っていると答えた[^7]。
 
 <div class="bars bars-focus" markdown>
 
@@ -61,19 +61,21 @@ AI 駆動開発では、この仕様書や設計書も AI エージェントが�
 
 </div>
 
-実装の前に仕様書や設計書を作成し、それをもとに AI エージェントが実装する進め方を「仕様駆動開発」と呼ぶ[^8]。仕様駆動開発の仕様書や設計書は、Markdown で書くのが一般的である。GitHub の公開リポジトリを対象にした研究では、Markdown で書かれた仕様書ファイル約47万件のうち、92%が2026年1月から7月までに追加されたものだった[^8]。
+実装の前に仕様書や設計書を作成し、それをもとに AI エージェントが実装する進め方を「仕様駆動開発」と呼ぶ[^8]。
+
+仕様駆動開発の仕様書や設計書は、Markdown で書くのが一般的で、2026年に急増している。GitHub の公開リポジトリを対象にした研究では、Markdown で書かれた仕様書ファイル約47万件のうち、**92%**が2026年1月から7月までに追加されたものだった[^8]。
 
 ## 1.4 実例
 
-AWS の開発ツール「Kiro」は、実装に入る前に、次の3つの Markdown ファイルを作成する[^9]。
+GitHub が公開している仕様駆動開発用のツール「GitHub Spec Kit」は、2026年12月時点で、スターの数が15万を超えている[^9]。
+
+AWS の開発ツール「Kiro」は、実装に入る前に、次の3つの Markdown ファイルを作成する[^10]。
 
 | ファイル | 役割 | 記載内容 |
 | --- | --- | --- |
 | `requirements.md` | 何を作るか | 要件、受け入れ基準 |
 | `design.md` | どう作るか | アーキテクチャ、シーケンス図、エラー処理の方針 |
 | `tasks.md` | どの順序で作るか | 実装タスクの一覧、進捗 |
-
-GitHub が公開している仕様駆動開発用のツール「GitHub Spec Kit」は、2026年12月時点で、スターの数が15万を超えている[^10]。
 
 <div class="key-message" markdown>
 
@@ -89,5 +91,5 @@ GitHub が公開している仕様駆動開発用のツール「GitHub Spec Kit�
 [^6]: [AGENTS.md](https://agents.md/) ／ [Specification（Agent Skills）](https://agentskills.io/specification)
 [^7]: [AI data 2026（Stack Overflow Developer Survey）](https://survey.stackoverflow.co/2026/ai/data)。本文の表は、AI をどの作業に使っているかを聞いた設問の結果から、主な作業を抜粋したもの。この設問には、仕事で AI を使っている回答者のうち約12,500人が回答した。Stack Overflow はプログラミングの Q&A サイトで、利用者を対象に毎年調査している。2026年は169か国の 30,903人が回答し、75%はコードを書くことを主な仕事にしている。組み込みの開発者は3%である（[Methodology 2026](https://survey.stackoverflow.co/2026/methodology)、[Work data 2026](https://survey.stackoverflow.co/2026/work/data)）
 [^8]: [Spec-Driven Development as Prescribed and as Practiced（arXiv）](https://arxiv.org/abs/2608.25202)。73,030 件のリポジトリから、470,795 件の仕様書ファイルが見つかった
-[^9]: [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [進化し続ける Kiro の仕様駆動開発を一度立ち止まって整理する（AWS builders.flash）](https://aws.amazon.com/jp/builders-flash/202606/organize-kiro-sdd-evolution/)
-[^10]: [GitHub Spec Kit](https://github.com/github/spec-kit)
+[^9]: [GitHub Spec Kit](https://github.com/github/spec-kit)
+[^10]: [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [進化し続ける Kiro の仕様駆動開発を一度立ち止まって整理する（AWS builders.flash）](https://aws.amazon.com/jp/builders-flash/202606/organize-kiro-sdd-evolution/)
