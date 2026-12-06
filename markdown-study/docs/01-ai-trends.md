@@ -41,7 +41,7 @@ AI エージェントを動かす LLM が使えるのは、学習した知識と
 | コードベース | リポジトリにあるソースコード | `.c`、`.h` など |
 | **ドキュメント** | 仕様書、設計書 | Markdown |
 | **スキル** | レビューや試験など、特定の作業の手順 | Markdown[^6] |
-| 外部情報 | Web 検索の結果や、チケット管理などの外部のシステムから取得する情報 | HTML、JSON など |
+| 外部情報 | Web 検索の結果や、チケット管理などの外部のシステムから取得する情報 | テキスト、JSON[^7] |
 | 対話履歴 | それまでの人とのやり取りと、AI エージェントが行った作業の結果 | テキスト |
 
 </div>
@@ -54,7 +54,7 @@ AI 駆動開発では、この仕様書や設計書も AI エージェントが�
 
 <div class="bars bars-focus" markdown>
 
-| 作業 | AI を使っている人の割合[^7] |
+| 作業 | AI を使っている人の割合[^8] |
 | --- | --- |
 | 慣れた分野でのコード生成 | <meter value="69.3" max="100"></meter> 69.3% |
 | デバッグ・リファクタリング | <meter value="63.8" max="100"></meter> 63.8% |
@@ -67,21 +67,21 @@ AI 駆動開発では、この仕様書や設計書も AI エージェントが�
 
 <div class="supplement" markdown>
 
-Stack Overflow の2026年の開発者調査では、仕事で AI を使っている回答者の半数がドキュメントやコメントの作成に、3割弱がチケットや要件、計画の作成に、すでに AI を使っていると答えた[^7]。
+Stack Overflow の2026年の開発者調査では、仕事で AI を使っている回答者の半数がドキュメントやコメントの作成に、3割弱がチケットや要件、計画の作成に、すでに AI を使っていると答えた[^8]。
 
 </div>
 
-実装の前に仕様書や設計書を作成し、それをもとに AI エージェントが実装する進め方を「仕様駆動開発」と呼ぶ[^8]。仕様駆動開発の仕様書や設計書は、Markdown で書くのが一般的で、その数は2026年に急増している。
+実装の前に仕様書や設計書を作成し、それをもとに AI エージェントが実装する進め方を「仕様駆動開発」と呼ぶ[^9]。仕様駆動開発の仕様書や設計書は、Markdown で書くのが一般的で、その数は2026年に急増している。
 
 <div class="supplement" markdown>
 
-GitHub の公開リポジトリを対象にした研究では、Markdown で書かれた仕様書ファイル約47万件のうち、**92%**が2026年1月から7月までに追加されたものだった[^8]。
+GitHub の公開リポジトリを対象にした研究では、Markdown で書かれた仕様書ファイル約47万件のうち、**92%**が2026年1月から7月までに追加されたものだった[^9]。
 
 </div>
 
 ## 1.4 実例
 
-AWS の開発ツール「Kiro」と、GitHub が公開している仕様駆動開発用のツール「GitHub Spec Kit」は、実装に入る前に、次の Markdown ファイルを作成する[^9][^10]。
+AWS の開発ツール「Kiro」と、GitHub が公開している仕様駆動開発用のツール「GitHub Spec Kit」は、実装に入る前に、次の Markdown ファイルを作成する[^10][^11]。
 
 | 内容 | Kiro | GitHub Spec Kit |
 | --- | --- | --- |
@@ -91,7 +91,7 @@ AWS の開発ツール「Kiro」と、GitHub が公開している仕様駆動�
 
 <div class="supplement" markdown>
 
-GitHub Spec Kit は、2026年12月時点で、スターの数が15万を超えている[^10]。
+GitHub Spec Kit は、2026年12月時点で、スターの数が15万を超えている[^11]。
 
 </div>
 
@@ -107,7 +107,8 @@ GitHub Spec Kit は、2026年12月時点で、スターの数が15万を超え�
 [^4]: [Context windows（Claude Platform Docs）](https://platform.claude.com/docs/en/build-with-claude/context-windows) ／ [Machine Learning Glossary の「parameter」（Google for Developers）](https://developers.google.com/machine-learning/glossary#parameter)
 [^5]: 松本淳太郎、サカモト『[プロフェッショナルAI駆動開発](https://gihyo.jp/book/2026/978-4-297-15788-3)』技術評論社、2026年8月（3.2「コンテキストの7要素」）
 [^6]: [AGENTS.md](https://agents.md/) ／ [Specification（Agent Skills）](https://agentskills.io/specification)
-[^7]: [AI data 2026（Stack Overflow Developer Survey）](https://survey.stackoverflow.co/2026/ai/data)。本文の表は、AI をどの作業に使っているかを聞いた設問の結果から、主な作業を抜粋したもの。この設問には、仕事で AI を使っている回答者のうち約12,500人が回答した。Stack Overflow はプログラミングの Q&A サイトで、利用者を対象に毎年調査している。2026年は169か国の 30,903人が回答し、75%はコードを書くことを主な仕事にしている。組み込みの開発者は3%である（[Methodology 2026](https://survey.stackoverflow.co/2026/methodology)、[Work data 2026](https://survey.stackoverflow.co/2026/work/data)）
-[^8]: [Spec-Driven Development as Prescribed and as Practiced（arXiv）](https://arxiv.org/abs/2608.25202)。73,030 件のリポジトリから、470,795 件の仕様書ファイルが見つかった
-[^9]: [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [進化し続ける Kiro の仕様駆動開発を一度立ち止まって整理する（AWS builders.flash）](https://aws.amazon.com/jp/builders-flash/202606/organize-kiro-sdd-evolution/)
-[^10]: [GitHub Spec Kit](https://github.com/github/spec-kit) ／ [Quickstart（GitHub Spec Kit）](https://github.github.com/spec-kit/quickstart.html)
+[^7]: [Tools（Model Context Protocol Specification）](https://modelcontextprotocol.io/specification/2025-06-18/server/tools)。AI エージェントが外部のシステムとやり取りするための規格。取得した結果は、テキストまたは JSON で返る
+[^8]: [AI data 2026（Stack Overflow Developer Survey）](https://survey.stackoverflow.co/2026/ai/data)。本文の表は、AI をどの作業に使っているかを聞いた設問の結果から、主な作業を抜粋したもの。この設問には、仕事で AI を使っている回答者のうち約12,500人が回答した。Stack Overflow はプログラミングの Q&A サイトで、利用者を対象に毎年調査している。2026年は169か国の 30,903人が回答し、75%はコードを書くことを主な仕事にしている。組み込みの開発者は3%である（[Methodology 2026](https://survey.stackoverflow.co/2026/methodology)、[Work data 2026](https://survey.stackoverflow.co/2026/work/data)）
+[^9]: [Spec-Driven Development as Prescribed and as Practiced（arXiv）](https://arxiv.org/abs/2608.25202)。73,030 件のリポジトリから、470,795 件の仕様書ファイルが見つかった
+[^10]: [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [進化し続ける Kiro の仕様駆動開発を一度立ち止まって整理する（AWS builders.flash）](https://aws.amazon.com/jp/builders-flash/202606/organize-kiro-sdd-evolution/)
+[^11]: [GitHub Spec Kit](https://github.com/github/spec-kit) ／ [Quickstart（GitHub Spec Kit）](https://github.github.com/spec-kit/quickstart.html)
