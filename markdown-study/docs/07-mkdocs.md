@@ -56,8 +56,8 @@ theme:
   name: material               # テーマ（見た目）
   language: ja
 markdown_extensions:
-  - attr_list                  # 画像の大きさの指定（6.4）
-  - pymdownx.superfences:      # Mermaid の表示（5章）
+  - attr_list                  # 画像の大きさの指定（5.4）
+  - pymdownx.superfences:      # Mermaid の表示（6章）
       custom_fences:
         - name: mermaid
           class: mermaid
