@@ -38,11 +38,11 @@ AI を使う範囲は、コーディングだけでなく、ドキュメント�
 
 !!! note "調査の概要"
 
-    Stack Overflow は、プログラミングの Q&A サイトである。この調査は、利用者を対象に毎年行っている。2026年は、6月から8月に169か国の 30,903人が回答した。回答者の76%は、コードを書くことを主な仕事にしている。職種はフルスタックとバックエンドが多く、組み込みは3%である[^7]。
+    Stack Overflow は、プログラミングの Q&A サイトである。この調査は、利用者を対象に毎年行っている。2026年は、6月から8月に169か国の 30,903人が回答した。回答者の75%は、コードを書くことを主な仕事にしている。職種はフルスタックとバックエンドが多く、組み込みは3%である[^7]。
 
 要件定義からテストまでの全工程を、AI エージェントで進める取り組みも始まっている。
 
-- AWS は、AI 駆動開発の進め方を「AI-DLC」として公開している。開発の開始から運用までを5つのフェーズに分け、AI が各フェーズの作業を進め、人が承認してから次に進む[^1]
+- AWS は、AI 駆動開発の進め方を「AI-DLC」として公開している。開発の開始から運用までを5つのフェーズに分け、AI が作業を進め、節目ごとに人が承認してから次に進む[^1]
 - SCSK は2026年11月に、要件定義から設計、実装、テストまでの全工程を AI エージェントで支援する「AI 駆動開発ワークフロー」の導入を発表した。AI エージェントが前工程の成果物を後工程に引き継ぎ、工程をまたいで作業を進める。2026年度末までに、エンジニア4,000名を対象に教育を実施する[^2]
 
 ## 1.3 コンテキストエンジニアリング
@@ -105,12 +105,12 @@ GitHub が公開している仕様駆動開発用のツール「GitHub Spec Kit�
 
 [^1]: [AI-DLC Workflows（awslabs、2026年11月時点の 2.11 版）](https://github.com/awslabs/aidlc-workflows) ／ [AI 駆動開発ライフサイクル：ソフトウェアエンジニアリングの再構築（AWS ブログ、2025年8月。公開当初の説明で、フェーズは3つ）](https://aws.amazon.com/jp/blogs/news/ai-driven-development-life-cycle/)
 [^2]: [システム開発・保守の全工程をカバーする「AI駆動開発ワークフロー」の導入開始（SCSK、2026年11月30日）](https://www.scsk.jp/news/2026/press/product/20261130.html) ／ [発表資料（PDF）](https://www.scsk.jp/news/2026/pdf/20261130.pdf)
-[^3]: [GitHub Universe 2026: Evolving every layer of the stack（The GitHub Blog）](https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack/)
-[^4]: [Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents（The GitHub Blog）](https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/)
-[^5]: [Nearly half of surveyed engineers and leaders say the AI agents that write their code also review it（VentureBeat、2026年11月24日。調査の対象は米国と欧州）](https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it)
+[^3]: [GitHub Universe 2026: Evolving every layer of the stack（The GitHub Blog）](https://blog.github.com/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack/)
+[^4]: [Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents（The GitHub Blog）](https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/)
+[^5]: [The AI Code Review Report 2026（LeadDev、2026年11月20日。回答者の所在地は欧州54%、北米36%、その他10%）](https://leaddev.com/the-ai-code-review-report-2026) ／ [Nearly half of surveyed engineers and leaders say the AI agents that write their code also review it（VentureBeat、2026年11月24日）](https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it)
 [^6]: [AI data 2026（Stack Overflow Developer Survey）](https://survey.stackoverflow.co/2026/ai/data)
 [^7]: [Methodology 2026](https://survey.stackoverflow.co/2026/methodology) ／ [Work data 2026（Stack Overflow Developer Survey）](https://survey.stackoverflow.co/2026/work/data)
-[^8]: [Set up a context engineering flow in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/copilot/guides/context-engineering-guide)
+[^8]: [Set up a context engineering flow in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/guides/context-engineering-guide)
 [^9]: [Context windows（Claude Platform Docs）](https://platform.claude.com/docs/en/build-with-claude/context-windows)
 [^10]: 松本淳太郎、サカモト『[プロフェッショナルAI駆動開発](https://gihyo.jp/book/2026/978-4-297-15788-3)』技術評論社、2026年8月（3.2「コンテキストの7要素」）
 [^11]: [AGENTS.md](https://agents.md/) ／ [Specification（Agent Skills）](https://agentskills.io/specification)
