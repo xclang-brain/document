@@ -8,8 +8,7 @@
 
   <!-- AI に渡す情報 -->
   <rect x="10" y="76" width="142" height="96" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="81" y="118" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2733">AI に渡す情報</text>
-  <text x="81" y="146" text-anchor="middle" font-size="15" fill="#4a5766">選び、整理する</text>
+  <text x="81" y="130" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2733">AI に渡す情報</text>
 
   <!-- LLM -->
   <rect x="190" y="14" width="384" height="302" rx="10" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
