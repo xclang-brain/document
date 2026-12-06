@@ -52,6 +52,6 @@ nav:
   - 2. Markdown とは: 02-markdown.md
   - 3. Markdown のメリット・デメリット: 03-merits-demerits.md
   - 4. 編集・閲覧方法: 04-editing-viewing.md
-  - 5. Markdown と Mermaid: 05-mermaid.md
-  - 6. Markdown と画像: 06-images.md
+  - 5. Markdown と画像: 05-images.md
+  - 6. Markdown と Mermaid: 06-mermaid.md
   - 7. Markdown の HTML 化: 07-mkdocs.md
