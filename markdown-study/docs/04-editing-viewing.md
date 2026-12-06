@@ -78,7 +78,6 @@ Obsidian は、Markdown のファイルを編集・閲覧するためのアプ�
 ### 閲覧
 
 - GitHub 上で Markdown のファイルを開くと、レンダリングして表示される。元のテキストの表示にも切り替えられる[^7]
-- 見出しから目次が自動生成される[^8]
 
 ![GitHub の画面。Markdown のファイルが、見出しや表をレンダリングした状態で表示されている](img/github-rendered.png)
 
@@ -90,9 +89,9 @@ Obsidian は、Markdown のファイルを編集・閲覧するためのアプ�
 
 ## 4.4 SharePoint、OneDrive
 
-- Microsoft 365 の SharePoint や OneDrive でも、Markdown のファイルをブラウザ上でレンダリングして表示できる[^9]
-- 表、リンク、コードブロックにも対応している[^9]
-- 閲覧画面のまま、編集もできる[^9]
+- Microsoft 365 の SharePoint や OneDrive でも、Markdown のファイルをブラウザ上でレンダリングして表示できる[^8]
+- 表、リンク、コードブロックにも対応している[^8]
+- 閲覧画面のまま、編集もできる[^8]
 
 [^1]: [Markdown and Visual Studio Code](https://code.visualstudio.com/docs/languages/markdown)
 [^2]: [License overview（Obsidian）](https://obsidian.md/license)
@@ -101,5 +100,4 @@ Obsidian は、Markdown のファイルを編集・閲覧するためのアプ�
 [^5]: [Obsidian 1.14 Desktop（Obsidian Changelog、2026年10月5日）](https://obsidian.md/changelog/2026-10-05-desktop-v1.14.4/) ／ [Manage notes（Obsidian Help）](https://obsidian.md/help/manage-notes)
 [^6]: [Views and editing mode（Obsidian Help）](https://obsidian.md/help/edit-and-read)
 [^7]: [非コード ファイルの操作（GitHub Docs）](https://docs.github.com/ja/repositories/working-with-files/using-files/working-with-non-code-files)
-[^8]: [リポジトリの README ファイルについて（GitHub Docs）](https://docs.github.com/ja/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
-[^9]: [Introducing Markdown support in SharePoint and OneDrive（Microsoft Tech Community）](https://techcommunity.microsoft.com/blog/onedriveblog/introducing-markdown-support-in-sharepoint-and-onedrive/4512174)
+[^8]: [Introducing Markdown support in SharePoint and OneDrive（Microsoft Tech Community）](https://techcommunity.microsoft.com/blog/onedriveblog/introducing-markdown-support-in-sharepoint-and-onedrive/4512174)
