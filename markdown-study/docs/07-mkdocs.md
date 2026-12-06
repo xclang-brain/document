@@ -96,9 +96,10 @@ Python がインストールされた PC で、次のコマンドを実行する
 
 GitHub Pages は、GitHub のリポジトリから Web サイトを公開する機能である。処理を自動実行する GitHub Actions と組み合わせると、ビルドから公開までを自動化できる[^7]。
 
-1. Markdown のファイルを編集し、プルリクエストを出す
-2. レビューを受けて、マージする
-3. GitHub Actions が自動でビルドし、GitHub Pages に公開する
+<picture>
+  <source media="(max-width: 600px)" srcset="img/publish-flow-narrow.png 2x">
+  <img src="img/publish-flow.png" alt="Markdown を編集し、プルリクエストでレビューを受けてマージすると、GitHub Actions によるビルドと GitHub Pages への公開が自動で行われる">
+</picture>
 
 ## おわりに
 
