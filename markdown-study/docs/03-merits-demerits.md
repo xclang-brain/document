@@ -24,20 +24,18 @@ AI に渡すコンテキストの形式として Word、Excel、テキストフ�
 
 <div class="rows-focus marks" markdown>
 
-| 形式 | 変換なしで<wbr>読み取れる | 構造を表す<wbr>記法がある | トークン効率<wbr>が高い |
+| 形式 | 変換不要 | 構造表現 | トークン効率 |
 | --- | :---: | :---: | :---: |
-| Word、Excel | <span class="no">×</span> | <span class="no">—</span> | <span class="no">—</span> |
+| Word、Excel | <span class="no">×</span> | ○ | <span class="no">×</span> |
 | テキストファイル | ○ | <span class="no">×</span> | ○ |
 | HTML | ○ | ○ | <span class="no">×</span> |
 | **Markdown** | ○ | ○ | ○ |
 
-—：変換後の形式による
-
 </div>
 
-- **変換なしで読み取れる**：Word や Excel と違い、AI が読み取る前の変換が要らない。変換では、図やグラフが欠落することがある[^4]
-- **構造を表す記法がある**：テキストファイルと違い、見出しや箇条書きの記号で、文書の区切りと階層を AI に伝えられる[^5]
-- **トークン効率が高い**：HTML と違い、タグが要らないので、同じ内容を少ないトークン数で渡せる。トークンは、コンテキストウィンドウの上限（1.2）を数える単位である
+- **変換不要**：Word や Excel と違い、AI が読み取る前の変換が要らない。変換では、図やグラフが欠落することがある[^4]
+- **構造表現**：テキストファイルと違い、見出しや箇条書きの記号で、文書の区切りと階層を AI に伝えられる[^5]
+- **トークン効率**：HTML や Word、Excel と違い、タグが要らないので、同じ内容を少ないトークン数で渡せる[^6]。トークンは、コンテキストウィンドウの上限（1.2）を数える単位である
 
 <div class="bars" markdown>
 
@@ -50,11 +48,11 @@ AI に渡すコンテキストの形式として Word、Excel、テキストフ�
 
 <div class="supplement" markdown>
 
-トークン数は、ある Web ページを、HTML のままの場合と Markdown に変換した場合とで比べた例[^6]。
+トークン数は、ある Web ページを、HTML のままの場合と Markdown に変換した場合とで比べた例[^7]。
 
 </div>
 
-AI エージェントが人に渡す文書も、Markdown が主流である[^7]。Markdown はテキスト形式なので、差分表示で、AI が書き換えた箇所を行単位で確認できる。
+AI エージェントが人に渡す文書も、Markdown が主流である[^8]。Markdown はテキスト形式なので、差分表示で、AI が書き換えた箇所を行単位で確認できる。
 
 ## 3.2 デメリット
 
@@ -90,5 +88,6 @@ AI エージェントが人に渡す文書も、Markdown が主流である[^7]�
 [^3]: [MarkItDown（Microsoft）の README「Why Markdown?」](https://github.com/microsoft/markitdown)
 [^4]: [File inputs（OpenAI API Docs）](https://developers.openai.com/api/docs/guides/file-inputs)
 [^5]: [Using custom instructions to unlock the power of Copilot code review（GitHub Docs）](https://docs.github.com/en/copilot/tutorials/customize-code-review)
-[^6]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
-[^7]: [Using Claude Code: The unreasonable effectiveness of HTML（claude.dev Blog）](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/)。Claude Code の開発チームのメンバーによる2026年5月の記事。Markdown で出力する例：[Plan work with agents in VS Code（VS Code Docs）](https://code.visualstudio.com/docs/agents/run/planning) ／ [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [Spec-Driven Development Quickstart（GitHub Spec Kit）](https://github.github.com/spec-kit/quickstart.html)
+[^6]: Word や Excel のファイルの中身は XML である（[Open XML SDK for Office について（Microsoft Learn）](https://learn.microsoft.com/ja-jp/office/open-xml/about-the-open-xml-sdk)）。4章の画面に使った UART 通信仕様で数えると、文書全体は Markdown で 113 トークン、Word の XML で 1,576 トークン。表の部分は Markdown で 44 トークン、Excel の XML で 411 トークン。pandoc と openpyxl で変換し、OpenAI のトークナイザー（o200k_base）で数えた
+[^7]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
+[^8]: [Using Claude Code: The unreasonable effectiveness of HTML（claude.dev Blog）](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/)。Claude Code の開発チームのメンバーによる2026年5月の記事。Markdown で出力する例：[Plan work with agents in VS Code（VS Code Docs）](https://code.visualstudio.com/docs/agents/run/planning) ／ [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [Spec-Driven Development Quickstart（GitHub Spec Kit）](https://github.github.com/spec-kit/quickstart.html)
