@@ -42,8 +42,10 @@ markdown-study/
     ├── …
     ├── img/
     │   └── uart-frame.png
-    └── stylesheets/
-        └── extra.css     # デザインの指定（7.5）
+    ├── stylesheets/
+    │   └── extra.css     # デザインの指定（7.5）
+    └── javascripts/
+        └── extra.js      # 操作性の指定（7.5）
 ```
 
 ## 7.4 mkdocs.yml
@@ -73,10 +75,10 @@ nav:                           # 左側に出る目次
 extra_css:
   - stylesheets/extra.css      # デザイン（色、表、枠など）
 extra_javascript:
-  - javascripts/extra.js       # 操作性（画面の動きなど）
+  - javascripts/extra.js       # 操作性（画像の拡大など）
 ```
 
-この資料は、表の色分けや補足の枠を CSS で指定している。
+この資料は、表の色分けや補足の枠を CSS で、画像をクリックしたときの拡大表示を JavaScript で指定している。
 
 ## 7.6 コマンド
 
