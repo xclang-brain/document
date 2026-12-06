@@ -54,7 +54,7 @@ GitHub Copilot のチャットに言葉で指示して、Markdown の文書を�
 
 ## 4.2 Obsidian
 
-Obsidian は、Markdown のファイルを編集・閲覧するためのアプリである。業務でも無料で使える[^2]。
+Obsidian は、Markdown のファイルを編集・閲覧するためのアプリである。業務でも無料で使える[^2]。インストーラーは、公式サイトの [Download](https://obsidian.md/download) のページから入手する。
 
 使い始めるときは、起動画面の「保管庫としてフォルダを開く」で、Markdown のファイルを置いたフォルダを選ぶ[^3]。
 
