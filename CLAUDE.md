@@ -168,7 +168,7 @@
 - 補足の枠は `<div class="supplement" markdown>` で囲む（`docs/stylesheets/extra.css` の16）。依頼者が補足と判断したもの：1.3 の Stack Overflow の調査結果を説明する文、1.4 の GitHub Spec Kit のスターの数。1.3 の表は本筋で、枠に入れない（依頼者の指定）
 - 1.2 の図の「学習した知識（パラメータ）」は依頼者の指定
 - 4章は、編集と閲覧を1つの章にまとめ、ツールごと（VS Code、Obsidian、GitHub、SharePoint・OneDrive）に節を分ける（依頼者の指定。編集と閲覧で章を分けると、同じことを2回書くことになる）。伝えること：編集は、人が直接編集する方法（テキストとプレビューを並べる、プレビューの表示のまま編集する）と、AI に指示する方法の2つ。閲覧は、プレビューで読む
-- 4.1 の VS Code の画面は、ブラウザ版の VS Code（vscode.dev）で撮影したもの。4.3 には、プルリクエストで Markdown の差分をレンダリングした表示で確認する説明と画面を入れる（依頼者の指定）。4.3 の GitHub の画面は、このリポジトリの `markdown-study/img-src/uart-spec.md` を GitHub で開いて撮影したもの。画面に映す文書は、どの画像も同じ UART 通信仕様にし、プロンプトは映っている文書への依頼にする（依頼者の指定）
+- 4.1 と 6.3 の VS Code の画面は、ブラウザ版の VS Code（vscode.dev）で撮影したもの。フォルダが要る操作（6.3 の画像の貼り付け）は、ブラウザ内の保存領域をフォルダとして開いて撮る。一度できなかった撮影は、別の方法を試してから「できない」と言う。4.3 には、プルリクエストで Markdown の差分をレンダリングした表示で確認する説明と画面を入れる（依頼者の指定）。4.3 の GitHub の画面は、このリポジトリの `markdown-study/img-src/uart-spec.md` を GitHub で開いて撮影したもの。画面に映す文書は、どの画像も同じ UART 通信仕様にし、プロンプトは映っている文書への依頼にする（依頼者の指定）
 - この資料自身で JavaScript の動きを見せる（依頼者の指定）。`docs/javascripts/extra.js` で、画像をクリックすると拡大表示する。7.5 に、この資料が CSS と JavaScript を使っていることを書く
 - 7.1 の図は、1.2 と同じ方式の画像にする。左から AI、Markdown、HTML、人の順に並べ、AI に渡すのは Markdown、人が読むのは HTML という関係を示す（依頼者の指定）。元データは `img-src/md-html.svg` と `md-html-narrow.svg`
 - 1.2 の画像の元データは `markdown-study/img-src/` の `context-window.svg`（横長）と `context-window-narrow.svg`（狭い画面用の縦長）。`img-src/render.js` で、サイトと同じフォントの PNG を `docs/img/` に書き出す。内容を変えるときは、両方の SVG と `<img>` の alt を直す。`<picture>` のパスは `--strict` で検証されないので、スクリーンショットで表示を確かめる
