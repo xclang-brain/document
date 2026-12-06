@@ -25,7 +25,7 @@
 
 ## 5.4 SharePoint、OneDrive
 
-- Microsoft 365 の SharePoint や OneDrive でも、Markdown のファイルをブラウザ上でレンダリングして表示できる。2026年4月に、表示と編集の画面が新しくなった[^5]
+- Microsoft 365 の SharePoint や OneDrive でも、Markdown のファイルをブラウザ上でレンダリングして表示できる。2026年4月に、表示の画面が新しくなった[^5]
 - 表、リンク、コードブロックにも対応している[^5]
 
 [^1]: [Markdown and Visual Studio Code](https://code.visualstudio.com/docs/languages/markdown)
