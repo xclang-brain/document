@@ -83,11 +83,11 @@ GitHub の公開リポジトリを対象にした研究では、Markdown で書�
 
 AWS の開発ツール「Kiro」と、GitHub が公開している仕様駆動開発用のツール「GitHub Spec Kit」は、実装に入る前に、次の Markdown ファイルを作成する[^9][^10]。
 
-| 役割 | Kiro | GitHub Spec Kit |
+| 内容 | Kiro | GitHub Spec Kit |
 | --- | --- | --- |
-| 何を作るか | `requirements.md` | `spec.md` |
-| どう作るか | `design.md` | `plan.md` |
-| どの順序で作るか | `tasks.md` | `tasks.md` |
+| 要件 | `requirements.md` | `spec.md` |
+| 設計 | `design.md` | `plan.md` |
+| 実装タスク | `tasks.md` | `tasks.md` |
 
 <div class="supplement" markdown>
 
