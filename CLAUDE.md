@@ -168,7 +168,7 @@
 - 補足の枠は `<div class="supplement" markdown>` で囲む（`docs/stylesheets/extra.css` の16）。依頼者が補足と判断したもの：1.3 の Stack Overflow の調査結果を説明する文、1.4 の GitHub Spec Kit のスターの数。1.3 の表は本筋で、枠に入れない（依頼者の指定）
 - 1.2 の図の「学習した知識（パラメータ）」は依頼者の指定
 - 4章は、編集と閲覧を1つの章にまとめ、ツールごと（VS Code、Obsidian、GitHub、SharePoint・OneDrive）に節を分ける（依頼者の指定。編集と閲覧で章を分けると、同じことを2回書くことになる）。伝えること：編集は、人が直接編集する方法（テキストとプレビューを並べる、プレビューの表示のまま編集する）と、AI に指示する方法の2つ。閲覧は、プレビューで読む
-- 4.1 の VS Code の画面は、ブラウザ版の VS Code（vscode.dev）で撮影したもの。4.3 の GitHub の画面は、このリポジトリの `markdown-study/img-src/uart-spec.md` を GitHub で開いて撮影したもの。画面に映す文書は、どの画像も同じ UART 通信仕様にし、プロンプトは映っている文書への依頼にする（依頼者の指定）
+- 4.1 の VS Code の画面は、ブラウザ版の VS Code（vscode.dev）で撮影したもの。4.3 には、プルリクエストで Markdown の差分をレンダリングした表示で確認する説明と画面を入れる（依頼者の指定）。4.3 の GitHub の画面は、このリポジトリの `markdown-study/img-src/uart-spec.md` を GitHub で開いて撮影したもの。画面に映す文書は、どの画像も同じ UART 通信仕様にし、プロンプトは映っている文書への依頼にする（依頼者の指定）
 - 1.2 の画像の元データは `markdown-study/img-src/` の `context-window.svg`（横長）と `context-window-narrow.svg`（狭い画面用の縦長）。`img-src/render.js` で、サイトと同じフォントの PNG を `docs/img/` に書き出す。内容を変えるときは、両方の SVG と `<img>` の alt を直す。`<picture>` のパスは `--strict` で検証されないので、スクリーンショットで表示を確かめる
 - 依頼者がよいと言った内容、残すように言った内容：2章、4章の内容（章をまとめる前の、編集方法と閲覧方法の文）、5.1 と 5.2 の説明、6章、1.1 の表の「AI の役割」の行、1.3 の表の6行と調査の属性（Stack Overflow がどういう調査か）、1.4 の Kiro と GitHub Spec Kit の記述、3.1 のトークン数の比較。消さない
 
