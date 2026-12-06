@@ -13,7 +13,7 @@ flowchart LR
 
 - 開発ツールの公式ドキュメントには、人向けの HTML のページとは別に、同じ内容の Markdown を提供しているものがある。VS Code や Claude Code のドキュメントは、URL の末尾に `.md` を付けると Markdown で取得できる[^1]
 - Cloudflare は、同じ Web ページを、人には HTML で、AI には Markdown で返す機能を2026年2月に公開した[^2]
-- Claude Code の開発チームは2026年5月に、人が読む出力には、Markdown より読みやすい HTML を使うことが増えていると紹介した[^3]
+- Claude Code の開発チームのメンバーは2026年5月に、チームでは、人が読む出力に Markdown より読みやすい HTML を使うことが増えていると紹介した[^3]
 
 ## 8.2 MkDocs
 
@@ -73,7 +73,7 @@ Python がインストールされた PC で、次のコマンドを実行する
 
 `site/` フォルダの中身を Web サーバーに置けば、サイトとして公開できる[^5]。
 
-公開先としてよく使われるのが GitHub Pages である。GitHub Pages は、GitHub のリポジトリから Web サイトを公開する機能である。処理を自動実行する GitHub Actions と組み合わせると、ビルドから公開までを自動化できる[^6]。
+公開先の1つが GitHub Pages である。GitHub Pages は、GitHub のリポジトリから Web サイトを公開する機能である。処理を自動実行する GitHub Actions と組み合わせると、ビルドから公開までを自動化できる[^6]。
 
 1. Markdown のファイルを編集し、プルリクエストを出す
 2. レビューを受けて、マージする

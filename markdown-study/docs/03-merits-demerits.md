@@ -36,7 +36,7 @@ Markdown はテキスト形式で、AI エージェントが変換なしで読�
 
 - OpenAI は、プロンプトの区切りと階層を示す書き方として、Markdown の見出しとリストを挙げている[^4]
 - GitHub は、GitHub Copilot のコードレビューに渡す指示を、話題ごとに見出しで分けて箇条書きで書くと効果があると説明している[^5]
-- 主要な LLM は、指示がなくても Markdown で応答することが多い。Microsoft はこのことから、LLM が大量の Markdown の文章で学習し、Markdown をよく理解しているとみている[^6]
+- Microsoft は、主要な LLM が、指示がなくても Markdown で応答することが多いと指摘している。このことから、LLM が大量の Markdown の文章で学習し、Markdown をよく理解しているとみている[^6]
 
 ### HTML との違い
 
@@ -55,7 +55,7 @@ HTML は、テキスト形式で文書の構造も表せるが、タグの記述
 
 ### AI が作成する文書
 
-AI エージェントが人に渡す文書も、Markdown が主流である。Claude Code の開発チームは2026年5月に、「Markdown は、エージェントが人とやり取りするファイル形式の主流になった」と述べている[^8]。GitHub Copilot の実装計画や、Kiro や GitHub Spec Kit の仕様書・設計書も、Markdown のファイルである[^9]。
+AI エージェントが人に渡す文書も、Markdown が主流である。Claude Code の開発チームのメンバーは2026年5月に、「Markdown は、エージェントが人とやり取りするファイル形式の主流になった」と述べている[^8]。GitHub Copilot の実装計画や、Kiro や GitHub Spec Kit の仕様書・設計書も、Markdown のファイルである[^9]。
 
 Markdown はテキスト形式なので、差分表示で、AI が書き換えた箇所を行単位で確認できる。
 
@@ -63,7 +63,7 @@ Markdown はテキスト形式なので、差分表示で、AI が書き換え�
 
 | デメリット | 説明 |
 | --- | --- |
-| 複雑な表が書きにくい | Markdown の表ではセルを結合できない。セルの結合や、セル内での改行・箇条書きには HTML を書く必要がある |
+| 複雑な表が書きにくい | GitHub や VS Code で使える表の記法では、セルを結合できない。セルの結合や、セル内での改行・箇条書きには HTML を書く必要がある |
 | 細かいレイアウトを指定できない | 文字色、改ページ、段組みなどを指定する記法がない |
 | 計算機能がない | Excel のような数式は使えない。グラフは Mermaid（6章）で書くか、Excel などで作成して画像（7章）として入れる |
 | 記法を覚える必要がある | ただし、基本の記法（2.1）は数が少なく、プレビュー（4章）で表示を確認しながら書ける |
@@ -98,4 +98,4 @@ Markdown はテキスト形式なので、差分表示で、AI が書き換え�
 [^6]: [MarkItDown（Microsoft）の README「Why Markdown?」](https://github.com/microsoft/markitdown)
 [^7]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
 [^8]: [Using Claude Code: The unreasonable effectiveness of HTML（claude.dev Blog）](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/)
-[^9]: [Plan work with agents in VS Code（VS Code Docs）](https://code.visualstudio.com/docs/copilot/agents/planning) ／ [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [Quick Start Guide（GitHub Spec Kit）](https://github.github.com/spec-kit/quickstart.html)
+[^9]: [Plan work with agents in VS Code（VS Code Docs）](https://code.visualstudio.com/docs/agents/run/planning) ／ [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [Spec-Driven Development Quickstart（GitHub Spec Kit）](https://github.github.com/spec-kit/quickstart.html)
