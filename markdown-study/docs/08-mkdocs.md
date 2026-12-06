@@ -25,8 +25,6 @@ flowchart LR
 
 ## 8.3 フォルダ構成
 
-フォルダ構成の例を示す。
-
 ```text
 markdown-study/
 ├── mkdocs.yml            # 設定（サイト名、テーマ、目次）
@@ -39,8 +37,6 @@ markdown-study/
 ```
 
 ## 8.4 mkdocs.yml
-
-`mkdocs.yml` の主な設定を示す。
 
 ```yaml
 site_name: Markdown 勉強会     # サイト名
@@ -73,7 +69,7 @@ Python がインストールされた PC で、次のコマンドを実行する
 
 `site/` フォルダの中身を Web サーバーに置けば、サイトとして公開できる[^5]。
 
-公開先の1つが GitHub Pages である。GitHub Pages は、GitHub のリポジトリから Web サイトを公開する機能である。処理を自動実行する GitHub Actions と組み合わせると、ビルドから公開までを自動化できる[^6]。
+GitHub Pages は、GitHub のリポジトリから Web サイトを公開する機能である。処理を自動実行する GitHub Actions と組み合わせると、ビルドから公開までを自動化できる[^6]。
 
 1. Markdown のファイルを編集し、プルリクエストを出す
 2. レビューを受けて、マージする
