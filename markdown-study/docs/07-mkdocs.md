@@ -124,7 +124,7 @@ GitHub Pages は、GitHub のリポジトリから Web サイトを公開する�
 [^1]: [Markdown and Visual Studio Code（Markdown 版）](https://code.visualstudio.com/docs/languages/markdown.md) ／ [概要（Claude Code Docs、Markdown 版）](https://code.claude.com/docs/ja/overview.md)
 [^2]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
 [^3]: [Using Claude Code: The unreasonable effectiveness of HTML（claude.dev Blog）](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/)
-[^4]: [Effective context engineering for AI agents（Anthropic）](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)。2025年9月の記事
+[^4]: [Effective context engineering for AI agents（Anthropic）](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)。2025年9月の記事
 [^5]: [Skill authoring best practices（Claude Docs）](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)
 [^6]: [MkDocs](https://www.mkdocs.org/)
 [^7]: [Configuration（MkDocs）](https://www.mkdocs.org/user-guide/configuration/#extra_css)
