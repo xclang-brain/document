@@ -22,16 +22,32 @@ Markdown を正本とし、AI には Markdown のまま渡し、人には HTML �
 
 </div>
 
-## 7.2 MkDocs
+## 7.2 ファイルの分割
+
+Markdown は機能ごとにファイルを分割し、AI には必要なファイルだけを読ませ、人には1つの Web サイトにまとめて見せる。
+
+| 読み手 | 読み方 | 理由 |
+| --- | --- | --- |
+| AI | 目次やファイル名を手がかりに、必要なファイルだけを読み込む | 関係のない内容まで読み込むと、トークンが増え、AI が情報を正確に扱えなくなる |
+| 人 | 1つの Web サイトとして、目次と検索でたどる | ファイルが多いと、ファイルのままでは読みにくい |
+
+<div class="supplement" markdown>
+
+- Anthropic は、コンテキストウィンドウのトークンが増えるほど、モデルがその中の情報を正確に思い出す能力は下がるとしている。対策として、AI エージェントがファイルのパスを手がかりに、必要なデータを作業中に読み込む方法を挙げている[^4]
+- Anthropic は、Claude に渡すスキルのファイルが大きくなったら分割し、目次にあたるファイルから、必要なファイルだけを読ませることを勧めている[^5]
+
+</div>
+
+## 7.3 MkDocs
 
 この使い分けを実現する手段の1つが MkDocs である。
 
-- MkDocs は、Markdown のファイルを HTML に変換し、Web サイトを生成するツール[^4]
+- MkDocs は、複数の Markdown ファイルを HTML に変換し、目次と検索の付いた1つの Web サイトを生成するツール[^6]
 - 設定は `mkdocs.yml` の1ファイルにまとめる
-- CSS と JavaScript を組み込んで、デザインや操作性を変えられる（7.5）
+- CSS と JavaScript を組み込んで、デザインや操作性を変えられる（7.6）
 - 生成した Web サイトは、Markdown を知らない人でもブラウザだけで読める
 
-## 7.3 フォルダ構成
+## 7.4 フォルダ構成
 
 ```text
 markdown-study/
@@ -43,12 +59,12 @@ markdown-study/
     ├── img/
     │   └── uart-frame.png
     ├── stylesheets/
-    │   └── extra.css     # デザインの指定（7.5）
+    │   └── extra.css     # デザインの指定（7.6）
     └── javascripts/
-        └── extra.js      # 操作性の指定（7.5）
+        └── extra.js      # 操作性の指定（7.6）
 ```
 
-## 7.4 mkdocs.yml
+## 7.5 mkdocs.yml
 
 ```yaml
 site_name: Markdown 勉強会     # サイト名
@@ -67,9 +83,9 @@ nav:                           # 左側に出る目次
   - 1. 最新の AI 動向: 01-ai-trends.md
 ```
 
-## 7.5 CSS と JavaScript
+## 7.6 CSS と JavaScript
 
-`mkdocs.yml` に CSS と JavaScript のファイルを指定すると、生成する HTML に組み込まれる[^5]。正本の Markdown には入らない。
+`mkdocs.yml` に CSS と JavaScript のファイルを指定すると、生成する HTML に組み込まれる[^7]。正本の Markdown には入らない。
 
 ```yaml
 extra_css:
@@ -80,7 +96,7 @@ extra_javascript:
 
 この資料は、表の色分けや補足の枠を CSS で、画像をクリックしたときの拡大表示を JavaScript で指定している。
 
-## 7.6 コマンド
+## 7.7 コマンド
 
 Python がインストールされた PC で、次のコマンドを実行する。
 
@@ -90,11 +106,11 @@ Python がインストールされた PC で、次のコマンドを実行する
 | `mkdocs serve` | 手元の PC でサイトをプレビューする。Markdown のファイルを保存すると表示が自動で更新される |
 | `mkdocs build` | `site/` フォルダに HTML を出力する |
 
-## 7.7 公開
+## 7.8 公開
 
-`site/` フォルダの中身を Web サーバーに置けば、サイトとして公開できる[^6]。
+`site/` フォルダの中身を Web サーバーに置けば、サイトとして公開できる[^8]。
 
-GitHub Pages は、GitHub のリポジトリから Web サイトを公開する機能である。処理を自動実行する GitHub Actions と組み合わせると、ビルドから公開までを自動化できる[^7]。
+GitHub Pages は、GitHub のリポジトリから Web サイトを公開する機能である。処理を自動実行する GitHub Actions と組み合わせると、ビルドから公開までを自動化できる[^9]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/publish-flow-narrow.png 2x">
@@ -108,7 +124,9 @@ GitHub Pages は、GitHub のリポジトリから Web サイトを公開する�
 [^1]: [Markdown and Visual Studio Code（Markdown 版）](https://code.visualstudio.com/docs/languages/markdown.md) ／ [概要（Claude Code Docs、Markdown 版）](https://code.claude.com/docs/ja/overview.md)
 [^2]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
 [^3]: [Using Claude Code: The unreasonable effectiveness of HTML（claude.dev Blog）](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/)
-[^4]: [MkDocs](https://www.mkdocs.org/)
-[^5]: [Configuration（MkDocs）](https://www.mkdocs.org/user-guide/configuration/#extra_css)
-[^6]: [Deploying your docs（MkDocs）](https://www.mkdocs.org/user-guide/deploying-your-docs/)
-[^7]: [Publishing your site（Material for MkDocs）](https://squidfunk.github.io/mkdocs-material/publishing-your-site/)
+[^4]: [Effective context engineering for AI agents（Anthropic）](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)。2025年9月の記事
+[^5]: [Skill authoring best practices（Claude Docs）](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)
+[^6]: [MkDocs](https://www.mkdocs.org/)
+[^7]: [Configuration（MkDocs）](https://www.mkdocs.org/user-guide/configuration/#extra_css)
+[^8]: [Deploying your docs（MkDocs）](https://www.mkdocs.org/user-guide/deploying-your-docs/)
+[^9]: [Publishing your site（Material for MkDocs）](https://squidfunk.github.io/mkdocs-material/publishing-your-site/)

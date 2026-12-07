@@ -21,6 +21,6 @@ hide:
 | [4. 編集・閲覧方法](04-editing-viewing.md) | VS Code、Obsidian、GitHub、SharePoint・OneDrive での編集と閲覧、AI への指示 |
 | [5. Markdown と画像](05-images.md) | 画像の貼り方と置き場所 |
 | [6. Markdown と Mermaid](06-mermaid.md) | テキストで書く図（状態遷移図、シーケンス図）、デザインの変更 |
-| [7. Markdown の HTML 化](07-mkdocs.md) | Markdown と HTML の使い分け、MkDocs でのサイト生成と公開 |
+| [7. Markdown の HTML 化](07-mkdocs.md) | Markdown と HTML の使い分け、ファイルの分割、MkDocs でのサイト生成と公開 |
 
 </div>
