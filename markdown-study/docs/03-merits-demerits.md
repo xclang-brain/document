@@ -52,18 +52,14 @@ AI に渡すコンテキストの形式として Word、Excel、テキストフ�
 
 </div>
 
-AI エージェントが人に渡す文書も、Markdown が主流である[^8]。Markdown はテキスト形式なので、差分表示で、AI が書き換えた箇所を行単位で確認できる。
+Markdown はテキスト形式なので、AI が書き換えた箇所を、差分表示で行単位で確認できる。
 
 ## 3.2 デメリット
 
-| デメリット | 説明 |
-| --- | --- |
-| 複雑な表が書きにくい | GitHub や VS Code で使える表の記法では、セルを結合できない。セルの結合や、セル内での改行・箇条書きには HTML を書く必要がある |
-| 細かいレイアウトを指定できない | 文字色、改ページ、段組みなどを指定する記法がない |
-
-!!! note ""
-
-    これらのデメリットは、7章で説明する HTML 化で補える。
+| デメリット | 説明 | 対処 |
+| --- | --- | --- |
+| 複雑な表が書きにくい | 表の記法に、セルを結合する書き方がない。セルの中に箇条書きを書けない[^8] | 表の部分を HTML で書く |
+| 細かいレイアウトを指定できない | 文字色、改ページ、段組みなどを指定する記法がない | HTML 化し、CSS で指定する（7章） |
 
 ## 3.3 向き・不向き
 
@@ -90,4 +86,4 @@ AI エージェントが人に渡す文書も、Markdown が主流である[^8]�
 [^5]: [Using custom instructions to unlock the power of Copilot code review（GitHub Docs）](https://docs.github.com/en/copilot/tutorials/customize-code-review)
 [^6]: Word や Excel のファイルの中身は XML である（[Open XML SDK for Office について（Microsoft Learn）](https://learn.microsoft.com/ja-jp/office/open-xml/about-the-open-xml-sdk)）。4章の画面に使った UART 通信仕様で数えると、文書全体は Markdown で 113 トークン、Word の XML で 1,576 トークン。表の部分は Markdown で 44 トークン、Excel の XML で 411 トークン。pandoc と openpyxl で変換し、OpenAI のトークナイザー（o200k_base）で数えた
 [^7]: [Introducing Markdown for Agents（Cloudflare Blog）](https://blog.cloudflare.com/markdown-for-agents/)
-[^8]: [Using Claude Code: The unreasonable effectiveness of HTML（claude.dev Blog）](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/)。Claude Code の開発チームのメンバーによる2026年5月の記事。Markdown で出力する例：[Plan work with agents in VS Code（VS Code Docs）](https://code.visualstudio.com/docs/agents/run/planning) ／ [Specs（Kiro Docs）](https://kiro.dev/docs/specs/) ／ [Spec-Driven Development Quickstart（GitHub Spec Kit）](https://github.github.com/spec-kit/quickstart.html)
+[^8]: [GitHub Flavored Markdown Spec の「Tables (extension)」](https://github.github.com/gfm/#tables-extension-)
