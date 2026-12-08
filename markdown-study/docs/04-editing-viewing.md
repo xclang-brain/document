@@ -1,14 +1,10 @@
 # 4. 編集・閲覧方法
 
-編集には、人が直接編集する方法と、AI に指示して編集させる方法がある。閲覧は、プレビューで読む。
-
 | 目的 | 方法 |
 | --- | --- |
 | 編集：人が直接 | テキストとプレビューを並べて編集する<br>プレビューの表示のまま編集する |
 | 編集：AI に指示 | 言葉で指示し、AI が Markdown を書き換える |
-| 閲覧 | プレビューで読む |
-
-使うツールは、ファイルの置き場所によって変わる。
+| 閲覧 | Markdown のプレビュー、または変換した HTML を読む |
 
 | ファイルの置き場所 | ツール |
 | --- | --- |
@@ -18,7 +14,7 @@
 
 ## 4.1 VS Code
 
-VS Code には、Markdown のプレビュー機能が標準で付いている[^1]。拡張機能は不要である。
+VS Code には、Markdown のプレビュー機能が標準で付いている[^1]。
 
 ### テキストとプレビューを並べて編集
 
@@ -56,48 +52,45 @@ GitHub Copilot のチャットに言葉で指示して、Markdown の文書を�
 
 Obsidian は、Markdown のファイルを編集・閲覧するためのアプリである。業務でも無料で使える[^2]。インストーラーは、公式サイトの[ダウンロード](https://obsidian.md/ja/download)のページから入手する。
 
-使い始めるときは、起動画面の「保管庫としてフォルダを開く」で、Markdown のファイルを置いたフォルダを選ぶ[^3]。
-
-- ファイルは、手元の PC にテキストのまま保存される[^4]
-- 保管庫の外にある Markdown のファイルも、1つずつ開いて編集できる。ファイルを右クリックし、「プログラムから開く」で Obsidian を選ぶ[^5]
+- ファイルは、手元の PC にテキストのまま保存される[^3]
+- Markdown のファイルを1つだけ開いて編集することもできる[^4]
 
 ### プレビューの表示のまま編集
 
-標準の編集画面では、レンダリングした表示のまま編集できる。カーソルを置いた箇所では、Markdown の記号が表示される[^6]。
+標準の編集モード「ライブプレビュー」では、レンダリングした表示のまま編集できる。カーソルを置いた箇所では、Markdown の記号が表示される[^5]。
 
 ### テキストとプレビューを並べて編集
 
-++ctrl++ を押しながら右上の表示切り替えのアイコンをクリックすると、編集用の表示と閲覧用の表示を並べて開く[^6]。
+++ctrl++ を押しながら右上の表示切り替えのアイコンをクリックすると、編集ビューと「リーディングビュー」を並べて開く[^5]。
 
 ### 閲覧
 
-ファイルを開き、++ctrl+e++ で閲覧用の表示に切り替える[^6]。
+ファイルを開き、++ctrl+e++ でリーディングビューに切り替える[^5]。
 
 ## 4.3 GitHub
 
 ### 閲覧
 
-- GitHub 上で Markdown のファイルを開くと、レンダリングして表示される。元のテキストの表示にも切り替えられる[^7]
+- GitHub 上で Markdown のファイルを開くと、レンダリングして表示される。元のテキストの表示にも切り替えられる[^6]
 
 ![GitHub の画面。Markdown のファイルが、見出しや表をレンダリングした状態で表示されている](img/github-rendered.png)
 
 ### プルリクエストでの差分の確認
 
-プルリクエストでは、Markdown の差分もレンダリングした表示で確認できる[^7]。「Files changed」で、ファイルの右上にあるアイコンを押して切り替える。変更前は赤、変更後は緑の線で示される。
+プルリクエストでは、Markdown の差分もレンダリングした表示で確認できる[^6]。「Files changed」で、ファイルの右上にあるアイコンを押して切り替える。変更前は赤、変更後は緑の線で示される。
 
 ![GitHub のプルリクエストの画面。通信条件の表にストップビットの行を追加した差分が、レンダリングした表で表示されている。変更前の表に赤、変更後の表に緑の線が付いている](img/github-pr-rich-diff.png)
 
 ## 4.4 SharePoint、OneDrive
 
-- Microsoft 365 の SharePoint や OneDrive でも、Markdown のファイルをブラウザ上でレンダリングして表示できる[^8]
-- 表、リンク、コードブロックにも対応している[^8]
-- 閲覧画面のまま、編集もできる[^8]
+- Microsoft 365 の SharePoint や OneDrive でも、Markdown のファイルをブラウザ上でレンダリングして表示できる[^7]
+- 表、リンク、コードブロックにも対応している[^7]
+- 閲覧画面のまま、編集もできる[^7]
 
 [^1]: [Markdown and Visual Studio Code](https://code.visualstudio.com/docs/languages/markdown)
 [^2]: [License overview（Obsidian）](https://obsidian.md/license)
-[^3]: [Create a vault（Obsidian Help）](https://obsidian.md/help/vault)
-[^4]: [How Obsidian stores data（Obsidian Help）](https://obsidian.md/help/data-storage)
-[^5]: [Obsidian 1.14 Desktop（Obsidian Changelog、2026年10月5日）](https://obsidian.md/changelog/2026-10-05-desktop-v1.14.4/) ／ [Manage notes（Obsidian Help）](https://obsidian.md/help/manage-notes)
-[^6]: [Views and editing mode（Obsidian Help）](https://obsidian.md/help/edit-and-read)
-[^7]: [非コード ファイルの操作（GitHub Docs）](https://docs.github.com/ja/repositories/working-with-files/using-files/working-with-non-code-files)
-[^8]: [Introducing Markdown support in SharePoint and OneDrive（Microsoft Tech Community）](https://techcommunity.microsoft.com/blog/onedriveblog/introducing-markdown-support-in-sharepoint-and-onedrive/4512174)
+[^3]: [How Obsidian stores data（Obsidian Help）](https://obsidian.md/help/data-storage)
+[^4]: [Obsidian 1.14 Desktop（Obsidian Changelog、2026年10月5日）](https://obsidian.md/changelog/2026-10-05-desktop-v1.14.4/) ／ [Manage notes（Obsidian Help）](https://obsidian.md/help/manage-notes)
+[^5]: [ビューと編集モード（Obsidian ヘルプ）](https://obsidian.md/ja/help/edit-and-read)
+[^6]: [非コード ファイルの操作（GitHub Docs）](https://docs.github.com/ja/repositories/working-with-files/using-files/working-with-non-code-files)
+[^7]: [Introducing Markdown support in SharePoint and OneDrive（Microsoft Tech Community）](https://techcommunity.microsoft.com/blog/onedriveblog/introducing-markdown-support-in-sharepoint-and-onedrive/4512174)
