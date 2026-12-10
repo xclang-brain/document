@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" width="720" height="240" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="720" height="240" fill="#ffffff"/>
+
+  <!-- 場所 -->
+  <rect x="84" y="196" width="372" height="34" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="270" y="218" text-anchor="middle" font-size="15" fill="#4a5766">手元の PC</text>
+  <rect x="466" y="196" width="244" height="34" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="588" y="218" text-anchor="middle" font-size="15" fill="#0b5f5b">GitHub</text>
+
+  <!-- main -->
+  <text x="12" y="43" font-size="16" font-weight="700" fill="#14304d">main</text>
+  <line x1="84" y1="38" x2="706" y2="38" stroke="#14304d" stroke-width="3"/>
+  <!-- ブランチ -->
+  <text x="12" y="105" font-size="15" font-weight="700" fill="#0b5f5b">ブランチ</text>
+  <path d="M112 38 C 142 38, 122 100, 152 100 L 600 100 C 630 100, 610 38, 640 38" fill="none" stroke="#0b7a75" stroke-width="3"/>
+  <circle cx="112" cy="38" r="7" fill="#14304d"/>
+  <circle cx="640" cy="38" r="7" fill="#14304d"/>
+  <circle cx="262" cy="100" r="7" fill="#ffffff" stroke="#0b7a75" stroke-width="3"/>
+  <circle cx="308" cy="100" r="7" fill="#ffffff" stroke="#0b7a75" stroke-width="3"/>
+
+  <!-- 手順 -->
+  <g font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <circle cx="152" cy="140" r="12" fill="#14304d"/><text x="152" y="145">1</text>
+    <circle cx="285" cy="140" r="12" fill="#14304d"/><text x="285" y="145">2</text>
+    <circle cx="405" cy="140" r="12" fill="#14304d"/><text x="405" y="145">3</text>
+    <circle cx="520" cy="140" r="12" fill="#14304d"/><text x="520" y="145">4</text>
+    <circle cx="640" cy="140" r="12" fill="#14304d"/><text x="640" y="145">5</text>
+  </g>
+  <g font-size="15" fill="#1c2733" text-anchor="middle">
+    <text x="152" y="176">ブランチ作成</text>
+    <text x="285" y="176">commit</text>
+    <text x="405" y="176">push</text>
+    <text x="520" y="176">プルリクエスト</text>
+    <text x="640" y="176">マージ</text>
+  </g>
+</svg>

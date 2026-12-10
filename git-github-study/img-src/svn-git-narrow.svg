@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 430" width="360" height="430" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="360" height="430" fill="#ffffff"/>
+
+  <!-- SVN -->
+  <text x="91" y="26" text-anchor="middle" font-size="19" font-weight="700" fill="#14304d">SVN</text>
+  <rect x="8" y="40" width="166" height="92" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="20" y="61" font-size="13" fill="#4a5766">サーバー</text>
+  <rect x="28" y="70" width="126" height="50" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="91" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">リポジトリ</text>
+  <text x="91" y="111" text-anchor="middle" font-size="12" fill="#4a5766">履歴</text>
+
+  <rect x="8" y="200" width="166" height="220" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="20" y="221" font-size="13" fill="#4a5766">手元の PC</text>
+  <rect x="28" y="358" width="126" height="50" rx="6" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="91" y="388" text-anchor="middle" font-size="14" fill="#1c2733">作業コピー</text>
+
+  <line x1="104" y1="352" x2="104" y2="128" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="96" y="172" text-anchor="end" font-size="14" font-weight="700" fill="#0b5f5b">commit</text>
+  <line x1="138" y1="126" x2="138" y2="350" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="146" y="172" font-size="14" fill="#4a5766">update</text>
+
+  <!-- Git -->
+  <text x="269" y="26" text-anchor="middle" font-size="19" font-weight="700" fill="#14304d">Git</text>
+  <rect x="186" y="40" width="166" height="92" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="198" y="61" font-size="13" fill="#4a5766">GitHub</text>
+  <rect x="206" y="70" width="126" height="50" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="269" y="92" text-anchor="middle" font-size="13" font-weight="700" fill="#0b5f5b">リモートリポジトリ</text>
+  <text x="269" y="111" text-anchor="middle" font-size="12" fill="#4a5766">履歴</text>
+
+  <rect x="186" y="200" width="166" height="220" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="198" y="221" font-size="13" fill="#4a5766">手元の PC</text>
+  <rect x="206" y="232" width="126" height="50" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="269" y="254" text-anchor="middle" font-size="13" font-weight="700" fill="#0b5f5b">ローカルリポジトリ</text>
+  <text x="269" y="273" text-anchor="middle" font-size="12" fill="#4a5766">履歴</text>
+  <rect x="206" y="358" width="126" height="50" rx="6" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="269" y="388" text-anchor="middle" font-size="14" fill="#1c2733">作業ディレクトリ</text>
+
+  <line x1="269" y1="352" x2="269" y2="290" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="279" y="326" font-size="14" font-weight="700" fill="#0b5f5b">commit</text>
+  <line x1="282" y1="226" x2="282" y2="128" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="274" y="172" text-anchor="end" font-size="14" font-weight="700" fill="#0b5f5b">push</text>
+  <line x1="316" y1="126" x2="316" y2="224" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="324" y="172" font-size="14" fill="#4a5766">pull</text>
+</svg>

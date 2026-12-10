@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440" width="360" height="440" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="360" height="440" fill="#ffffff"/>
+
+  <!-- リポジトリ -->
+  <rect x="8" y="8" width="170" height="64" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="93" y="36" text-anchor="middle" font-size="17" font-weight="700" fill="#0b5f5b">リポジトリ</text>
+  <text x="93" y="59" text-anchor="middle" font-size="14" fill="#4a5766">履歴</text>
+
+  <!-- 枝 -->
+  <path d="M26 72 L 26 372 M26 132 L 46 132 M26 252 L 46 252 M26 372 L 46 372" fill="none" stroke="#0b7a75" stroke-width="2.5"/>
+
+  <!-- worktree と AI エージェント -->
+  <g>
+    <rect x="46" y="92" width="306" height="104" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+    <text x="60" y="117" font-size="15" font-weight="700" fill="#1c2733">worktree 1</text>
+    <text x="60" y="139" font-size="13" fill="#4a5766" font-family="'Roboto Mono', monospace">feature/uart-rx-timeout</text>
+    <rect x="60" y="152" width="170" height="34" rx="6" fill="#14304d"/>
+    <text x="145" y="174" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">AI エージェント 1</text>
+
+    <rect x="46" y="212" width="306" height="104" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+    <text x="60" y="237" font-size="15" font-weight="700" fill="#1c2733">worktree 2</text>
+    <text x="60" y="259" font-size="13" fill="#4a5766" font-family="'Roboto Mono', monospace">feature/spi-driver</text>
+    <rect x="60" y="272" width="170" height="34" rx="6" fill="#14304d"/>
+    <text x="145" y="294" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">AI エージェント 2</text>
+
+    <rect x="46" y="332" width="306" height="104" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+    <text x="60" y="357" font-size="15" font-weight="700" fill="#1c2733">worktree 3</text>
+    <text x="60" y="379" font-size="13" fill="#4a5766" font-family="'Roboto Mono', monospace">fix/i2c-retry</text>
+    <rect x="60" y="392" width="170" height="34" rx="6" fill="#14304d"/>
+    <text x="145" y="414" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">AI エージェント 3</text>
+  </g>
+</svg>

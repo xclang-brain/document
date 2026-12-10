@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 236" width="720" height="236" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="720" height="236" fill="#ffffff"/>
+
+  <!-- リポジトリ -->
+  <rect x="10" y="78" width="150" height="80" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="85" y="112" text-anchor="middle" font-size="17" font-weight="700" fill="#0b5f5b">リポジトリ</text>
+  <text x="85" y="138" text-anchor="middle" font-size="14" fill="#4a5766">履歴</text>
+
+  <!-- 枝 -->
+  <path d="M160 118 L 200 118 M200 38 L 200 198 M200 38 L 240 38 M200 118 L 240 118 M200 198 L 240 198" fill="none" stroke="#0b7a75" stroke-width="2.5"/>
+
+  <!-- worktree -->
+  <g>
+    <rect x="240" y="8" width="250" height="60" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+    <text x="256" y="33" font-size="15" font-weight="700" fill="#1c2733">worktree 1</text>
+    <text x="256" y="55" font-size="13" fill="#4a5766" font-family="'Roboto Mono', monospace">feature/uart-rx-timeout</text>
+    <rect x="240" y="88" width="250" height="60" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+    <text x="256" y="113" font-size="15" font-weight="700" fill="#1c2733">worktree 2</text>
+    <text x="256" y="135" font-size="13" fill="#4a5766" font-family="'Roboto Mono', monospace">feature/spi-driver</text>
+    <rect x="240" y="168" width="250" height="60" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+    <text x="256" y="193" font-size="15" font-weight="700" fill="#1c2733">worktree 3</text>
+    <text x="256" y="215" font-size="13" fill="#4a5766" font-family="'Roboto Mono', monospace">fix/i2c-retry</text>
+  </g>
+
+  <!-- AI エージェント -->
+  <g font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <rect x="560" y="8" width="150" height="60" rx="8" fill="#14304d"/><text x="635" y="44">AI エージェント 1</text>
+    <rect x="560" y="88" width="150" height="60" rx="8" fill="#14304d"/><text x="635" y="124">AI エージェント 2</text>
+    <rect x="560" y="168" width="150" height="60" rx="8" fill="#14304d"/><text x="635" y="204">AI エージェント 3</text>
+  </g>
+  <line x1="554" y1="38" x2="498" y2="38" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="554" y1="118" x2="498" y2="118" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="554" y1="198" x2="498" y2="198" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="526" y="28" text-anchor="middle" font-size="13" fill="#4a5766">編集</text>
+  <text x="526" y="108" text-anchor="middle" font-size="13" fill="#4a5766">編集</text>
+  <text x="526" y="188" text-anchor="middle" font-size="13" fill="#4a5766">編集</text>
+</svg>

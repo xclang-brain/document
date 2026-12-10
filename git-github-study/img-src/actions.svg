@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" width="720" height="200" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="720" height="200" fill="#ffffff"/>
+
+  <!-- イベント -->
+  <rect x="10" y="58" width="150" height="84" rx="8" fill="#14304d"/>
+  <text x="85" y="88" text-anchor="middle" font-size="14" fill="#ffffff">イベント</text>
+  <text x="85" y="118" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">プルリクエスト</text>
+
+  <!-- ワークフロー -->
+  <rect x="216" y="10" width="300" height="180" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="230" y="34" font-size="14" fill="#4a5766">ワークフロー</text>
+  <rect x="232" y="46" width="268" height="130" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="246" y="69" font-size="14" font-weight="700" fill="#0b5f5b">ジョブ</text>
+  <text x="486" y="69" text-anchor="end" font-size="13" fill="#4a5766">ランナー：Ubuntu</text>
+  <g font-size="14" fill="#1c2733">
+    <rect x="246" y="80" width="240" height="26" rx="4" fill="#e6f3f2"/><text x="258" y="98">ステップ 1：リポジトリの取得</text>
+    <rect x="246" y="111" width="240" height="26" rx="4" fill="#e6f3f2"/><text x="258" y="129">ステップ 2：ビルド</text>
+    <rect x="246" y="142" width="240" height="26" rx="4" fill="#e6f3f2"/><text x="258" y="160">ステップ 3：テスト</text>
+  </g>
+
+  <!-- 結果 -->
+  <rect x="572" y="58" width="138" height="84" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="641" y="90" text-anchor="middle" font-size="17" font-weight="700" fill="#0b5f5b">結果</text>
+  <text x="641" y="118" text-anchor="middle" font-size="13" fill="#4a5766">成功、失敗</text>
+
+  <!-- 矢印 -->
+  <line x1="166" y1="100" x2="208" y2="100" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="187" y="88" text-anchor="middle" font-size="14" fill="#4a5766">起動</text>
+  <line x1="522" y1="100" x2="564" y2="100" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>
