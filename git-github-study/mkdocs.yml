@@ -1,0 +1,55 @@
+site_name: Git・GitHub 勉強会
+use_directory_urls: false
+theme:
+  name: material
+  language: ja
+  font:
+    text: Noto Sans JP
+    code: Roboto Mono
+  icon:
+    logo: material/git
+  palette:
+    # 色は docs/stylesheets/extra.css で指定する
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: ダークモードに切り替える
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: ライトモードに切り替える
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - content.code.copy
+plugins: []
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/extra.js
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.keys
+  - footnotes
+nav:
+  - 概要: index.md
+  - 1. Git と GitHub: 01-git-github.md
+  - 2. SVN との違い: 02-svn.md
+  - 3. 開発の流れ: 03-flow.md
+  - 4. 基本操作: 04-basics.md
+  - 5. プルリクエスト: 05-pull-request.md
+  - 6. Issue: 06-issue.md
+  - 7. GitHub Actions: 07-actions.md
+  - 8. そのほかの機能: 08-others.md
+  - 9. AI 駆動開発: 09-ai.md
