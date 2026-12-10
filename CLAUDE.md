@@ -206,6 +206,7 @@
 - 4章の VS Code の画面は、手元で起動した VS Code と、見本のリポジトリ `uart-driver` で撮影したもの
 - 図の元データは `git-github-study/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。`img-src/render.js` で `docs/img/` に PNG を書き出す
 - GitHub Docs の脚注は、日本語のページの URL と題名にする
+- 依頼者がよいと言った内容：9.3（AI エージェントの動作の表、人はプルリクエストで承認する文、利用率の補足）。消さない
 
 ## 作業の進め方
 
