@@ -8,6 +8,7 @@ on:
       - "svn-to-github-migration/**"
       - "markdown-study/**"
       - "git-github-study/**"
+      - "skill-study/**"
       - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
 
@@ -34,6 +35,7 @@ jobs:
       - run: mkdocs build --strict -f svn-to-github-migration/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/svn-to-github-migration"
       - run: mkdocs build --strict -f markdown-study/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/markdown-study"
       - run: mkdocs build --strict -f git-github-study/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/git-github-study"
+      - run: mkdocs build --strict -f skill-study/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/skill-study"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v5
         with:
