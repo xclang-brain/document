@@ -2,15 +2,20 @@
 
 スキルは、特定の作業の手順と、その作業に使うファイルをまとめたフォルダである[^1]。
 
-GitHub Copilot は、依頼された作業にスキルが合うと判断すると、スキルを読み込み、書かれた手順で作業する[^1]。手順は SKILL.md に書き、作業に使うスクリプトや資料は同じフォルダに置く[^2]。たとえば、課のレビュー手順をまとめた `code-review` スキルは、次のフォルダになる。
+GitHub Copilot は、依頼された作業にスキルが合うと判断すると、スキルを読み込み、書かれた手順で作業する[^1]。スキルに必須のファイルは、手順を書く SKILL.md だけである。ツールや資料を使う作業では、スクリプトや資料などの付属ファイルを、同じフォルダに加える[^2]。
 
-```text
+```text title="code-review：課の手順でのコードレビュー"
 code-review/
+└── SKILL.md
+```
+
+```text title="packet-analysis：tshark でのパケット解析"
+packet-analysis/
 ├── SKILL.md
 ├── scripts/
-│   └── run-cppcheck.sh
+│   └── summarize.sh
 ├── references/
-│   └── checklist.md
+│   └── protocol.md
 └── assets/
     └── report-template.md
 ```
