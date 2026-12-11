@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 370" width="360" height="370" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 384" width="360" height="384" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
       <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
     </marker>
   </defs>
-  <rect width="360" height="370" fill="#ffffff"/>
+  <rect width="360" height="384" fill="#ffffff"/>
 
-  <!-- Issue -->
-  <rect x="40" y="10" width="240" height="76" rx="8" fill="#14304d"/>
-  <text x="160" y="42" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">Issue #10</text>
-  <text x="160" y="68" text-anchor="middle" font-size="14" fill="#ffffff">受信がタイムアウトしない</text>
+  <rect x="60" y="10" width="240" height="66" rx="8" fill="#14304d"/>
+  <text x="180" y="38" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">Issue #10</text>
+  <text x="180" y="62" text-anchor="middle" font-size="14" fill="#ffffff">オープン</text>
 
-  <!-- ブランチ -->
-  <rect x="40" y="126" width="240" height="76" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="160" y="158" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2733">ブランチ</text>
-  <text x="160" y="184" text-anchor="middle" font-size="13" fill="#4a5766" font-family="'Roboto Mono', monospace">feature/uart-rx-timeout</text>
+  <rect x="60" y="108" width="240" height="66" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="180" y="136" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">ブランチ</text>
+  <text x="180" y="160" text-anchor="middle" font-size="13" fill="#4a5766" font-family="'Roboto Mono', monospace">feature/uart-rx-timeout</text>
 
-  <!-- プルリクエスト -->
-  <rect x="40" y="242" width="240" height="76" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
-  <text x="160" y="274" text-anchor="middle" font-size="17" font-weight="700" fill="#0b5f5b">プルリクエスト #12</text>
-  <text x="160" y="300" text-anchor="middle" font-size="14" fill="#4a5766">受信タイムアウトを追加</text>
+  <rect x="60" y="206" width="240" height="66" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="180" y="234" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">プルリクエスト #12</text>
+  <text x="180" y="258" text-anchor="middle" font-size="13" fill="#4a5766">受信タイムアウトを追加</text>
 
-  <!-- 矢印 -->
-  <line x1="160" y1="92" x2="160" y2="118" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
-  <line x1="160" y1="208" x2="160" y2="234" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
-  <path d="M286 280 L 326 280 L 326 48 L 288 48" fill="none" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
-  <text x="180" y="350" text-anchor="middle" font-size="15" fill="#4a5766">マージすると、Issue が自動で閉じる</text>
+  <rect x="60" y="306" width="240" height="66" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="180" y="334" text-anchor="middle" font-size="17" font-weight="700" fill="#14304d">Issue #10</text>
+  <text x="180" y="358" text-anchor="middle" font-size="14" fill="#14304d">クローズ</text>
+
+  <line x1="180" y1="78" x2="180" y2="104" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="180" y1="176" x2="180" y2="202" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="180" y1="274" x2="180" y2="302" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="192" y="294" font-size="13" fill="#4a5766">マージ</text>
 </svg>

@@ -28,6 +28,11 @@
 
 同じブランチで修正を commit し、push する。プルリクエストは自動で更新される[^4]。
 
+<picture>
+  <source media="(max-width: 600px)" srcset="img/pr-update-narrow.png 2x">
+  <img src="img/pr-update.png" alt="ローカルリポジトリの feature/uart-rx-timeout ブランチに、commit「受信タイムアウトを追加」と、新しい commit「指摘を修正」がある。push すると、プルリクエスト #12 の Commits にも「指摘を修正」が追加される">
+</picture>
+
 ## 5.4 マージ
 
 承認されたら、「Merge pull request」を押して、ブランチの変更を `main` に取り込む[^7]。

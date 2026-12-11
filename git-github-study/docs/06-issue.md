@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/issue-link-narrow.png 2x">
-  <img src="img/issue-link.png" alt="Issue #10「受信がタイムアウトしない」から、ブランチ feature/uart-rx-timeout を作成し、プルリクエスト #12「受信タイムアウトを追加」を作成する。プルリクエストをマージすると、Issue が自動で閉じる">
+  <img src="img/issue-link.png" alt="オープンの Issue #10 から、ブランチ feature/uart-rx-timeout を作成し、プルリクエスト #12「受信タイムアウトを追加」を作成する。プルリクエストをマージすると、Issue #10 はクローズになる">
 </picture>
 
 ## 6.1 作成

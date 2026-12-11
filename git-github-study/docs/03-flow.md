@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/flow-narrow.png 2x">
-  <img src="img/flow.png" alt="main からブランチを作成し、ブランチに commit する。push してプルリクエストを作成し、マージすると、ブランチの変更が main に入る。ブランチ作成、commit、push は手元の PC で、プルリクエストとマージは GitHub で行う">
+  <img src="img/flow.png" alt="手元の PC のローカルリポジトリで、main からブランチを作成し、ブランチに commit する。ブランチを GitHub のリモートリポジトリに push し、リモートリポジトリでプルリクエストを作成して、main にマージする">
 </picture>
 
 | 手順 | 内容 |
