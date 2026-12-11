@@ -33,10 +33,11 @@ Git のブランチは、作成も破棄も手元で一瞬で終わる。その�
 | | SVN | Git |
 | --- | --- | --- |
 | 実体 | リポジトリ内のディレクトリのコピー[^5] | コミットを指すポインタ[^4] |
-| 作成する場所 | サーバー | 手元の PC |
+| 作成する場所 | サーバー | 手元の PC、GitHub[^6] |
 
 [^1]: [Version Control Basics（Version Control with Subversion）](https://svnbook.red-bean.com/en/1.7/svn.basic.version-control-basics.html)
 [^2]: [Gitの基本（Pro Git）](https://git-scm.com/book/ja/v2/使い始める-Gitの基本)
 [^3]: [Version Control the Subversion Way（Version Control with Subversion）](https://svnbook.red-bean.com/en/1.7/svn.basic.in-action.html) ／ [Working with repositories and remotes（Visual Studio Code Docs）](https://code.visualstudio.com/docs/sourcecontrol/repos-remotes)
 [^4]: [ブランチとは（Pro Git）](https://git-scm.com/book/ja/v2/Git-のブランチ機能-ブランチとは)
 [^5]: [Using Branches（Version Control with Subversion）](https://svnbook.red-bean.com/en/1.7/svn.branchmerge.using.html)
+[^6]: [リポジトリ内のブランチの管理（GitHub Docs）](https://docs.github.com/ja/pull-requests/how-tos/commit-changes/managing-branches-within-your-repository)

@@ -10,7 +10,7 @@ clone は、GitHub のリポジトリを、履歴ごと手元の PC に複製す
 
 ## 4.2 ブランチ作成
 
-ステータスバーのブランチ名を押し、「Create new branch...」を選んで、ブランチ名を入力する[^3]。今のブランチ（`main`）から新しいブランチが作成され、そのブランチに切り替わる。
+ステータスバーのブランチ名を押し、「Create new branch...」を選んで、ブランチ名を入力する[^3]。今のブランチ（`main`）から新しいブランチが作成され、そのブランチに切り替わる。GitHub で作成したブランチは、fetch してから、同じ選択肢でリモートのブランチを選ぶと、手元に作成されて切り替わる[^2][^3]。
 
 ![VS Code の画面。ステータスバーのブランチ名「main」を押すと、画面上部に「Create new branch...」などの選択肢が表示される](img/vscode-branch.png)
 
@@ -54,6 +54,7 @@ pull やマージで、同じ箇所を別々に変更した commit を取り込�
 | --- | --- |
 | clone | `git clone <URL>` |
 | ブランチ作成 | `git switch -c <ブランチ名>` |
+| GitHub で作成したブランチへの切り替え | `git fetch`<br>`git switch <ブランチ名>` |
 | commit | `git add <ファイル名>`<br>`git commit -m "<メッセージ>"` |
 | push | `git push -u origin <ブランチ名>` |
 | pull | `git pull` |
