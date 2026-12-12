@@ -41,16 +41,15 @@ AI エージェントがプルリクエストを作成する速さは、人が�
 
 <div class="supplement" markdown>
 
-Anthropic は2026年3月に、エンジニア1人あたりのコードの量が1年で 200% 増え、多くのプルリクエストが深く読まれなくなったと述べた。10月にも、レビューのボトルネックは解消していないと述べている[^2]。
+Sonar が2026年11月に公表した調査では、AI が生成したコードをコミットの前に必ず確認していると答えた人は **39%** で、前年の 48% から減った[^2]。
 
 </div>
 
 <div class="key-message" markdown>
 
-AI 駆動開発では、**人がレビューする前に、生成物を自動で判定する仕組み**が必要になる[^3]。
+AI 駆動開発では、**人がレビューする前に、生成物を自動で判定する仕組み**が必要になる[^1]。
 
 </div>
 
-[^1]: [Code review is the new bottleneck in AI-assisted engineering（DX、2026年12月9日）](https://getdx.com/blog/code-review-bottleneck/)。DX は、開発組織の生産性を計測するサービスを提供している
-[^2]: [Bringing Code Review to Claude Code（Anthropic、2026年3月9日）](https://claude.com/ja/resources/articles/code-review) ／ [Code Review の一般提供を開始（Anthropic、2026年10月15日）](https://claude.com/ja/resources/articles/code-review-is-now-generally-available)
-[^3]: DX は、レビューの前に実行する自動の検証と、AI によるレビューを、次に投資すべき対象に挙げている（脚注1の記事）。Google の研究プログラム DORA は、従来のコードレビューを品質ゲートと位置付け、その役割の一部をほかの手段で担えるかどうかを考える価値があると述べている：[Balancing AI tensions: Moving from AI adoption to effective SDLC use（DORA、2026年3月10日）](https://dora.dev/insights/balancing-ai-tensions/)
+[^1]: [Code review is the new bottleneck in AI-assisted engineering（DX、2026年12月9日）](https://getdx.com/blog/code-review-bottleneck/)。DX は、開発組織の生産性を計測するサービスを提供している。この記事は、レビューの前に実行する自動の検証と、AI によるレビューを、次に投資すべき対象に挙げている
+[^2]: [Sonar Survey: AI Makes Code Abundant, but Code Confidence Remains Scarce（Sonar、2026年11月12日）](https://www.sonarsource.com/company/press-releases/sonar-releases-2027-developer-survey-report/) ／ [AI hit 65% of committed code a year early. Do we know what's in the box?（Sonar）](https://www.sonarsource.com/blog/state-of-code-developer-survey-report-2027/)。開発者とエンジニアリングマネージャー 1,026人が回答した。数値は「完全に同意する」と答えた割合。Sonar は、コードの検証ツールを提供している
