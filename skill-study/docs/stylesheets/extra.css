@@ -716,6 +716,10 @@ body {
 .md-typeset .rows-focus table:not([class]) tr:has(strong) td:first-child {
   box-shadow: inset 3px 0 0 var(--md-accent-fg-color);
 }
+/* 悪い例と良い例を並べる表：1列目も本文と同じ太さにする */
+.md-typeset .compare table:not([class]) td:first-child {
+  font-weight: 400;
+}
 /* ○×の比較表：記号を大きく太くし、×と—は色を落として○と区別する */
 .md-typeset .marks table:not([class]) :is(th, td):not(:first-child) {
   padding-inline: .75em;
@@ -746,6 +750,10 @@ body {
   }
   .md-typeset table:not([class]) :is(th, td):first-child:nth-last-child(n+3) {
     padding-left: .8em;
+  }
+  /* 1列目の項目名は、語の途中で折り返さない */
+  .md-typeset table:not([class]) td:first-child:nth-last-child(n+3) {
+    word-break: keep-all;
   }
   .md-typeset table:not([class]) th:nth-last-child(n+3),
   .md-typeset table:not([class]) th:nth-last-child(n+3) ~ th {

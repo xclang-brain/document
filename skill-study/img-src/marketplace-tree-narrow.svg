@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 285" width="360" height="285" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <rect width="360" height="285" fill="#ffffff"/>
+
+  <path d="M24 42 V190.0" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M24 84.0 H38" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M54 96.0 V137.0 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M24 190.0 H38" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M54 202.0 V243.0 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+
+  <text x="14" y="36" font-size="17" font-weight="700" fill="#0b5f5b">dev-plugins/</text>
+  <text x="44" y="89.0" font-size="15" font-weight="700" fill="#0b5f5b">.github/plugin/</text>
+  <rect x="74" y="111" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="88" y="133" font-size="15" font-weight="700" fill="#1c2733">marketplace.json</text>
+  <text x="88" y="153" font-size="13" fill="#4a5766">プラグインの一覧</text>
+  <text x="44" y="195.0" font-size="15" font-weight="700" fill="#0b5f5b">plugins/</text>
+  <rect x="74" y="217" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="88" y="239" font-size="15" font-weight="700" fill="#0b5f5b">embedded-tools/</text>
+  <text x="88" y="259" font-size="13" fill="#4a5766">6.1 のプラグイン</text>
+</svg>
