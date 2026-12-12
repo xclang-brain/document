@@ -33,20 +33,24 @@ description: C のソースコードの変更を、課のレビュー観点で�
 | 項目 | 書くこと | 決まり |
 | --- | --- | --- |
 | name | スキルの名前。`/code-review` のように、呼び出すときに使う[^2] | 小文字の英数字とハイフン、64文字まで。フォルダ名と同じにする |
-| description | 何をするか、いつ使うか | 1,024文字まで |
+| description | 何をするかと、どんな依頼のときに使うか | 1,024文字まで |
 
-Copilot は、3章の発見の段階で、description を読んでスキルを選ぶ。そのため、description には、依頼に出てくる語を入れる[^1]。
+Copilot は、依頼の内容と description を照らしてスキルを選ぶ（3章）。そのため、description には、どんな依頼のときに使うかを、依頼に出てくる語で書く[^3]。
 
 | | description |
 | --- | --- |
 | よくない | レビューする。 |
-| よい | C のソースコードの変更を、課のレビュー観点でレビューする。コードのレビューを頼まれたときや、プルリクエストを作成する前に使う。 |
+| よい | C のソースコードの変更を、課のレビュー観点でレビューする。**コードのレビューを頼まれたとき**や、**プルリクエストを作成する前**に使う。 |
 
 ## 4.2 本文
 
-本文には、作業の手順を順に書く。入力と出力の例や、例外の扱いも書く[^1]。
+本文には、一般的なレビューのしかたは書かず、Copilot が知らない課の決まりだけを書く[^4]。
 
-本文は、スキルが選ばれたときに全体が読み込まれる。500行以内にし、長い資料は付属ファイルに分ける[^1]。
+決まりは、作業の順に手順として書く。出力の形式は、文章で説明せず、表の例で示す[^4]。
+
+本文は、スキルが選ばれるたびに全体が読み込まれる。500行以内にし、長くなる資料は別のファイルに分ける[^1]。
 
 [^1]: [Specification（Agent Skills）](https://agentskills.io/specification)
 [^2]: [GitHub Copilot CLI のスキルを追加する（GitHub Docs）](https://docs.github.com/ja/copilot/how-tos/copilot-cli/customize-copilot/add-skills)
+[^3]: [Optimizing skill descriptions（Agent Skills）](https://agentskills.io/skill-creation/optimizing-descriptions)
+[^4]: [Best practices for skill creators（Agent Skills）](https://agentskills.io/skill-creation/best-practices)

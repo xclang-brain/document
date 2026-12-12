@@ -1,6 +1,6 @@
 # 7. 応用編
 
-ツールの実行、判断の基準、出力の形式は、SKILL.md とは別のファイルにし、役割ごとのフォルダに置く[^1]。
+パケット解析のようにツールや資料を使う作業では、コマンド、判断の基準になる資料、出力のひな形を、SKILL.md とは別のファイルにし、役割ごとのフォルダに置く[^1]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/packet-flow-narrow.png 2x">
@@ -14,58 +14,50 @@ SKILL.md の手順から、各ファイルをスキルのフォルダからの�
 ```markdown title=".github/skills/packet-analysis/SKILL.md"
 ---
 name: packet-analysis
-description: キャプチャファイル（.pcap、.pcapng）の、制御装置との通信を解析し、通信仕様に合わない応答や TCP の異常を報告する。パケットの解析や、通信の不具合の調査を頼まれたときに使う。
+description: キャプチャファイル（.pcap、.pcapng）にある制御装置との通信を、通信仕様と照らして解析する。パケットの解析や、制御装置との通信の不具合の調査を頼まれたときに使う。
 ---
 
 # パケット解析
 
-1. `scripts/summarize.sh <キャプチャファイル>` を実行し、TCP の警告と、コマンドと応答の一覧を取得する
-2. コマンドと応答を、[通信仕様](references/protocol.md)と照らし、応答の内容と、コマンドから応答までの時間を確認する
+1. `scripts/summarize.sh <キャプチャファイル>` を実行し、コマンドと応答の組と、応答時間を取得する
+2. 各組を[通信仕様](references/protocol.md)と照らし、応答の内容と応答時間を確認する
 3. 結果を、[報告のひな形](assets/report-template.md)の形式で出力する
-
-TCP の警告は、すべて異常として報告する。
 ```
 
 ## 7.2 scripts/
 
-tshark[^4] のコマンドはオプションが多く、一度で正しく書くのが難しい。動作を確認したスクリプトにすると、Copilot は毎回同じコマンドで解析できる[^2]。
+tshark[^4] でコマンドと応答の組を取り出すには、フィルタと項目の指定に加え、出力の加工が必要になる。動作を確認したスクリプトにすると、Copilot は毎回同じ処理で取り出せる[^3]。
 
 ```sh title=".github/skills/packet-analysis/scripts/summarize.sh"
 #!/bin/sh
 # 使い方: scripts/summarize.sh <キャプチャファイル>
+# コマンドと応答の組と、応答までの時間を出力する
 set -eu
-file="$1"
 
-echo "## TCP の警告"
-tshark -r "$file" -q -z expert,warn
-
-echo "## コマンドと応答"
-tshark -r "$file" -o data.show_as_text:TRUE \
+tshark -r "$1" -o data.show_as_text:TRUE \
   -Y "tcp.port == 5000 && tcp.len > 0" \
-  -T fields -E header=y -e frame.number -e frame.time_relative -e tcp.srcport -e data.text
+  -T fields -e frame.number -e frame.time_relative -e tcp.dstport -e data.text |
+awk -F '\t' '
+  BEGIN { printf "%-6s %-11s %-13s %s\n", "FRAME", "COMMAND", "RESPONSE", "TIME_MS" }
+  { sub(/\\n$/, "", $4) }
+  $3 == 5000 { frame = $1; command = $4; sent = $2; next }
+  { printf "%-6s %-11s %-13s %.0f\n", frame, command, $4, ($2 - sent) * 1000 }
+'
 ```
 
-出力は、解析に必要な項目だけに絞る。tshark の出力をそのまま渡すと長くなり、途中で切り捨てられることがある[^2]。
+出力は、判断に必要な項目だけに絞る。tshark の出力をそのまま渡すと長くなり、途中で切り捨てられることがある[^2]。
 
-```text title="summarize.sh の出力" hl_lines="6 7"
-## TCP の警告
-## コマンドと応答
-frame.number	frame.time_relative	tcp.srcport	data.text
-4	0.000075684	56760	GET_STATUS\n
-6	0.020491701	5000	STATUS READY\n
-8	0.320969000	56760	GET_TEMP\n
-10	0.571443237	5000	TEMP 42\n
-12	0.872184407	56760	SET_MODE 3\n
-14	0.882683329	5000	ERR 01\n
-16	1.182998329	56760	RESET\n
-18	1.283386399	5000	OK\n
-20	1.583879580	56760	GET_STATUS\n
-22	1.604588448	5000	STATUS READY\n
+```text title="summarize.sh の出力" hl_lines="3"
+FRAME  COMMAND     RESPONSE      TIME_MS
+4      GET_STATUS  STATUS READY  20
+8      GET_TEMP    TEMP 42       250
+12     RESET       OK            100
+16     GET_STATUS  STATUS READY  20
 ```
 
 ## 7.3 references/
 
-課の通信仕様のように、判断の基準になる資料は、references/ に置く。SKILL.md の手順には、その資料を読む場面を書く[^3]。
+通信仕様のように、判断の基準になる資料は references/ に置く。references/ の資料は、手順が参照したときだけ読み込まれる[^5]。
 
 ```markdown title=".github/skills/packet-analysis/references/protocol.md"
 # 制御装置の通信仕様
@@ -77,15 +69,13 @@ frame.number	frame.time_relative	tcp.srcport	data.text
 | GET_STATUS | STATUS <状態> | 100 ms |
 | GET_TEMP | TEMP <温度> | 100 ms |
 | RESET | OK | 500 ms |
-
-受け付けられないコマンドには、ERR <エラーコード> で応答する。
 ```
 
-7.2 の出力では、GET_TEMP の応答までに 250 ms かかっており、この仕様の上限 100 ms を超えている。
+7.2 の出力では、GET_TEMP の応答時間が 250 ms で、この仕様の上限 100 ms を超えている。
 
 ## 7.4 assets/
 
-報告の形式は、ひな形にして assets/ に置く。形式を文章で説明するより、ひな形を渡すほうが、決まった形式で出力される[^3]。
+報告のひな形のように、出力に使うファイルは assets/ に置く[^1]。ひな形を SKILL.md から分けると、報告を作成するときだけ読み込まれる[^3]。
 
 ```markdown title=".github/skills/packet-analysis/assets/report-template.md"
 # パケット解析の結果
@@ -95,9 +85,9 @@ frame.number	frame.time_relative	tcp.srcport	data.text
 
 ## 異常
 
-| フレーム番号 | 内容 | 仕様 |
-| --- | --- | --- |
-| <番号> | <何が起きたか> | <仕様の該当箇所> |
+| フレーム | コマンド | 内容 | 通信仕様 |
+| --- | --- | --- | --- |
+| <フレーム番号> | <コマンド> | <仕様と違う点> | <仕様の該当箇所> |
 ```
 
 <div class="key-message" markdown>
@@ -110,3 +100,4 @@ frame.number	frame.time_relative	tcp.srcport	data.text
 [^2]: [Using scripts in skills（Agent Skills）](https://agentskills.io/skill-creation/using-scripts)
 [^3]: [Best practices for skill creators（Agent Skills）](https://agentskills.io/skill-creation/best-practices)
 [^4]: [tshark(1)（Wireshark）](https://www.wireshark.org/docs/man-pages/tshark.html)
+[^5]: [Use Agent Skills in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/agent-skills)
