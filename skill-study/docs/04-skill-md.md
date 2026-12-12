@@ -1,6 +1,6 @@
 # 4. SKILL.md の書き方
 
-SKILL.md には、作業の手順と、Copilot がスキルを選ぶための name と description を書く[^1]。
+SKILL.md には、作業の手順と、スキルを選ぶための name と description を書く[^1]。
 
 ```markdown title="code-review/SKILL.md"
 ---

@@ -1,6 +1,6 @@
 # 2. カスタム指示、プロンプトとの違い
 
-Copilot への指示のうち、スキルは、依頼に合ったときだけ読み込まれる[^1]。
+Copilot への指示のうち、スキルは、必要なときだけ読み込まれる[^1]。
 
 <div class="rows-focus" markdown>
 
@@ -8,7 +8,7 @@ Copilot への指示のうち、スキルは、依頼に合ったときだけ読
 | --- | --- | --- | --- |
 | プロンプト | 人が入力したとき | その場の依頼 | 「uart.c の変更をレビューして」 |
 | カスタム指示 | 常に、または指定したファイルを扱うとき[^2] | 作業を問わず守る決まり[^1] | 回答の言語 |
-| **スキル** | **依頼がスキルに合ったとき** | **特定の作業の手順**[^1] | **レビューの手順と観点** |
+| **スキル** | **依頼に合ったとき、<br>または `/スキル名` で指定したとき**[^3] | **特定の作業の手順**[^1] | **レビューの手順と観点** |
 
 </div>
 
@@ -22,3 +22,4 @@ Copilot への指示のうち、スキルは、依頼に合ったときだけ読
 
 [^1]: [Copilotカスタマイズ機能の比較（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/customizations/comparing-customizations)
 [^2]: [GitHub Copilotのカスタム手順（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/prompting-and-context/custom-instructions)
+[^3]: [Use Agent Skills in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/agent-skills)

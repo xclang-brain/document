@@ -16,7 +16,7 @@
   <text x="88" y="160" font-size="12" fill="#4a5766">すべてのスキル</text>
   <rect x="22" y="240" width="316" height="96" rx="6" fill="#f7fbfb" stroke="#b9dcd9" stroke-width="1"/>
   <text x="34" y="264" font-size="14" font-weight="700" fill="#0b5f5b">依頼時</text>
-  <text x="88" y="264" font-size="12" fill="#4a5766">依頼に合ったスキル</text>
+  <text x="88" y="264" font-size="12" fill="#4a5766">使うスキル</text>
   <rect x="34" y="172" width="140" height="50" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
   <text x="104.0" y="193.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">code-review</text>
   <text x="104.0" y="212.0" text-anchor="middle" font-size="12" fill="#4a5766">name と description</text>
