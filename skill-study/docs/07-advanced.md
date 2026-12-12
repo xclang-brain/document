@@ -1,10 +1,10 @@
 # 7. 応用編
 
-パケット解析のようにツールや資料を使う作業では、ツールを実行するスクリプト、判断の基準になる資料、出力のひな形を SKILL.md から分け、役割ごとのフォルダに置く[^1]。
+パケット解析のようにツールや資料を使う作業では、SKILL.md 以外のファイルを役割ごとのフォルダに置く[^1]。
 
 <picture>
-  <source media="(max-width: 600px)" srcset="img/packet-flow-narrow.png 2x">
-  <img src="img/packet-flow.png" alt="packet-analysis スキルのファイルと作業の流れ。1. scripts/ の summarize.sh が、tshark でコマンドと応答を抽出する。2. references/ の protocol.md の通信仕様と照合する。3. 照合の結果を、assets/ の report-template.md のひな形で報告する">
+  <source media="(max-width: 600px)" srcset="img/folder-tree-narrow.png 2x">
+  <img src="img/folder-tree.png" alt="packet-analysis スキルのフォルダツリー。SKILL.md は手順。scripts/ の summarize.py は tshark を実行するスクリプト。references/ の protocol.md は通信仕様。assets/ の report-template.md は報告のひな形">
 </picture>
 
 ## 7.1 SKILL.md
@@ -19,35 +19,47 @@ description: キャプチャファイル（.pcap、.pcapng）に記録された�
 
 # パケット解析
 
-1. `scripts/summarize.sh <キャプチャファイル>` を実行し、コマンドと応答の組と、応答時間を取得する
+1. `python scripts/summarize.py <キャプチャファイル>` を実行し、コマンドと応答の組と、応答時間を取得する
 2. 各組を[通信仕様](references/protocol.md)に照らし、応答の内容と応答時間を確認する
 3. 結果を、[報告のひな形](assets/report-template.md)の形式で出力する
 ```
 
 ## 7.2 scripts/
 
-tshark[^4] でコマンドと応答の組を取り出すには、フィルタと項目の指定に加え、出力の加工が必要になる。これを動作確認済みのスクリプトにしておくと、Copilot は毎回同じ方法で取り出せる[^3]。
+tshark[^4] でコマンドと応答の組を取り出すには、オプションの指定と出力の加工が必要になる。これを動作確認済みのスクリプトにしておくと、Copilot は毎回同じ方法で取り出せる[^3]。
 
-```sh title="packet-analysis/scripts/summarize.sh"
-#!/bin/sh
-# 使い方: scripts/summarize.sh <キャプチャファイル>
+```python title="packet-analysis/scripts/summarize.py"
+# 使い方: python scripts/summarize.py <キャプチャファイル>
 # コマンドと応答の組と、応答時間を出力する
-set -eu
+import subprocess
+import sys
 
-tshark -r "$1" -o data.show_as_text:TRUE \
-  -Y "tcp.port == 5000 && tcp.len > 0" \
-  -T fields -e frame.number -e frame.time_relative -e tcp.dstport -e data.text |
-awk -F '\t' '
-  BEGIN { printf "%-6s %-11s %-13s %s\n", "FRAME", "COMMAND", "RESPONSE", "TIME_MS" }
-  { sub(/\\n$/, "", $4) }
-  $3 == 5000 { frame = $1; command = $4; sent = $2; next }
-  { printf "%-6s %-11s %-13s %.0f\n", frame, command, $4, ($2 - sent) * 1000 }
-'
+tshark = [
+    "tshark", "-r", sys.argv[1],
+    "-o", "data.show_as_text:TRUE",
+    "-Y", "tcp.port == 5000 && tcp.len > 0",
+    "-T", "fields",
+    "-e", "frame.number", "-e", "frame.time_relative",
+    "-e", "tcp.dstport", "-e", "data.text",
+]
+result = subprocess.run(
+    tshark, capture_output=True, text=True, check=True
+)
+
+print(f"{'FRAME':<6} {'COMMAND':<11} {'RESPONSE':<13} TIME_MS")
+for line in result.stdout.splitlines():
+    frame, time, port, text = line.split("\t")
+    text = text.removesuffix("\\n")
+    if port == "5000":
+        cmd_frame, cmd, sent = frame, text, float(time)
+    else:
+        ms = (float(time) - sent) * 1000
+        print(f"{cmd_frame:<6} {cmd:<11} {text:<13} {ms:.0f}")
 ```
 
 出力は、判断に必要な項目だけに絞る。tshark の出力は長く、そのまま渡すと途中で切り捨てられることがある[^2]。
 
-```text title="summarize.sh の出力" hl_lines="3"
+```text title="summarize.py の出力" hl_lines="3"
 FRAME  COMMAND     RESPONSE      TIME_MS
 4      GET_STATUS  STATUS READY  20
 8      GET_TEMP    TEMP 42       250
@@ -71,7 +83,7 @@ FRAME  COMMAND     RESPONSE      TIME_MS
 | RESET | OK | 500 ms |
 ```
 
-7.2 の出力では、GET_TEMP の応答時間が 250 ms で、この仕様の上限 100 ms を超えている。
+7.2 の出力では、GET_TEMP の応答時間 250 ms が、この仕様の上限 100 ms を超えている。
 
 ## 7.4 assets/
 
@@ -92,7 +104,7 @@ FRAME  COMMAND     RESPONSE      TIME_MS
 
 <div class="key-message" markdown>
 
-ツールの実行はスクリプトに、判断の基準は資料に、出力の形式はひな形に分けると、**SKILL.md には手順だけが残る。**
+ファイルを役割ごとに分けると、**SKILL.md には手順だけが残る。**
 
 </div>
 
