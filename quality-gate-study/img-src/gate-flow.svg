@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 232" width="720" height="232" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/>
+    </marker>
+  </defs>
+  <rect width="720" height="232" fill="#ffffff"/>
+
+  <!-- AI エージェント -->
+  <rect x="10" y="40" width="156" height="92" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="88" y="80" text-anchor="middle" font-size="19" font-weight="700" fill="#0b5f5b">AI エージェント</text>
+  <text x="88" y="106" text-anchor="middle" font-size="15" fill="#4a5766">実装者</text>
+
+  <!-- 品質ゲート -->
+  <rect x="238" y="10" width="292" height="152" rx="10" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="384" y="42" text-anchor="middle" font-size="19" font-weight="700" fill="#14304d">品質ゲート</text>
+  <rect x="254" y="58" width="124" height="88" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="316" y="108" text-anchor="middle" font-size="19" font-weight="700" fill="#1c2733">テスト</text>
+  <rect x="390" y="58" width="124" height="88" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="452" y="108" text-anchor="middle" font-size="19" font-weight="700" fill="#1c2733">AI レビュー</text>
+
+  <!-- 人 -->
+  <rect x="602" y="40" width="108" height="92" rx="8" fill="#14304d"/>
+  <text x="656" y="80" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">人</text>
+  <text x="656" y="106" text-anchor="middle" font-size="15" fill="#ffffff">承認者</text>
+
+  <!-- 矢印 -->
+  <line x1="172" y1="86" x2="230" y2="86" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="201" y="72" text-anchor="middle" font-size="15" fill="#4a5766">生成物</text>
+  <line x1="536" y1="86" x2="594" y2="86" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="565" y="72" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">合格</text>
+
+  <!-- 不合格 -->
+  <path d="M384 162 V198 H88 V140" fill="none" stroke="#4a5766" stroke-width="2.5" marker-end="url(#arrow-gray)"/>
+  <text x="236" y="222" text-anchor="middle" font-size="16" font-weight="700" fill="#4a5766">不合格</text>
+</svg>
