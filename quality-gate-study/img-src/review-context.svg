@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 262" width="720" height="262" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="720" height="262" fill="#ffffff"/>
+
+  <!-- 実装した AI エージェント -->
+  <text x="10" y="28" font-size="18" font-weight="700" fill="#14304d">実装した AI エージェント</text>
+  <rect x="10" y="42" width="300" height="210" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="26" y="72" font-size="16" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
+  <rect x="26" y="88" width="268" height="42" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="160" y="115" text-anchor="middle" font-size="16" fill="#1c2733">指示、仕様</text>
+  <rect x="26" y="140" width="268" height="42" rx="6" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="160" y="167" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">実装中の判断、試行錯誤</text>
+  <rect x="26" y="192" width="268" height="42" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="160" y="219" text-anchor="middle" font-size="16" fill="#1c2733">実装したコード</text>
+
+  <!-- 別の AI エージェント -->
+  <text x="410" y="28" font-size="18" font-weight="700" fill="#14304d">別の AI エージェント</text>
+  <rect x="410" y="42" width="300" height="210" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="426" y="72" font-size="16" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
+  <rect x="426" y="88" width="268" height="42" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="560" y="115" text-anchor="middle" font-size="16" fill="#1c2733">仕様</text>
+  <rect x="426" y="140" width="268" height="42" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="560" y="167" text-anchor="middle" font-size="16" fill="#1c2733">レビューの観点</text>
+  <rect x="426" y="192" width="268" height="42" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="560" y="219" text-anchor="middle" font-size="16" fill="#1c2733">実装したコード</text>
+
+  <!-- 矢印 -->
+  <line x1="300" y1="213" x2="418" y2="213" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="330" y="184" width="60" height="22" fill="#ffffff"/>
+  <text x="360" y="201" text-anchor="middle" font-size="15" fill="#4a5766">コード</text>
+</svg>

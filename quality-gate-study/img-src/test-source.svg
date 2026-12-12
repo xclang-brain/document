@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 254" width="720" height="254" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/>
+    </marker>
+  </defs>
+  <rect width="720" height="254" fill="#ffffff"/>
+  <text x="10" y="22" font-size="17" font-weight="700" fill="#14304d">実装コードを元に生成</text>
+  <rect x="10" y="36" width="140" height="76" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="80.0" y="68.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">仕様</text>
+  <text x="80.0" y="92.0" text-anchor="middle" font-size="14" fill="#4a5766">85 ℃以上で異常</text>
+  <rect x="184" y="36" width="164" height="76" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="266.0" y="68.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">実装（誤り）</text>
+  <text x="266.0" y="92.0" text-anchor="middle" font-size="14" fill="#4a5766">85 ℃を正常と判定</text>
+  <rect x="382" y="36" width="164" height="76" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="464.0" y="68.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">テストケース</text>
+  <text x="464.0" y="92.0" text-anchor="middle" font-size="14" fill="#4a5766">期待値：85 ℃は正常</text>
+  <rect x="580" y="36" width="130" height="76" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="645.0" y="68.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">合格</text>
+  <text x="645.0" y="92.0" text-anchor="middle" font-size="14" fill="#4a5766">誤りが残る</text>
+  <line x1="155" y1="74" x2="177" y2="74" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="353" y1="74" x2="375" y2="74" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="551" y1="74" x2="573" y2="74" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="10" y1="134" x2="710" y2="134" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="10" y="152" font-size="17" font-weight="700" fill="#14304d">仕様を元に、実装より先に生成</text>
+  <rect x="10" y="166" width="140" height="76" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="80.0" y="198.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">仕様</text>
+  <text x="80.0" y="222.0" text-anchor="middle" font-size="14" fill="#4a5766">85 ℃以上で異常</text>
+  <rect x="184" y="166" width="164" height="76" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="266.0" y="198.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">テストケース</text>
+  <text x="266.0" y="222.0" text-anchor="middle" font-size="14" fill="#4a5766">期待値：85 ℃は異常</text>
+  <rect x="382" y="166" width="164" height="76" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="464.0" y="198.0" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">実装（誤り）</text>
+  <text x="464.0" y="222.0" text-anchor="middle" font-size="14" fill="#4a5766">85 ℃を正常と判定</text>
+  <rect x="580" y="166" width="130" height="76" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="645.0" y="198.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">不合格</text>
+  <text x="645.0" y="222.0" text-anchor="middle" font-size="14" fill="#4a5766">誤りが見つかる</text>
+  <line x1="155" y1="204" x2="177" y2="204" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="353" y1="204" x2="375" y2="204" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="551" y1="204" x2="573" y2="204" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

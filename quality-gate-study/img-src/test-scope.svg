@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 252" width="720" height="252" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/>
+    </marker>
+  </defs>
+  <rect width="720" height="252" fill="#ffffff"/>
+
+  <!-- ハードウェア -->
+  <rect x="10" y="46" width="90" height="56" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="55" y="80" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">温度センサ</text>
+  <rect x="620" y="46" width="90" height="56" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="665" y="80" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">ヒーター</text>
+
+  <!-- ソフトウェア -->
+  <rect x="126" y="8" width="468" height="108" rx="10" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="142" y="32" font-size="15" font-weight="700" fill="#14304d">ソフトウェア</text>
+  <rect x="140" y="46" width="120" height="56" rx="8" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/>
+  <text x="200" y="80" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">センサドライバ</text>
+  <rect x="300" y="46" width="120" height="56" rx="8" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/>
+  <text x="360" y="80" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">温度監視</text>
+  <rect x="460" y="46" width="120" height="56" rx="8" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/>
+  <text x="520" y="80" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">ヒーター制御</text>
+
+  <!-- 矢印 -->
+  <line x1="104" y1="74" x2="134" y2="74" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="264" y1="74" x2="294" y2="74" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="424" y1="74" x2="454" y2="74" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="584" y1="74" x2="614" y2="74" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- テストの範囲 -->
+  <rect x="300" y="134" width="120" height="30" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="360" y="155" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">単体テスト</text>
+  <rect x="300" y="174" width="280" height="30" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="440" y="195" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">結合テスト</text>
+  <rect x="10" y="214" width="700" height="30" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="360" y="235" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">E2E テスト</text>
+</svg>
