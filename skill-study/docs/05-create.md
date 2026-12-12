@@ -1,6 +1,6 @@
 # 5. 作成と確認
 
-作成したスキルは、VS Code と Copilot CLI で実際に依頼して確認し、手順どおりに作業しなければ SKILL.md を直す。
+作成したスキルは、VS Code と Copilot CLI で実際に依頼して動作を確認し、Copilot が手順どおりに作業しないときは SKILL.md を修正する。
 
 ## 5.1 作成
 
@@ -14,7 +14,7 @@
 
 ![VS Code のチャットの入力欄に「/code」と入力し、候補に /code-review と、その description が表示されている](img/vscode-slash.png){ width="461" }
 
-`/code-review` を選んで小さな変更のレビューを依頼し、Copilot が実行したコマンドと出力を見て、手順どおりに作業したかを確認する[^2]。自動で選ばれるかは、`/` を付けずに「uart.c の変更をレビューして」のような依頼を入力して、別に確認する[^2]。
+`/code-review` を選んで小さな変更のレビューを依頼し、Copilot が実行したコマンドと出力を見て、手順どおりに作業したかを確認する[^2]。スキルが自動で選ばれるかどうかは、`/` を付けずに「uart.c の変更をレビューして」のように依頼して確認する[^2]。
 
 ## 5.3 Copilot CLI での確認
 
@@ -22,18 +22,18 @@
 
 ![Copilot CLI の画面。/skills list の結果に、project として code-review と、その description が表示されている](img/cli-skills.png){ width="635" }
 
-依頼に `/code-review` を含めると、スキルを指定して作業させられる[^1]。
+依頼に `/code-review` を含めると、スキルを指定して作業を依頼できる[^1]。
 
 ![Copilot CLI の入力欄に「/code」と入力し、候補に /code-review と、その description が表示されている](img/cli-slash.png){ width="635" }
 
-## 5.4 直し方
+## 5.4 修正
 
-直すのは、SKILL.md の description と本文である。
+修正するのは、SKILL.md の description と本文である。
 
-| 確認の結果 | 直すこと |
+| 確認の結果 | 修正 |
 | --- | --- |
-| `/` を付けない依頼で、スキルが選ばれない | description に、依頼に出てくる語を入れる[^3] |
-| 手順を飛ばす、出力の形式が違う | 本文の手順と出力の例を、具体的に書く[^3] |
+| `/` を付けない依頼で、スキルが選ばれない | description に、依頼で使われる語を入れる[^3] |
+| 手順が飛ばされる、または出力の形式が違う | 本文の手順と出力の例を、具体的に書く[^3] |
 
 [^1]: [GitHub Copilot CLI のスキルを追加する（GitHub Docs）](https://docs.github.com/ja/copilot/how-tos/copilot-cli/customize-copilot/add-skills)
 [^2]: [Use Agent Skills in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/agent-skills)
