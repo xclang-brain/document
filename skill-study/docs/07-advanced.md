@@ -2,15 +2,14 @@
 
 ツールの実行、判断の基準、出力の形式は、SKILL.md とは別のファイルにし、役割ごとのフォルダに置く[^1]。
 
-| フォルダ | 置くもの[^1] | `packet-analysis` の例 |
-| --- | --- | --- |
-| scripts/ | AI エージェントが実行するスクリプト | `summarize.sh`：tshark で、TCP の警告と、コマンドと応答を抽出する |
-| references/ | 必要なときに読む資料 | `protocol.md`：課の機器の通信仕様 |
-| assets/ | ひな形やデータ | `report-template.md`：解析結果の報告の形式 |
+<picture>
+  <source media="(max-width: 600px)" srcset="img/packet-flow-narrow.png 2x">
+  <img src="img/packet-flow.png" alt="packet-analysis スキルのファイルと作業の流れ。1. scripts/ の summarize.sh で、tshark によってコマンドと応答を抽出する。2. references/ の protocol.md の通信仕様と照合する。3. 照合の結果を、assets/ の report-template.md のひな形で報告する">
+</picture>
 
 ## 7.1 SKILL.md
 
-SKILL.md の手順から、各ファイルを、スキルのフォルダからの相対パスで参照する[^1]。
+SKILL.md の手順から、各ファイルをスキルのフォルダからの相対パスで参照する[^1]。
 
 ```markdown title=".github/skills/packet-analysis/SKILL.md"
 ---
@@ -29,7 +28,7 @@ TCP の警告は、すべて異常として報告する。
 
 ## 7.2 scripts/
 
-tshark[^4] のコマンドは、オプションが多く、一度で正しく書くのが難しい。動作を確認したスクリプトにすると、Copilot は毎回同じコマンドで解析できる[^2]。
+tshark[^4] のコマンドはオプションが多く、一度で正しく書くのが難しい。動作を確認したスクリプトにすると、Copilot は毎回同じコマンドで解析できる[^2]。
 
 ```sh title=".github/skills/packet-analysis/scripts/summarize.sh"
 #!/bin/sh
@@ -103,7 +102,7 @@ frame.number	frame.time_relative	tcp.srcport	data.text
 
 <div class="key-message" markdown>
 
-ツールの実行はスクリプトに、判断の基準は資料に、出力の形式はひな形に分けると、**SKILL.md には手順だけが残る**。
+ツールの実行はスクリプトに、判断の基準は資料に、出力の形式はひな形に分けると、**SKILL.md には手順だけが残る。**
 
 </div>
 

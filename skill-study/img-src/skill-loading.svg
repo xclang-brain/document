@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="720" height="400" fill="#ffffff"/>
+
+  <!-- 依頼 -->
+  <rect x="10" y="130" width="140" height="96" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="80" y="162" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">依頼</text>
+  <text x="80" y="188" text-anchor="middle" font-size="13" fill="#4a5766">capture.pcapng</text>
+  <text x="80" y="208" text-anchor="middle" font-size="13" fill="#4a5766">の通信を調べて</text>
+  <line x1="152" y1="178" x2="174" y2="178" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- コンテキストウィンドウ -->
+  <rect x="180" y="14" width="530" height="300" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="198" y="44" font-size="18" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
+  <rect x="196" y="58" width="498" height="76" rx="6" fill="#f7fbfb" stroke="#b9dcd9" stroke-width="1"/>
+  <text x="212" y="90" font-size="15" font-weight="700" fill="#0b5f5b">1. 発見</text>
+  <text x="212" y="112" font-size="13" fill="#4a5766">起動時</text>
+  <rect x="196" y="142" width="498" height="76" rx="6" fill="#f7fbfb" stroke="#b9dcd9" stroke-width="1"/>
+  <text x="212" y="174" font-size="15" font-weight="700" fill="#0b5f5b">2. 手順</text>
+  <text x="212" y="196" font-size="13" fill="#4a5766">依頼に合ったとき</text>
+  <rect x="196" y="226" width="498" height="76" rx="6" fill="#f7fbfb" stroke="#b9dcd9" stroke-width="1"/>
+  <text x="212" y="258" font-size="15" font-weight="700" fill="#0b5f5b">3. ファイル</text>
+  <text x="212" y="280" font-size="13" fill="#4a5766">手順が参照したとき</text>
+  <rect x="360" y="68" width="160" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="440.0" y="92.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">code-review</text>
+  <text x="440.0" y="111.0" text-anchor="middle" font-size="12" fill="#4a5766">name と description</text>
+  <rect x="534" y="68" width="160" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="614.0" y="92.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">packet-analysis</text>
+  <text x="614.0" y="111.0" text-anchor="middle" font-size="12" fill="#4a5766">name と description</text>
+  <rect x="534" y="152" width="160" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="614.0" y="176.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">packet-analysis</text>
+  <text x="614.0" y="195.0" text-anchor="middle" font-size="12" fill="#4a5766">SKILL.md の本文</text>
+  <rect x="534" y="236" width="160" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="614.0" y="260.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">protocol.md</text>
+  <text x="614.0" y="279.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">report-template.md</text>
+
+  <!-- 読み込まれない -->
+  <text x="196" y="364" font-size="15" font-weight="700" fill="#4a5766">読み込まれない</text>
+  <rect x="360" y="336" width="160" height="56" rx="6" fill="#ffffff" stroke="#9aa6b2" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="440.0" y="360.0" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">code-review</text>
+  <text x="440.0" y="379.0" text-anchor="middle" font-size="12" fill="#4a5766">SKILL.md の本文</text>
+</svg>
