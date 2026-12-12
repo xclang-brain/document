@@ -4,7 +4,7 @@
 
 ## 5.1 作成
 
-`.github/skills/code-review/` を作成し、4章の SKILL.md を置く[^1]。VS Code では、コマンドパレットの「Chat: Open Customizations」で「Skills」を開き、「Workspace」の「+」を押すと、フォルダと SKILL.md のひな形が作成される[^2]。
+1章の置き場所のどちらかに `code-review` フォルダを作成し、4章の SKILL.md を置く[^1]。VS Code では、コマンドパレットの「Chat: Open Customizations」で「Skills」を開き、「+」を押すと、フォルダと SKILL.md のひな形が作成される。作成先は、プロジェクトで共有するなら「Workspace」を、すべてのプロジェクトで使うなら「User」を選ぶ[^2]。
 
 ![VS Code の Customizations の画面。Skills を選ぶと、Workspace に code-review と、その SKILL.md のパスが表示され、右に新しいスキルを作成する「+」がある](img/vscode-skills.png){ width="878" }
 

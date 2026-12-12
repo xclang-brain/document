@@ -11,7 +11,7 @@
 
 SKILL.md の手順では、各ファイルをスキルのフォルダからの相対パスで参照する[^1]。
 
-```markdown title=".github/skills/packet-analysis/SKILL.md"
+```markdown title="packet-analysis/SKILL.md"
 ---
 name: packet-analysis
 description: キャプチャファイル（.pcap、.pcapng）に記録された制御装置との通信を、通信仕様に照らして解析する。パケットの解析や、制御装置との通信不具合の調査を依頼されたときに使う。
@@ -28,7 +28,7 @@ description: キャプチャファイル（.pcap、.pcapng）に記録された�
 
 tshark[^4] でコマンドと応答の組を取り出すには、フィルタと項目の指定に加え、出力の加工が必要になる。これを動作確認済みのスクリプトにしておくと、Copilot は毎回同じ方法で取り出せる[^3]。
 
-```sh title=".github/skills/packet-analysis/scripts/summarize.sh"
+```sh title="packet-analysis/scripts/summarize.sh"
 #!/bin/sh
 # 使い方: scripts/summarize.sh <キャプチャファイル>
 # コマンドと応答の組と、応答時間を出力する
@@ -59,7 +59,7 @@ FRAME  COMMAND     RESPONSE      TIME_MS
 
 通信仕様のように、判断の基準になる資料は references/ に置く。references/ の資料は、SKILL.md の手順で参照されたときだけ読み込まれる[^5]。
 
-```markdown title=".github/skills/packet-analysis/references/protocol.md"
+```markdown title="packet-analysis/references/protocol.md"
 # 制御装置の通信仕様
 
 制御装置は、TCP のポート 5000 でコマンドを受け付け、1行の文字列で応答する。
@@ -77,7 +77,7 @@ FRAME  COMMAND     RESPONSE      TIME_MS
 
 報告のひな形のように、出力に使うファイルは assets/ に置く[^1]。ひな形を SKILL.md から分けると、報告を作成するときだけ読み込まれる[^3]。
 
-```markdown title=".github/skills/packet-analysis/assets/report-template.md"
+```markdown title="packet-analysis/assets/report-template.md"
 # パケット解析の結果
 
 - 対象：<キャプチャファイル名>
