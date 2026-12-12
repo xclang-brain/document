@@ -19,18 +19,18 @@ description: キャプチャファイル（.pcap、.pcapng）に記録された�
 
 # パケット解析
 
-1. `python scripts/summarize.py <キャプチャファイル>` を実行し、コマンドと応答の組と、応答時間を取得する
+1. `python scripts/summarize.py <キャプチャファイル>` を実行し、コマンドと応答の組ごとに、応答時間を取得する
 2. 各組を[通信仕様](references/protocol.md)に照らし、応答の内容と応答時間を確認する
 3. 結果を、[報告のひな形](assets/report-template.md)の形式で出力する
 ```
 
 ## 7.2 scripts/
 
-tshark[^4] でコマンドと応答の組を取り出すには、オプションの指定と出力の加工が必要になる。これを動作確認済みのスクリプトにしておくと、Copilot は毎回同じ方法で取り出せる[^3]。
+tshark[^2] でコマンドと応答の組を取り出すには、オプションの指定と出力の加工が必要になる。これを動作確認済みのスクリプトにしておくと、Copilot は毎回同じ方法で取り出せる[^3]。
 
 ```python title="packet-analysis/scripts/summarize.py"
 # 使い方: python scripts/summarize.py <キャプチャファイル>
-# コマンドと応答の組と、応答時間を出力する
+# コマンドと応答の組ごとの応答時間を出力する
 import subprocess
 import sys
 
@@ -57,7 +57,7 @@ for line in result.stdout.splitlines():
         print(f"{cmd_frame:<6} {cmd:<11} {text:<13} {ms:.0f}")
 ```
 
-出力は、判断に必要な項目だけに絞る。tshark の出力は長く、そのまま渡すと途中で切り捨てられることがある[^2]。
+出力は、判断に必要な項目だけに絞る。tshark の出力は長く、そのまま Copilot に渡すと、途中で切り捨てられることがある[^4]。
 
 ```text title="summarize.py の出力" hl_lines="3"
 FRAME  COMMAND     RESPONSE      TIME_MS
@@ -69,7 +69,7 @@ FRAME  COMMAND     RESPONSE      TIME_MS
 
 ## 7.3 references/
 
-通信仕様のように、判断の基準になる資料は references/ に置く。references/ の資料は、SKILL.md の手順で参照されたときだけ読み込まれる[^5]。
+通信仕様のように、判断の基準になる資料は references/ に置く。references/ の資料は、手順でその資料を使うときだけ読み込まれる[^5]。
 
 ```markdown title="packet-analysis/references/protocol.md"
 # 制御装置の通信仕様
@@ -83,7 +83,7 @@ FRAME  COMMAND     RESPONSE      TIME_MS
 | RESET | OK | 500 ms |
 ```
 
-7.2 の出力では、GET_TEMP の応答時間 250 ms が、この仕様の上限 100 ms を超えている。
+7.2 の出力で強調した GET_TEMP は、応答時間 250 ms が仕様の上限 100 ms を超えている。
 
 ## 7.4 assets/
 
@@ -97,19 +97,19 @@ FRAME  COMMAND     RESPONSE      TIME_MS
 
 ## 異常
 
-| フレーム | コマンド | 内容 | 通信仕様 |
+| フレーム | コマンド | 仕様との違い | 通信仕様 |
 | --- | --- | --- | --- |
 | <フレーム番号> | <コマンド> | <仕様と違う点> | <仕様の該当箇所> |
 ```
 
 <div class="key-message" markdown>
 
-ファイルを役割ごとに分けると、**SKILL.md には手順だけが残る。**
+ファイルを分けると、SKILL.md には**手順だけが残る。**
 
 </div>
 
 [^1]: [Specification（Agent Skills）](https://agentskills.io/specification)
-[^2]: [Using scripts in skills（Agent Skills）](https://agentskills.io/skill-creation/using-scripts)
+[^2]: [tshark(1)（Wireshark）](https://www.wireshark.org/docs/man-pages/tshark.html)
 [^3]: [Best practices for skill creators（Agent Skills）](https://agentskills.io/skill-creation/best-practices)
-[^4]: [tshark(1)（Wireshark）](https://www.wireshark.org/docs/man-pages/tshark.html)
+[^4]: [Using scripts in skills（Agent Skills）](https://agentskills.io/skill-creation/using-scripts)
 [^5]: [Use Agent Skills in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/agent-skills)

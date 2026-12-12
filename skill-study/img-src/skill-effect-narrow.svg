@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 566" width="360" height="566" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 598" width="360" height="598" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
       <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
     </marker>
   </defs>
-  <rect width="360" height="566" fill="#ffffff"/>
+  <rect width="360" height="598" fill="#ffffff"/>
 
   <!-- スキルなし -->
   <rect x="10" y="10" width="340" height="226" rx="10" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
@@ -21,7 +21,7 @@
   <text x="80" y="207" font-size="13" fill="#4a5766">一般的な観点</text>
 
   <!-- スキルあり -->
-  <rect x="10" y="250" width="340" height="306" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <rect x="10" y="250" width="340" height="338" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
   <text x="24" y="275" font-size="15" font-weight="700" fill="#0b5f5b">スキルあり</text>
   <rect x="24" y="286" width="312" height="40" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
   <text x="38" y="311" font-size="13" font-weight="700" fill="#1c2733">依頼</text>
@@ -34,23 +34,31 @@
   <text x="266" y="389" text-anchor="middle" font-size="11" fill="#4a5766">スキル</text>
   <line x1="194" y1="374" x2="170" y2="374" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
   <line x1="94" y1="398" x2="94" y2="416" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
-  <rect x="24" y="422" width="312" height="120" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <rect x="24" y="422" width="312" height="152" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
   <text x="38" y="446" font-size="13" font-weight="700" fill="#1c2733">指摘</text>
   <text x="80" y="446" font-size="12" fill="#4a5766">プロジェクトで決めた観点と形式</text>
   <!-- 指摘の表 -->
-  <rect x="32" y="458" width="296" height="24" fill="#e6f3f2"/>
-  <rect x="32" y="458" width="296" height="72" fill="none" stroke="#b9dcd9" stroke-width="1"/>
-  <line x1="32" y1="482" x2="328" y2="482" stroke="#b9dcd9" stroke-width="1"/>
-  <line x1="32" y1="506" x2="328" y2="506" stroke="#b9dcd9" stroke-width="1"/>
-  <line x1="100" y1="458" x2="100" y2="530" stroke="#b9dcd9" stroke-width="1"/>
-  <line x1="146" y1="458" x2="146" y2="530" stroke="#b9dcd9" stroke-width="1"/>
-  <text x="38" y="474" font-size="11" font-weight="700" fill="#0b5f5b">ファイル:行</text>
-  <text x="106" y="474" font-size="11" font-weight="700" fill="#0b5f5b">重要度</text>
+  <rect x="30" y="458" width="300" height="24" fill="#e6f3f2"/>
+  <rect x="30" y="458" width="300" height="104" fill="none" stroke="#b9dcd9" stroke-width="1"/>
+  <line x1="30" y1="482" x2="330" y2="482" stroke="#b9dcd9" stroke-width="1"/>
+  <line x1="30" y1="522" x2="330" y2="522" stroke="#b9dcd9" stroke-width="1"/>
+  <line x1="101" y1="458" x2="101" y2="562" stroke="#b9dcd9" stroke-width="1"/>
+  <line x1="146" y1="458" x2="146" y2="562" stroke="#b9dcd9" stroke-width="1"/>
+  <line x1="259" y1="458" x2="259" y2="562" stroke="#b9dcd9" stroke-width="1"/>
+  <text x="36" y="474" font-size="11" font-weight="700" fill="#0b5f5b">ファイル:行</text>
+  <text x="107" y="474" font-size="11" font-weight="700" fill="#0b5f5b">重要度</text>
   <text x="152" y="474" font-size="11" font-weight="700" fill="#0b5f5b">指摘</text>
-  <text x="38" y="498" font-size="11" fill="#1c2733">uart.c:42</text>
-  <text x="106" y="498" font-size="11" fill="#1c2733">高</text>
-  <text x="152" y="498" font-size="11" fill="#1c2733">待ちループにタイムアウトがない</text>
-  <text x="38" y="522" font-size="11" fill="#1c2733">uart.c:15</text>
-  <text x="106" y="522" font-size="11" fill="#1c2733">高</text>
-  <text x="152" y="522" font-size="11" fill="#1c2733">共有変数に volatile がない</text>
+  <text x="265" y="474" font-size="11" font-weight="700" fill="#0b5f5b">修正案</text>
+  <text x="36" y="506" font-size="11" fill="#1c2733">uart.c:42</text>
+  <text x="107" y="506" font-size="11" fill="#1c2733">高</text>
+  <text x="152" y="499" font-size="11" fill="#1c2733">待ちループに</text>
+  <text x="152" y="515" font-size="11" fill="#1c2733">タイムアウトがない</text>
+  <text x="265" y="499" font-size="11" fill="#1c2733">上限時間で</text>
+  <text x="265" y="515" font-size="11" fill="#1c2733">抜ける</text>
+  <text x="36" y="546" font-size="11" fill="#1c2733">uart.c:15</text>
+  <text x="107" y="546" font-size="11" fill="#1c2733">高</text>
+  <text x="152" y="539" font-size="11" fill="#1c2733">共有変数に</text>
+  <text x="152" y="555" font-size="11" fill="#1c2733">volatile がない</text>
+  <text x="265" y="539" font-size="11" fill="#1c2733">volatile を</text>
+  <text x="265" y="555" font-size="11" fill="#1c2733">付ける</text>
 </svg>

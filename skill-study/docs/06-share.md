@@ -1,17 +1,22 @@
 # 6. 共有
 
-プロジェクトのフォルダに置いたスキルは、そのプロジェクトでしか使えない。ほかのプロジェクトでも使うスキルは、プラグインにまとめ、マーケットプレースで配布する[^1]。
+1.2 の置き場所では、スキルを使えるのは自分だけか、1つのプロジェクトの全員に限られる。ほかのプロジェクトの人にも使ってもらうスキルは、プラグインにまとめ、マーケットプレースで配布する[^1]。
 
 ## 6.1 プラグイン
 
-プラグインは、スキルなどのカスタマイズをまとめ、一緒にインストールできるようにしたものである。4章のスキルは、プラグインの skills/ の下に置く[^1]。
+プラグインは、スキルなどのカスタマイズを、まとめてインストールできるようにしたものである。code-review スキルは、プラグインの skills/ の下に置く[^1]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/plugin-tree-narrow.png 2x">
   <img src="img/plugin-tree.png" alt="embedded-tools プラグインのフォルダツリー。plugin.json はプラグインの情報。skills/ の code-review/ に、レビューの手順の SKILL.md がある">
 </picture>
 
-plugin.json に必須の項目は、プラグインの形式を示す $schema と、プラグインの名前の name だけである[^2]。
+plugin.json に必須の項目は、次の2つである[^2]。
+
+| 項目 | 書く内容 |
+| --- | --- |
+| `$schema` | プラグインの形式 |
+| `name` | プラグインの名前 |
 
 ```json title="embedded-tools/plugin.json"
 {
@@ -22,14 +27,20 @@ plugin.json に必須の項目は、プラグインの形式を示す $schema �
 
 ## 6.2 マーケットプレース
 
-マーケットプレースは、プラグインの一覧を置いた Git のリポジトリである。6.1 のプラグインも、このリポジトリに置く[^3]。
+マーケットプレースは、プラグインの一覧を置いた Git のリポジトリである。この例では、6.1 のプラグインも同じリポジトリに置く[^3]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/marketplace-tree-narrow.png 2x">
   <img src="img/marketplace-tree.png" alt="dev-plugins リポジトリのフォルダツリー。.github/plugin/ の marketplace.json はプラグインの一覧。plugins/ の embedded-tools/ は 6.1 のプラグイン">
 </picture>
 
-marketplace.json に必須の項目は、マーケットプレースの名前の name、所有者の owner、プラグインの一覧の plugins である。plugins には、プラグインごとに名前と、リポジトリのルートからのパスを書く[^2]。
+marketplace.json に必須の項目は、次の3つである[^2]。
+
+| 項目 | 書く内容 |
+| --- | --- |
+| `name` | マーケットプレースの名前 |
+| `owner` | 所有者 |
+| `plugins` | プラグインの一覧。プラグインごとに、名前の `name` と、リポジトリのルートからのパスの `source` を書く |
 
 ```json title="dev-plugins/.github/plugin/marketplace.json"
 {
@@ -44,13 +55,13 @@ marketplace.json に必須の項目は、マーケットプレースの名前の
 }
 ```
 
-組織の非公開のリポジトリも、マーケットプレースにできる。メンバーには、リポジトリの読み取り権限が要る[^3]。
+組織のプライベートリポジトリも、マーケットプレースにできる。メンバーには、リポジトリの読み取り権限が必要である[^3]。
 
 ## 6.3 インストールと更新
 
 メンバーは、マーケットプレースを追加してから、プラグインをインストールする。
 
-VS Code では、コマンドパレットの「Chat: Add Plugin Marketplace」で `your-org/dev-plugins` を入力し、マーケットプレースを追加する。次に、「Chat: Open Customizations」の「Browse」で、検索欄の右のメニューから dev-plugins を選ぶ。表示された embedded-tools の「Install」を押す[^4]。
+VS Code では、コマンドパレットの「Chat: Add Plugin Marketplace」で `your-org/dev-plugins` を入力し、マーケットプレースを追加する。次に、「Chat: Open Customizations」で「Browse」を開き、検索欄の右のメニューで dev-plugins を選ぶ。表示された embedded-tools の「Install」を押す[^4]。
 
 ![VS Code の Customizations の Browse。検索欄の右のメニューで dev-plugins を選ぶと、embedded-tools と「Install」が表示される](img/vscode-plugin-install.png){ width="878" }
 
@@ -62,7 +73,7 @@ Copilot CLI では、`copilot plugin marketplace add` でマーケットプレ�
 
 <div class="key-message" markdown>
 
-プラグインにして配布したスキルは、**どのプロジェクトでも使え、更新も受け取れる。**
+スキルをプラグインにして、**どのプロジェクトの人にも配布でき、更新も届けられる。**
 
 </div>
 

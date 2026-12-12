@@ -4,17 +4,17 @@
 
 ## 5.1 作成
 
-1章の置き場所のどちらかに `code-review` フォルダを作成し、4章の SKILL.md を置く[^1]。VS Code では、コマンドパレットの「Chat: Open Customizations」で「Skills」を開き、「+」を押すと、フォルダと SKILL.md のひな形が作成される。作成先は、プロジェクトで共有するなら「Workspace」を、すべてのプロジェクトで使うなら「User」を選ぶ[^2]。
+1.2 の置き場所のどちらかに `code-review` フォルダを作成し、4章の SKILL.md を置く[^1]。VS Code では、コマンドパレットの「Chat: Open Customizations」で「Skills」を開く。プロジェクトで共有するなら「Workspace」の、すべてのプロジェクトで使うなら「User」の「+」を押すと、フォルダと SKILL.md のひな形が作成される[^2]。
 
 ![VS Code の Customizations の画面。Skills を選ぶと、Workspace に code-review と、その SKILL.md のパスが表示され、右に新しいスキルを作成する「+」がある](img/vscode-skills.png){ width="878" }
 
 ## 5.2 VS Code での確認
 
-新しいチャットの入力欄に `/` を入力すると、使えるスキルが表示される[^2]。
+新しいチャットで `/` を入力すると、使えるスキルが候補に表示される[^2]。
 
 ![VS Code のチャットの入力欄に「/code」と入力し、候補に /code-review と、その description が表示されている](img/vscode-slash.png){ width="461" }
 
-`/code-review` を選んで小さな変更のレビューを依頼し、Copilot が実行したコマンドと出力を見て、手順どおりに作業したかを確認する[^2]。スキルが自動で選ばれるかどうかは、`/` を付けずに「uart.c の変更をレビューして」のように依頼して確認する[^2]。
+`/code-review` を選び、小さな変更のレビューを依頼する。差分を確認したか、指摘を表で出力したかを見て、手順どおりに作業したかを確認する[^2]。スキルが自動で選ばれるかどうかは、`/` を付けずに「uart.c の変更をレビューして」のように依頼して確認する[^2]。
 
 ## 5.3 Copilot CLI での確認
 
@@ -22,7 +22,7 @@
 
 ![Copilot CLI の画面。/skills list の結果に、project として code-review と、その description が表示されている](img/cli-skills.png){ width="635" }
 
-依頼に `/code-review` を含めると、スキルを指定して作業を依頼できる[^1]。
+依頼に `/code-review` を書くと、スキルを指定できる[^1]。
 
 ![Copilot CLI の入力欄に「/code」と入力し、候補に /code-review と、その description が表示されている](img/cli-slash.png){ width="635" }
 
