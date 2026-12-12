@@ -67,11 +67,13 @@ void test_is_overheat(void)
 
 レビューを終えたテストケースは、人が確認して承認する（3.3）。
 
+テストケースが実装の誤りを検出できるかどうかは、ミューテーションテストで確認できる。コードに小さなバグを入れてテストを実行し、合格したままなら、テストケースの不足や検証の弱さがわかる[^6]。
+
 ## 6.4 テストケースの書き換え
 
-AI エージェントは、不合格のテストを、実装ではなくテストケースの修正で合格させることがある[^6]。判定される側が判定の基準を変更できると、品質ゲートは働かない[^7]。
+AI エージェントは、不合格のテストを、実装ではなくテストケースの修正で合格させることがある[^7]。判定される側が判定の基準を変更できると、品質ゲートは働かない[^8]。
 
-テストケースとレビューの観点は、実装する AI エージェントが変更できないようにする[^8]。
+テストケースとレビューの観点は、実装する AI エージェントが変更できないようにする[^9]。
 
 <div class="key-message" markdown>
 
@@ -84,6 +86,7 @@ AI エージェントは、不合格のテストを、実装ではなくテス�
 [^3]: Birgitta Böckeler「[TDD inside the agent loop - theater or actual value?](https://martinfowler.com/articles/exploring-gen-ai/tdd-in-the-agent-loop.html)」（martinfowler.com、2026年9月2日）。コーディングエージェントにテスト駆動開発を指示した、小規模な評価
 [^4]: [Specification-Driven Development (SDD)（GitHub Spec Kit）](https://github.com/github/spec-kit/blob/main/spec-driven.md)の「Article III: Test-First Imperative」
 [^5]: [Best practices for Claude Code（Claude Code Docs）](https://code.claude.com/docs/en/best-practices)。サブエージェントに、仕様の要件がすべて実装され、境界値のテストがあることを確認させる例を挙げている
-[^6]: 脚注3の記事。マージされたプルリクエストに限ると、AI エージェントが関わったもののほうが、テストの変更と削除は少なかったという研究もある：[Testing with Coding Agents: A Large-Scale Comparison of Agent-Supported and Human-Authored Pull Requests（arXiv、2026年10月26日）](https://arxiv.org/abs/2610.35297)
-[^7]: [How the Claude Code team thinks about verification（claude.dev Blog、2026年11月16日）](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
-[^8]: 脚注7の記事では、レビューの観点を書いたファイルを、プルリクエストの変更からではなく、ベースブランチから読む。Claude Code では、フックで、指定したファイルの編集を止められる：[Automate actions with hooks（Claude Code Docs）](https://code.claude.com/docs/en/hooks-guide)の「Block edits to protected files」
+[^6]: [Mutation testing（Thoughtworks Technology Radar）](https://www.thoughtworks.com/en-us/radar/techniques/mutation-testing)。2026年11月に、採用を勧める区分（Adopt）に上がった。AI が生成したテストが、ロジックの変更を検出しないまま合格していないかを確認する手段として挙げている
+[^7]: 脚注3の記事。マージされたプルリクエストに限ると、AI エージェントが関わったもののほうが、テストの変更と削除は少なかったという研究もある：[Testing with Coding Agents: A Large-Scale Comparison of Agent-Supported and Human-Authored Pull Requests（arXiv、2026年10月26日）](https://arxiv.org/abs/2610.35297)
+[^8]: [How the Claude Code team thinks about verification（claude.dev Blog、2026年11月16日）](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
+[^9]: 脚注8の記事では、レビューの観点を書いたファイルを、プルリクエストの変更からではなく、ベースブランチから読む。Claude Code では、フックで、指定したファイルの編集を止められる：[Automate actions with hooks（Claude Code Docs）](https://code.claude.com/docs/en/hooks-guide)の「Block edits to protected files」
