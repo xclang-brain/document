@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 652" width="400" height="652" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="400" height="652" fill="#ffffff"/>
+  <text x="14" y="24" font-size="17" font-weight="700" fill="#14304d">これまで</text>
+  <rect x="90" y="36" width="220" height="64" rx="8" fill="#14304d"/>
+  <text x="200" y="64" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">人</text>
+  <text x="200" y="86" text-anchor="middle" font-size="15" fill="#ffffff">実装者</text>
+  <line x1="200" y1="106" x2="200" y2="134" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="173.0" y="144" width="24" height="32" rx="3" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/><line x1="178.0" y1="154" x2="192.0" y2="154" stroke="#a3b1bf" stroke-width="2"/><line x1="178.0" y1="160" x2="192.0" y2="160" stroke="#a3b1bf" stroke-width="2"/><line x1="178.0" y1="166" x2="187.0" y2="166" stroke="#a3b1bf" stroke-width="2"/>
+  <rect x="203.0" y="144" width="24" height="32" rx="3" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/><line x1="208.0" y1="154" x2="222.0" y2="154" stroke="#a3b1bf" stroke-width="2"/><line x1="208.0" y1="160" x2="222.0" y2="160" stroke="#a3b1bf" stroke-width="2"/><line x1="208.0" y1="166" x2="217.0" y2="166" stroke="#a3b1bf" stroke-width="2"/>
+  <text x="200" y="200" text-anchor="middle" font-size="15" fill="#4a5766">プルリクエスト</text>
+  <line x1="200" y1="212" x2="200" y2="240" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="90" y="248" width="220" height="64" rx="8" fill="#14304d"/>
+  <text x="200" y="276" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">人</text>
+  <text x="200" y="298" text-anchor="middle" font-size="15" fill="#ffffff">レビュー担当者</text>
+  <line x1="10" y1="326" x2="390" y2="326" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="14" y="354" font-size="17" font-weight="700" fill="#14304d">AI 駆動開発</text>
+  <rect x="90" y="366" width="220" height="64" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200" y="394" text-anchor="middle" font-size="18" font-weight="700" fill="#0b5f5b">AI エージェント</text>
+  <text x="200" y="416" text-anchor="middle" font-size="15" fill="#4a5766">実装者</text>
+  <line x1="200" y1="436" x2="200" y2="464" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="68.0" y="474" width="24" height="32" rx="3" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/><line x1="73.0" y1="484" x2="87.0" y2="484" stroke="#a3b1bf" stroke-width="2"/><line x1="73.0" y1="490" x2="87.0" y2="490" stroke="#a3b1bf" stroke-width="2"/><line x1="73.0" y1="496" x2="82.0" y2="496" stroke="#a3b1bf" stroke-width="2"/>
+  <rect x="98.0" y="474" width="24" height="32" rx="3" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/><line x1="103.0" y1="484" x2="117.0" y2="484" stroke="#a3b1bf" stroke-width="2"/><line x1="103.0" y1="490" x2="117.0" y2="490" stroke="#a3b1bf" stroke-width="2"/><line x1="103.0" y1="496" x2="112.0" y2="496" stroke="#a3b1bf" stroke-width="2"/>
+  <rect x="128.0" y="474" width="24" height="32" rx="3" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/><line x1="133.0" y1="484" x2="147.0" y2="484" stroke="#a3b1bf" stroke-width="2"/><line x1="133.0" y1="490" x2="147.0" y2="490" stroke="#a3b1bf" stroke-width="2"/><line x1="133.0" y1="496" x2="142.0" y2="496" stroke="#a3b1bf" stroke-width="2"/>
+  <rect x="158.0" y="474" width="24" height="32" rx="3" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/><line x1="163.0" y1="484" x2="177.0" y2="484" stroke="#a3b1bf" stroke-width="2"/><line x1="163.0" y1="490" x2="177.0" y2="490" stroke="#a3b1bf" stroke-width="2"/><line x1="163.0" y1="496" x2="172.0" y2="496" stroke="#a3b1bf" stroke-width="2"/>
+  <rect x="188.0" y="474" width="24" height="32" rx="3" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/><line x1="193.0" y1="484" x2="207.0" y2="484" stroke="#a3b1bf" stroke-width="2"/><line x1="193.0" y1="490" x2="207.0" y2="490" stroke="#a3b1bf" stroke-width="2"/><line x1="193.0" y1="496" x2="202.0" y2="496" stroke="#a3b1bf" stroke-width="2"/>
+  <rect x="218.0" y="474" width="24" height="32" rx="3" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/><line x1="223.0" y1="484" x2="237.0" y2="484" stroke="#a3b1bf" stroke-width="2"/><line x1="223.0" y1="490" x2="237.0" y2="490" stroke="#a3b1bf" stroke-width="2"/><line x1="223.0" y1="496" x2="232.0" y2="496" stroke="#a3b1bf" stroke-width="2"/>
+  <rect x="248.0" y="474" width="24" height="32" rx="3" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/><line x1="253.0" y1="484" x2="267.0" y2="484" stroke="#a3b1bf" stroke-width="2"/><line x1="253.0" y1="490" x2="267.0" y2="490" stroke="#a3b1bf" stroke-width="2"/><line x1="253.0" y1="496" x2="262.0" y2="496" stroke="#a3b1bf" stroke-width="2"/>
+  <rect x="278.0" y="474" width="24" height="32" rx="3" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/><line x1="283.0" y1="484" x2="297.0" y2="484" stroke="#a3b1bf" stroke-width="2"/><line x1="283.0" y1="490" x2="297.0" y2="490" stroke="#a3b1bf" stroke-width="2"/><line x1="283.0" y1="496" x2="292.0" y2="496" stroke="#a3b1bf" stroke-width="2"/>
+  <rect x="308.0" y="474" width="24" height="32" rx="3" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/><line x1="313.0" y1="484" x2="327.0" y2="484" stroke="#a3b1bf" stroke-width="2"/><line x1="313.0" y1="490" x2="327.0" y2="490" stroke="#a3b1bf" stroke-width="2"/><line x1="313.0" y1="496" x2="322.0" y2="496" stroke="#a3b1bf" stroke-width="2"/>
+  <text x="200" y="530" text-anchor="middle" font-size="16" font-weight="700" fill="#14304d">レビュー待ちのプルリクエスト</text>
+  <line x1="200" y1="542" x2="200" y2="570" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="90" y="578" width="220" height="64" rx="8" fill="#14304d"/>
+  <text x="200" y="606" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">人</text>
+  <text x="200" y="628" text-anchor="middle" font-size="15" fill="#ffffff">レビュー担当者</text>
+</svg>
