@@ -1,6 +1,6 @@
 # 6. 共有
 
-リポジトリに置いたスキルを push すると、そのリポジトリを使う全員の Copilot が、同じ手順で作業する[^1]。
+スキルはリポジトリのファイルなので、ソースコードと同じく push と pull で共有できる[^1]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/share-narrow.png 2x">
@@ -14,7 +14,7 @@
 
 <div class="key-message" markdown>
 
-課の手順をスキルにしてリポジトリで共有すると、**誰が依頼しても、Copilot は課の手順で作業する。**
+課の手順をスキルにしてリポジトリで共有すると、**課の全員が、同じ手順で Copilot に作業させられる。**
 
 </div>
 

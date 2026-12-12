@@ -1,40 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 552" width="360" height="552" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 448" width="360" height="448" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
       <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
     </marker>
   </defs>
-  <rect width="360" height="552" fill="#ffffff"/>
-
+  <rect width="360" height="448" fill="#ffffff"/>
   <rect x="10" y="10" width="340" height="62" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="180" y="35" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">依頼</text>
-  <text x="180" y="58" text-anchor="middle" font-size="13" fill="#4a5766">capture.pcapng の通信を調べて</text>
+  <text x="180" y="58" text-anchor="middle" font-size="13" fill="#4a5766">uart.c の変更をレビューして</text>
   <line x1="180" y1="74" x2="180" y2="94" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
-  <rect x="10" y="98" width="340" height="354" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <rect x="10" y="98" width="340" height="250" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
   <text x="24" y="125" font-size="16" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
   <rect x="22" y="136" width="316" height="96" rx="6" fill="#f7fbfb" stroke="#b9dcd9" stroke-width="1"/>
-  <text x="34" y="160" font-size="14" font-weight="700" fill="#0b5f5b">1. 発見</text>
-  <text x="100" y="160" font-size="12" fill="#4a5766">起動時</text>
+  <text x="34" y="160" font-size="14" font-weight="700" fill="#0b5f5b">起動時</text>
+  <text x="88" y="160" font-size="12" fill="#4a5766">すべてのスキル</text>
   <rect x="22" y="240" width="316" height="96" rx="6" fill="#f7fbfb" stroke="#b9dcd9" stroke-width="1"/>
-  <text x="34" y="264" font-size="14" font-weight="700" fill="#0b5f5b">2. 手順</text>
-  <text x="100" y="264" font-size="12" fill="#4a5766">依頼に合ったとき</text>
-  <rect x="22" y="344" width="316" height="96" rx="6" fill="#f7fbfb" stroke="#b9dcd9" stroke-width="1"/>
-  <text x="34" y="368" font-size="14" font-weight="700" fill="#0b5f5b">3. ファイル</text>
-  <text x="124" y="368" font-size="12" fill="#4a5766">手順が参照したとき</text>
+  <text x="34" y="264" font-size="14" font-weight="700" fill="#0b5f5b">依頼時</text>
+  <text x="88" y="264" font-size="12" fill="#4a5766">依頼に合ったスキル</text>
   <rect x="34" y="172" width="140" height="50" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
   <text x="104.0" y="193.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">code-review</text>
   <text x="104.0" y="212.0" text-anchor="middle" font-size="12" fill="#4a5766">name と description</text>
   <rect x="186" y="172" width="140" height="50" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
   <text x="256.0" y="193.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">packet-analysis</text>
   <text x="256.0" y="212.0" text-anchor="middle" font-size="12" fill="#4a5766">name と description</text>
-  <rect x="186" y="276" width="140" height="50" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="256.0" y="297.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">packet-analysis</text>
-  <text x="256.0" y="316.0" text-anchor="middle" font-size="12" fill="#4a5766">SKILL.md の本文</text>
-  <rect x="186" y="380" width="140" height="50" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="256.0" y="401.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">protocol.md</text>
-  <text x="256.0" y="420.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">report-template.md</text>
-  <text x="22" y="480" font-size="14" font-weight="700" fill="#4a5766">読み込まれない</text>
-  <rect x="34" y="492" width="140" height="50" rx="6" fill="#ffffff" stroke="#9aa6b2" stroke-width="1.2" stroke-dasharray="5 4"/>
-  <text x="104.0" y="513.0" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5766">code-review</text>
-  <text x="104.0" y="532.0" text-anchor="middle" font-size="12" fill="#4a5766">SKILL.md の本文</text>
+  <rect x="34" y="276" width="140" height="50" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="104.0" y="297.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">code-review</text>
+  <text x="104.0" y="316.0" text-anchor="middle" font-size="12" fill="#4a5766">SKILL.md の本文</text>
+  <text x="22" y="404" font-size="14" font-weight="700" fill="#4a5766">読み込まれない</text>
+  <rect x="186" y="386" width="140" height="50" rx="6" fill="#ffffff" stroke="#9aa6b2" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="256.0" y="407.0" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5766">packet-analysis</text>
+  <text x="256.0" y="426.0" text-anchor="middle" font-size="12" fill="#4a5766">SKILL.md の本文</text>
 </svg>
